@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "actualizado_at": "2026-11-30T04:54:42-06:00",
+  "actualizado_at": "2026-11-30T11:55:30-06:00",
   "precios_actualizados": true,
-  "max_fecha_precios": "2026-11-25",
+  "max_fecha_precios": "2026-11-30",
   "productos": {
     "regular": {
       "nombre": "Regular",
@@ -10,10 +10,10 @@
       "unidad": "GTQ/galón",
       "orden": 1,
       "actual": {
-        "fecha": "2026-11-25",
-        "precio": 27.19,
+        "fecha": "2026-11-30",
+        "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-11-30T04:53:36-06:00",
+        "fetched_at": "2026-11-30T11:54:55-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -612,6 +612,10 @@
         {
           "fecha": "2026-11-25",
           "precio": 27.19
+        },
+        {
+          "fecha": "2026-11-30",
+          "precio": 25.99
         }
       ],
       "mensual": [
@@ -1182,7 +1186,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 34.25,
+          "promedio": 34.14,
           "dias": null,
           "meses": 11,
           "fuente": "MEM mensual + último diario"
@@ -1192,38 +1196,38 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-11-25",
-            "precio": 27.19,
+            "fecha": "2026-11-30",
+            "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:54:55-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-26",
-            "precio": 27.58,
-            "confianza": "baja",
-            "n_coinciden": 1,
+            "fecha": "2026-11-30",
+            "precio": 25.99,
+            "confianza": "media",
+            "n_coinciden": 2,
             "n_fuentes": 2,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-26",
-                "medio": "prensalibre.com",
-                "modalidad_inferida": false,
-                "peso": 0.772,
-                "precio": 27.58,
-                "tipo": "monitoreado",
-                "url": "https://www.prensalibre.com/economia/precio-de-la-gasolina-en-guatemala-hoy-nueva-rebaja-este-26-de-noviembre/"
-              },
-              {
-                "coincide": false,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 26.49,
+                "precio": 25.99,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-11-30",
+                "medio": "lared1061.com",
+                "modalidad_inferida": true,
+                "peso": 0.5,
+                "precio": 25.99,
+                "tipo": "monitoreado",
+                "url": "https://www.lared1061.com/posts/combustibles-registran-nueva-rebaja-este-lunes-asi-quedan-los-precios"
               }
             ]
           },
@@ -1279,6 +1283,10 @@
             {
               "fecha": "2026-11-25",
               "precio": 27.19
+            },
+            {
+              "fecha": "2026-11-30",
+              "precio": 25.99
             }
           ]
         },
@@ -1288,23 +1296,23 @@
             "fecha": "2026-11-25",
             "precio": 28.29,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:53:41-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-27",
-            "precio": 27.59,
+            "fecha": "2026-11-30",
+            "precio": 27.09,
             "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 27.59,
+                "precio": 27.09,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
               }
@@ -1361,10 +1369,10 @@
       "unidad": "GTQ/galón",
       "orden": 2,
       "actual": {
-        "fecha": "2026-11-25",
-        "precio": 29.69,
+        "fecha": "2026-11-30",
+        "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-11-30T04:53:36-06:00",
+        "fetched_at": "2026-11-30T11:54:55-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1971,6 +1979,10 @@
         {
           "fecha": "2026-11-25",
           "precio": 29.69
+        },
+        {
+          "fecha": "2026-11-30",
+          "precio": 28.49
         }
       ],
       "mensual": [
@@ -2541,7 +2553,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 35.7,
+          "promedio": 35.59,
           "dias": null,
           "meses": 11,
           "fuente": "MEM mensual + último diario"
@@ -2551,38 +2563,48 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-11-25",
-            "precio": 29.69,
+            "fecha": "2026-11-30",
+            "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:54:55-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-26",
-            "precio": 30.06,
-            "confianza": "baja",
-            "n_coinciden": 1,
-            "n_fuentes": 2,
+            "fecha": "2026-11-30",
+            "precio": 28.49,
+            "confianza": "alta",
+            "n_coinciden": 3,
+            "n_fuentes": 3,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-26",
-                "medio": "prensalibre.com",
-                "modalidad_inferida": false,
-                "peso": 0.772,
-                "precio": 30.06,
-                "tipo": "monitoreado",
-                "url": "https://www.prensalibre.com/economia/precio-de-la-gasolina-en-guatemala-hoy-nueva-rebaja-este-26-de-noviembre/"
-              },
-              {
-                "coincide": false,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 28.99,
+                "precio": 28.48,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-11-30",
+                "medio": "lared1061.com",
+                "modalidad_inferida": true,
+                "peso": 0.5,
+                "precio": 28.49,
+                "tipo": "monitoreado",
+                "url": "https://www.lared1061.com/posts/combustibles-registran-nueva-rebaja-este-lunes-asi-quedan-los-precios"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-11-30",
+                "medio": "tvaztecaguate.com",
+                "modalidad_inferida": true,
+                "peso": 0.5,
+                "precio": 28.49,
+                "tipo": "monitoreado",
+                "url": "https://tvaztecaguate.com/nacionales/2026/11/30/reportan-disminucion-asi-amanecieron-los-precios-de-los-combustibles/"
               }
             ]
           },
@@ -2638,6 +2660,10 @@
             {
               "fecha": "2026-11-25",
               "precio": 29.69
+            },
+            {
+              "fecha": "2026-11-30",
+              "precio": 28.49
             }
           ]
         },
@@ -2647,23 +2673,23 @@
             "fecha": "2026-11-25",
             "precio": 30.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:53:41-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-27",
-            "precio": 30.09,
+            "fecha": "2026-11-30",
+            "precio": 29.59,
             "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 30.09,
+                "precio": 29.59,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
               }
@@ -2712,10 +2738,10 @@
       "unidad": "GTQ/galón",
       "orden": 3,
       "actual": {
-        "fecha": "2026-11-25",
-        "precio": 38.39,
+        "fecha": "2026-11-30",
+        "precio": 35.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-11-30T04:53:36-06:00",
+        "fetched_at": "2026-11-30T11:54:55-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3314,6 +3340,10 @@
         {
           "fecha": "2026-11-25",
           "precio": 38.39
+        },
+        {
+          "fecha": "2026-11-30",
+          "precio": 35.99
         }
       ],
       "mensual": [
@@ -3884,7 +3914,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 37.08,
+          "promedio": 36.86,
           "dias": null,
           "meses": 11,
           "fuente": "MEM mensual + último diario"
@@ -3894,38 +3924,48 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-11-25",
-            "precio": 38.39,
+            "fecha": "2026-11-30",
+            "precio": 35.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:54:55-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-26",
-            "precio": 38.61,
-            "confianza": "baja",
-            "n_coinciden": 1,
-            "n_fuentes": 2,
+            "fecha": "2026-11-30",
+            "precio": 35.99,
+            "confianza": "alta",
+            "n_coinciden": 3,
+            "n_fuentes": 3,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-26",
-                "medio": "prensalibre.com",
-                "modalidad_inferida": false,
-                "peso": 0.772,
-                "precio": 38.61,
-                "tipo": "monitoreado",
-                "url": "https://www.prensalibre.com/economia/precio-de-la-gasolina-en-guatemala-hoy-nueva-rebaja-este-26-de-noviembre/"
-              },
-              {
-                "coincide": false,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 37.58,
+                "precio": 35.99,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-11-30",
+                "medio": "lared1061.com",
+                "modalidad_inferida": true,
+                "peso": 0.5,
+                "precio": 35.99,
+                "tipo": "monitoreado",
+                "url": "https://www.lared1061.com/posts/combustibles-registran-nueva-rebaja-este-lunes-asi-quedan-los-precios"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-11-30",
+                "medio": "tvaztecaguate.com",
+                "modalidad_inferida": true,
+                "peso": 0.5,
+                "precio": 35.99,
+                "tipo": "monitoreado",
+                "url": "https://tvaztecaguate.com/nacionales/2026/11/30/reportan-disminucion-asi-amanecieron-los-precios-de-los-combustibles/"
               }
             ]
           },
@@ -3981,6 +4021,10 @@
             {
               "fecha": "2026-11-25",
               "precio": 38.39
+            },
+            {
+              "fecha": "2026-11-30",
+              "precio": 35.99
             }
           ]
         },
@@ -3990,23 +4034,23 @@
             "fecha": "2026-11-25",
             "precio": 39.69,
             "fuente": "Consejo",
-            "fetched_at": "2026-11-30T04:53:36-06:00",
+            "fetched_at": "2026-11-30T11:53:41-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-11-27",
-            "precio": 38.69,
+            "fecha": "2026-11-30",
+            "precio": 37.09,
             "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-11-27",
+                "fecha": "2026-11-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.631,
-                "precio": 38.69,
+                "precio": 37.09,
                 "tipo": "monitoreado",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
               }
@@ -4056,9 +4100,9 @@
       "orden": 4,
       "actual": {
         "fecha": "2026-11-30",
-        "precio": 83.89,
+        "precio": 83.59,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-11-30T04:54:02-06:00",
+        "fetched_at": "2026-11-30T11:54:56-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -5184,7 +5228,7 @@
         },
         {
           "fecha": "2026-11-30",
-          "precio": 83.89
+          "precio": 83.59
         }
       ],
       "mensual": [],
@@ -5216,9 +5260,9 @@
           "nombre": "Spot",
           "actual": {
             "fecha": "2026-11-30",
-            "precio": 83.89,
+            "precio": 83.59,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-11-30T04:54:02-06:00",
+            "fetched_at": "2026-11-30T11:54:56-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5345,7 +5389,7 @@
             },
             {
               "fecha": "2026-11-30",
-              "precio": 83.89
+              "precio": 83.59
             }
           ]
         }
@@ -5390,8 +5434,8 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 47,
-    "notas_leidas": 244,
+    "observaciones_7d": 58,
+    "notas_leidas": 247,
     "medios": [
       "agn.gt",
       "chapintv.com",
@@ -5411,207 +5455,207 @@
     ]
   },
   "noticias": {
-    "total": 37,
+    "total": 43,
     "top": [
       {
-        "id": 5,
+        "id": 10,
         "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
         "titulo": "OPEC+ Deadlocked as Iraq Demands Higher Oil Production Quota",
-        "titulo_es": "OPEP+ estancada: Irak exige mayor cuota de producción de petróleo",
+        "titulo_es": "OPEP+ estancado mientras Irak exige mayor cuota de producción",
         "medio": "OilPrice.com",
         "publicado_at": "2026-11-30T00:35:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "La OPEP+ no alcanzó acuerdo sobre cuotas, con Irak pidiendo mayor producción, generando incertidumbre en la oferta mundial y posible alza de precios de importación en Guatemala.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "resumen_es": "El estancamiento en OPEP+ genera incertidumbre sobre la producción de crudo, lo que puede elevar los precios de importación para Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 7,
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0wyd3NDQmZYdkxZLTk4azlaNUt3YjQ4OTFPSmNNMi1IVWlqaDZ3UDhZU28tV19nbENrZXRzSWZqWVNkc1p6TGlNeF9BMWh6N1hZLUFRck1XYWY4MG9TYVkwTFFvQ2wyYWk5aFFLUi1IZjNBTlBIcFp0QXY2RzBEYi1FTm1pSndLdDBuVzNMX1JNd3dMbjctdnB6TElzRkNJT0QtWV9qbWFZUjdkUUREV3padw?oc=5",
-        "titulo": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent",
-        "titulo_es": "Ucrania ataca refinería y centro de oleoductos en Rostov Oblast",
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+        "titulo": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
+        "titulo_es": "Brent sube por huelgas en minas y ataques a refinerías en Oriente Medio",
         "medio": "Google News EN",
-        "publicado_at": "2026-11-27T22:06:01-06:00",
-        "categoria": "infraestructura",
+        "publicado_at": "2026-11-26T14:56:47-06:00",
+        "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Ucrania bombardeó una refinería y un centro de oleoductos en Rostov, afectando una zona clave de suministro ruso, lo que puede reducir la disponibilidad de crudo y elevar los precios de importación en Guatemala.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "resumen_es": "Las interrupciones en producción y suministro de crudo elevan el precio del Brent, incrementando el costo de importación de combustibles para Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 8,
+        "id": 12,
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNlZPcHJ4Si1xRElrcUtzLVVFbnJSYjVOdjR3TWxENDdQSW8wUnpjUXZORHFPR2hzMGYxSUJrd290UzVWbTJkdmhUcTNTbmxBVEc3T2ZxNVQzcy1JeVAtMlpEbXVPOVVZcmFQRldmZXhfTTRmMzFZSzNvZC1ZQ0czaGUyUGIzZzJpem9KbFA5em1va1RfdVFvS2dBZlFZa0NZZDZYcmJSYWFCUHIxVjFuRnRPLXhNc1N6VkQ5OUVWUQ?oc=5",
         "titulo": "Deadly Houthi Strike at Jazan Refinery Halts Some Operations - Rigzone",
-        "titulo_es": "Golpe hutí a la refinería de Jazan detiene parte de sus operaciones",
+        "titulo_es": "Ataque Houthi a refinería Jazan detiene parte de sus operaciones",
         "medio": "Google News EN",
         "publicado_at": "2026-11-27T02:03:00-06:00",
         "categoria": "infraestructura",
         "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Los hutíes atacaron la refinería de Jazan en Arabia Saudita, interrumpiendo parte de su producción, lo que reduce la oferta del crudo del Golfo y puede subir los precios del combustible en Guatemala.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 6,
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
-        "titulo": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
-        "titulo_es": "Ataque a la refinería de Novoshakinsk: ¿es legal la acción ucraniana?",
-        "medio": "Google News EN",
-        "publicado_at": "2026-11-28T10:20:54-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
         "relevancia": 4,
-        "resumen_es": "Un ataque ucraniano a la refinería de Novoshakinsk dañó la capacidad de procesamiento ruso, reduciendo la oferta global de crudo y pudiendo elevar los precios de los combustibles importados por Guatemala.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
-        "titulo": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
-        "titulo_es": "El Brent cierra al alza debido a las huelgas en las minas y al ataque a una refinería, que avivan la preocupación por el",
-        "medio": "Google News EN",
-        "publicado_at": "2026-11-26T14:56:47-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El Brent cierra al alza por las huelgas en las minas y el ataque a una refinería, que avivan la preocupación por el suministro en Oriente Medio Reuters",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1BndDJhVEk1YXlVWlhtTFUwUjF1ZHowVW1JQ1BFRllCQkhsbVVWUzlxZmlyS25HUnFRLU83MlNuUDJaMVk5aUNZQ3pidW4xbm9lNV9YVVNrMzJla1diVDIyWTNMR1JjMm5fazZIY2VWZGJ2WEtzZEZ3aGgwY0R6YXdFRVdHUHUtRHFVS0dkaHc1dw?oc=5",
-        "titulo": "HUR informa de un nuevo ataque contra una refinería en Kubán - Mezha.net",
-        "titulo_es": "HUR informa de un nuevo ataque contra una refinería en Kubán - Mezha.net",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-26T09:28:34-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "HUR informa de un nuevo ataque contra una refinería en Kubán Mezha.net",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "resumen_es": "El golpe a la refinería saudí reduce la capacidad de suministro de crudo, lo que puede encarecer los precios internacionales que paga Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzYtQkQ5TEFWY1NIY2QxSlEweDJVQ09YeGRGYmFpX1RQbU0zNzZ3T19YVU5VdUc2bHZYRXNTcVY2NWVZRFdpejBwcVFrSWQ1U0taZlV6WXBHS0FKZF9wODRmSEpUN3ZxbjFQd3g5VEZJQXlrWmhqX0lqYWVVZ0ExdnlmendiYW1JSmViZTVWSFRNZ3NuUkFoMWE1d1BVOGpObnhHbXdjbU1kb1oydFdB?oc=5",
         "titulo": "Precio de la gasolina en Guatemala hoy: nueva rebaja este 26 de noviembre - Prensa Libre",
-        "titulo_es": "Precio de la gasolina en Guatemala baja con nueva rebaja del 26 de noviembre",
+        "titulo_es": "Precio de la gasolina en Guatemala baja este 26 de noviembre",
         "medio": "Google News ES",
         "publicado_at": "2026-11-26T18:09:04-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "El precio de la gasolina se redujo hoy en Guatemala, beneficiando a los consumidores y reflejando la política de precios locales.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "relevancia": 4,
+        "resumen_es": "La gasolina se redujo hoy, lo que baja el costo para los consumidores guatemaltecos.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 4,
+        "id": 15,
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9IbE5GYi1fVnNRb1lCZGVBSV9FbE5SeWpkTWJtN0VKVjBXUC1PbWJfZEtLSkE4eXBTbXhXMjJoZHF3Zkl3RjljNVpXSjFDdGVvbHFId2h5Q1I5bi13SzJxYTZ2Z2jSAXBBVV95cUxPak8wQm5uOFNpX1lzQXRsS250bDNfaHE3bl9tTW8zTkJvNnlGOXNMQmRmRm82cjQxeTZKLU9DQ1RSeVpmaEl4Q010RHE0aFNTWTNIQnNuX3g3MjBzOVQybUs0NktwUms3bG5nZWhyekgx?oc=5",
+        "titulo": "Key Russian oil hub on fire after drone attack – video, photos - Українська правда",
+        "titulo_es": "Centro de petróleo ruso se incendia tras ataque con drones",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-26T03:21:00-06:00",
+        "categoria": "infraestructura",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "El incendio en un importante hub ruso reduce la oferta de crudo, lo que puede elevar los precios internacionales y afectar a Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 5,
         "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZlRYU19ERFE4bndPem9uNjRTZ01SS1dzOURfaU9MV2JCY05RQjZEcFhYNXVPaVRJY1c4eC15dEl0QVY2ejRUMWRkUmc1cld5bTdPY1hyTWtDMDZ5V2w0b1FZTWtWM1pWVzMxSWRVMTRLTkNYS20ybDctYktxSDFOT21zaFAyZWMyZ2V4dkZGM0lZRHNyUXYtWnI2YkViazVaTlNoZGtUWDZoeko5RmdWYUhUWW5VQ2RPX2ppWWtfTnBpNXpNbnBMNXFyVXBqbDdhZnZpN0kwc0lKUktybGdTcVp1bmJub1hvTXVCVDN1Yk1Gd2ZhMXhBTmk5bjJBU1JKaGZPWQ?oc=5",
         "titulo": "Precio del galón de combustible en Guatemala sigue bajando: cuánto cuestan las gasolinas este 23 de noviembre y qué explica la reducción - Prensa Libre",
-        "titulo_es": "Continúa la caída del galón de combustible en Guatemala este 23 de noviembre",
+        "titulo_es": "Precio del galón de combustible sigue bajando en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-11-23T16:30:38-06:00",
         "categoria": "precios",
         "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Continúa la reducción del precio del galón, lo que alivia la carga económica de los guatemaltecos.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5HQWZTNUt5bkMwNHJpbWVIa3BfVG9UQk1laTk5ZWR4TGd3RWhFbGFLblBPMWVsZFdZTGNWY05lbjB6d0VqZnlVVVFWZU1XQUJqdURsZTJIOGExOE9SbXB6VFh2b2JQT2tqcDJ0X29WLVdnM3VSa2YxU0NaLXFMLUZFbllza1BK?oc=5",
+        "titulo": "Combustibles en Guatemala: MEM reporta baja en precios de gasolinas y diésel - Prensa Libre",
+        "titulo_es": "Bajan precios de gasolina y diésel en Guatemala según MEM",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-22T14:54:11-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "MEM reporta caída de precios de gasolina y diésel, reduciendo el gasto de los guatemaltecos.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 3,
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jejR6dHBIOHVZcFFvOEpmTzdfSDBSRUxCWVdzeEFGZHZ4WjNPYnZUT3U1V1VELWlZVzAtMzhucDYzSGNOenVfbjctbVcwb2Y2N1haX0lobVhsa3l5OEI4VDJSVE9CcnpzcUE?oc=5",
+        "titulo": "CONGRESO AMPLÍA EXENCIÓN DE IMPUESTOS A COMBUSTIBLES - Congreso de la República de Guatemala",
+        "titulo_es": "Congreso amplía exención de impuestos a combustibles",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-18T02:00:00-06:00",
+        "categoria": "finanzas",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "El Congreso amplía la exención de impuestos a combustibles, disminuyendo costos y presionando a la baja los precios locales.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 6,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+        "titulo": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+        "titulo_es": "Níger expulsa a CNPC de campos petroleros no desarrollados",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T11:30:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
         "relevancia": 3,
-        "resumen_es": "Los precios del galón siguen bajando, impulsados por la caída del crudo mundial, lo que reduce el gasto de los guatemaltecos.",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "resumen_es": "Níger retira a la empresa china de campos petroleros, lo que podría reducir la oferta mundial y elevar los precios del crudo importado por Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 20,
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWkFoT2hoVGJqemE0Q1pjd2dyM0RoaHRmNUUyMklYYXlaa0dGSU9CNmZscGROeTU5OEdqR19jVl9HeXN6aXgtaVl0Y2NVaTdmVW56Tm5zeUZXZzdsdk5wdkJqWkxud05mOXZjVnJYUDlnRDc1UGFPMmFncWdpeEkxams4NjlyOENuSl9aeUlIaDMyVWxWX1B2dlMtajJoTUpSSC01RFprdGhhaXFuYW11M3BaRW4zM29HVlVfYUVRaU9IdFNQVnZfRTBSLW9YNktCbUxoT2s3ZTNxM2NBSFgyQXA1c0M5UQ?oc=5",
-        "titulo": "“Lo que nos impacta desde afuera y lo sentimos cada semana es el precio de los combustibles”: Sigfrido Lee - Prensa Libre",
-        "titulo_es": null,
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-30T04:02:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "“Lo que nos impacta desde afuera y lo sentimos cada semana es el precio de los combustibles”: Sigfrido Lee &",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 21,
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTXZnd3IzZG1jVzdSMlR1VW81LUtVQzlsVGJyNVJFNVF1aGJhMHl1OVdaVlhYQTBSR2t3QnlCSkZPaGZqN0tOUlo3OUZwSzFqdmZ4M0JHVkVWaHpwMjV4TTBqYWVPWFhPMzk4dmtQQ2YtRTJlcE56WjF5S2ZjUWZkMmxOd2pDR3pVYVRPSFE2MA?oc=5",
-        "titulo": "Ukraine says Russia wants oil in Black Sea grain truce - Yahoo",
-        "titulo_es": null,
+        "id": 8,
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRnUyM1RFVmZyUEx0Zm9VTWgydlhsNTJPY21zMWNVdGg2N1o2Q2ZiSXVNcUFkTzluaVRaQ3h5Z3FGRzJtbXE0bHNBVEFQcC1YbGR6TGItTzRnYi15SHlBWnBuV3ZyMkpqWjliSE1vRjFrd2ZQOHM3Q0V4cjQ2Zzc2TlhmRmhoWXZXZHlyVzZlb0gxdmJoUVhqaXRubmFpWUVZa3BTUUJkcnl4RjhpN1dPOTFHMjZXMDNXaUE?oc=5",
+        "titulo": "Iraq leans toward OPEC suspension after capacity review dispute: What to know - Al-Monitor",
+        "titulo_es": "Irak considera suspender su participación en la OPEP tras disputa de capacidad",
         "medio": "Google News EN",
-        "publicado_at": "2026-11-30T03:51:22-06:00",
-        "categoria": null,
+        "publicado_at": "2026-11-30T10:01:10-06:00",
+        "categoria": "geopolitica",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Ukraine says Russia wants oil in Black Sea grain truce Yahoo",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "relevancia": 3,
+        "resumen_es": "La posible suspensión de Irak de la OPEP podría alterar la oferta global de crudo, influyendo en los precios de importación de Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 22,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Cuts-LNG-Imports-as-High-Global-Gas-Prices-Bite.html",
-        "titulo": "China Cuts LNG Imports as High Global Gas Prices Bite",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T03:45:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "China is on track to import lower volumes of liquefied natural gas in November as comfortably high gas inventories and high spot LNG prices have reduced purchases in recent weeks despite the coming winter. Chinese LNG imports are set to be some 5.9 million tons in November, down by 15% compared to the official data for year-ago volumes, Bloomberg reported on Monday, citing data from Kpler. LNG imports have ticked up in November compared to October’s 5.5 million tons, but they are still lower th",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 23,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/PetroChina-Bets-63-Billion-on-Ethylene-Despite-Global-Supply-Glut.html",
-        "titulo": "PetroChina Bets $6.3 Billion on Ethylene Despite Global Supply Glut",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T02:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "PetroChina, the state-controlled oil and gas major, plans to invest the equivalent of $6.3 billion in two ethylene plants, targeting completion by 2030, Reuters has reported, citing company officials. The plants will use ethane and propane as feedstock to produce ethylene, a key building block for plastics, even as global ethylene overcapacity has prompted plant closures in Europe, where production costs are higher. PetroChina, Reuters noted in its report, pumps as much as 60% of China’s total n",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 24,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Head-for-Monthly-Loss-Despite-Escalating-Middle-East-Tensions.html",
-        "titulo": "Oil Prices Head for Monthly Loss Despite Escalating Middle East Tensions",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T00:30:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Crude oil prices were set for a monthly loss despite a recent rebound that followed an extended decline caused by forecasts of a glut. At the time of writing, Brent crude was trading at $96.31 per barrel, with West Texas Intermediate at $84.14 per barrel. Both were up from lows touched earlier in November but significantly lower than October peaks over $100 per barrel for both benchmarks. Crude this month received support from intensified tanker attacks in the Strait of Hormuz, with Iranian offi",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
-      },
-      {
-        "id": 25,
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNSGhwQWxkWEVqMlRUekwtbXlXRHdEWGx6WHNNTmdVU1FwbERJQWFkejNyMG5EOGNpWm8wVDBvMFRBamthajdObXRJencyY1pfeDBkUmZEVjBvVjVWQzF2b0thOURDdDVUN2c4Sy1rcHVodGRaZ1QxdUlUZUJBU1lOeDhJcmxBaWNBdG4wbFBmZXIxdHg4Rjd4Uzg5Y25EaEkzdzVKWHY3c1JMcEdIMHEzSFEybElJQlFLNVZTT1lUS1RXdGtzVndPNEFKUUhwbzdfaFVjNldzR1BLdzlPajBTSDBIOEtBUko4bmhsMnM4ejg1ZERnRUNr?oc=5",
-        "titulo": "Irán raciona electricidad y reduce subsidios al pan y la gasolina mientras aumenta la presión económica de Estados Unidos - Prensa Libre",
-        "titulo_es": null,
+        "id": 14,
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT1BndDJhVEk1YXlVWlhtTFUwUjF1ZHowVW1JQ1BFRllCQkhsbVVWUzlxZmlyS25HUnFRLU83MlNuUDJaMVk5aUNZQ3pidW4xbm9lNV9YVVNrMzJla1diVDIyWTNMR1JjMm5fazZIY2VWZGJ2WEtzZEZ3aGgwY0R6YXdFRVdHUHUtRHFVS0dkaHc1dw?oc=5",
+        "titulo": "HUR informa de un nuevo ataque contra una refinería en Kubán - Mezha.net",
+        "titulo_es": "HUR reporta nuevo ataque a refinería en Kubán",
         "medio": "Google News ES",
-        "publicado_at": "2026-11-30T00:05:00-06:00",
-        "categoria": null,
+        "publicado_at": "2026-11-26T09:28:34-06:00",
+        "categoria": "infraestructura",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Irán raciona electricidad y reduce subsidios al pan y la gasolina mientras aumenta la presión e",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "relevancia": 3,
+        "resumen_es": "El ataque a la refinería rusa aumenta la incertidumbre del suministro de petróleo, pudiendo presionar al alza los precios globales que afectan a Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       },
       {
-        "id": 26,
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVUJNUGFkcG1fY0I4ZmVtLW5fSGxwOVp4Q1E3cDFrVTRjc2NQaE9MUTAwaGpHMW9oYnBGS0hSUkFiUm1CM2k3bEVISXBKUExiTWpKaGI2dkprNmR5LTZOUWtNNnJjOWZhR1RZLUhITEVWV2JORnAtd3RlUEZFZW1uelN3d3BKNE9MS2hZ?oc=5",
-        "titulo": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull - gCaptain",
-        "titulo_es": null,
+        "id": 7,
+        "url": "https://oilprice.com/Energy/Energy-General/IEA-Warns-Harsh-Winter-Could-Send-European-Energy-Bills-Soaring.html",
+        "titulo": "IEA Warns Harsh Winter Could Send European Energy Bills Soaring",
+        "titulo_es": "IEA advierte que un invierno severo elevará facturas energéticas en Europa",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T11:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "La advertencia de la IEA sobre mayor demanda europea podría impulsar los precios internacionales del petróleo, impactando indirectamente a Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 9,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-IPO-Raises-2-Billion-Amid-Strong-Interest.html",
+        "titulo": "Dangote Refinery IPO Raises $2 Billion Amid Strong Interest",
+        "titulo_es": "IPO de la refinería Dangote recauda 2 000 millones de dólares",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T08:30:00-06:00",
+        "categoria": "infraestructura",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "La ampliación de capital de la refinería nigeriana aumenta su capacidad, lo que podría incrementar la oferta mundial de productos refinados y moderar precios para Guatemala.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
+        "titulo": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
+        "titulo_es": "Ataque a la refinería Novoshakinsk: ¿es legal el golpe ucraniano?",
         "medio": "Google News EN",
-        "publicado_at": "2026-11-29T21:10:50-06:00",
+        "publicado_at": "2026-11-28T10:20:54-06:00",
+        "categoria": "infraestructura",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "El ataque a la refinería rusa genera tensiones que podrían afectar la oferta de crudo, con posible impacto indirecto en los precios guatemaltecos.",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
+      },
+      {
+        "id": 18,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Japan-Expects-Little-Change-in-Middle-East-Crude-Share-for-2027.html",
+        "titulo": "Japan Expects Little Change in Middle East Crude Share for 2027",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T10:30:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Satellites Show Saudi Oil Loadings In Gulf Pick Up After Lull gCaptain",
-        "fetched_at": "2026-11-30T04:54:42-06:00"
+        "resumen_es": "Japan is not expected to change the share of Middle Eastern crude term supplies in 2027 compared to 2026, despite the Iran war and the disruption to oil supply. Japan, a major oil and LNG importer, earlier this year scrambled to secure supplies after the Strait of Hormuz disruption hit deliveries and prompted a rush to alternative supply. “The decision on 2027 crude oil term contracts with Middle Eastern oil producers rests with each refiner, but I don’t expect this to result in a significant ch",
+        "fetched_at": "2026-11-30T11:55:30-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 10,
-      "total_hoy": 37,
+      "titulos_es_hoy": 15,
+      "total_hoy": 43,
       "error": null,
       "key_fp": {
         "GEMINI_API_KEY": "AQ.A*** len=53 sha=a31a3d48",
