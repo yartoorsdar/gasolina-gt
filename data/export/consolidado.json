@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-01T00:36:30-06:00",
+  "actualizado_at": "2026-12-01T04:54:51-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-11-30",
   "productos": {
@@ -13,7 +13,7 @@
         "fecha": "2026-11-30",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-01T00:35:03-06:00",
+        "fetched_at": "2026-12-01T04:53:52-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1195,7 +1195,7 @@
             "fecha": "2026-11-30",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1292,7 +1292,7 @@
             "fecha": "2026-11-25",
             "precio": 28.29,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1368,7 +1368,7 @@
         "fecha": "2026-11-30",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-01T00:35:03-06:00",
+        "fetched_at": "2026-12-01T04:53:52-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -2558,7 +2558,7 @@
             "fecha": "2026-11-30",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2655,7 +2655,7 @@
             "fecha": "2026-11-25",
             "precio": 30.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2723,7 +2723,7 @@
         "fecha": "2026-11-30",
         "precio": 35.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-01T00:35:03-06:00",
+        "fetched_at": "2026-12-01T04:53:52-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3905,7 +3905,7 @@
             "fecha": "2026-11-30",
             "precio": 35.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4002,7 +4002,7 @@
             "fecha": "2026-11-25",
             "precio": 39.69,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-01T00:35:03-06:00",
+            "fetched_at": "2026-12-01T04:53:52-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4068,9 +4068,9 @@
       "orden": 4,
       "actual": {
         "fecha": "2026-12-01",
-        "precio": 84.16,
+        "precio": 83.78,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-01T00:35:50-06:00",
+        "fetched_at": "2026-12-01T04:54:17-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -5200,7 +5200,7 @@
         },
         {
           "fecha": "2026-12-01",
-          "precio": 84.16
+          "precio": 83.78
         }
       ],
       "mensual": [],
@@ -5221,7 +5221,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 85.42,
+          "promedio": 85.41,
           "dias": 259,
           "meses": null,
           "fuente": "diario"
@@ -5232,9 +5232,9 @@
           "nombre": "Spot",
           "actual": {
             "fecha": "2026-12-01",
-            "precio": 84.16,
+            "precio": 83.78,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-01T00:35:50-06:00",
+            "fetched_at": "2026-12-01T04:54:17-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5361,7 +5361,7 @@
             },
             {
               "fecha": "2026-12-01",
-              "precio": 84.16
+              "precio": 83.78
             }
           ]
         }
@@ -5407,7 +5407,7 @@
       }
     },
     "observaciones_7d": 32,
-    "notas_leidas": 249,
+    "notas_leidas": 250,
     "medios": [
       "agn.gt",
       "chapintv.com",
@@ -5430,163 +5430,189 @@
     "total": 44,
     "top": [
       {
-        "id": 6,
+        "id": 4,
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Climb-as-Iran-Intensifies-Attacks-on-Tankers.html",
         "titulo": "Oil Prices Climb as Iran Intensifies Attacks on Tankers",
-        "titulo_es": "Los precios del crudo suben por intensos ataques iraníes a buques",
+        "titulo_es": "Precios del crudo suben por intensos ataques iraníes a buques en Hormuz",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-01T00:00:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Los precios del crudo suben tras los ataques iraníes a buques en el estrecho de Hormuz, amenazando la oferta mundial y elevando los costos de importación para Guatemala.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 8,
-        "url": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
-        "titulo": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
-        "titulo_es": "Los hutíes presentan una nueva propuesta de paz a Arabia Saudí a través de Omán",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T15:00:00-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los renovados ataques con misiles balísticos y drones hutíes contra ciudades y territorio saudíes llevan meses desatados, lo que ha ocasionado importantes pérdidas de vidas y recursos para los saudíes, al tiempo que el Gobierno yemení respaldado por Riad lucha por mantener sus posiciones. El lunes, un portavoz hutí confirmó a Al Jazeera que el grupo ha presentado una propuesta de paz para poner fin al conflicto, con Omán como mediador.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 13,
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNnhTU3BLVTVyamJ2UlZLb19BWHUwZzVTQXB6N1ZXeXFfS1NlWUVUVy1wWVFfQmlhT21UZlh0TFZzS0RkMWFYaFBNSVZEckxhSWJ1NDJlc2tVWXdZN1lQTDhYYVNvcC1aODlBeHhzVWE5SUNqRUMxMjA1LWI1aXlpak1zVEFnYjd1QXBFZll5MzY?oc=5",
-        "titulo": "Petróleo sube hacia los 100 dólares por ataques en Oriente Medio - Xpectro",
-        "titulo_es": "Petróleo sube hacia los 100 dólares por ataques en Oriente Medio - Xpectro",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-27T07:12:30-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Petróleo sube hacia los 100 dólares por ataques en Oriente Medio Xpectro",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 15,
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcWdHMmJWaHFYcUZXZzRHQjhwd0htdXFJZ3FJbmNZVzBrVVJnN3VONHVWeFdIM2w0QlF1VzF5RndpYVpSbG1abnV3NU5CTzhVN21ZS05heG9qSFRnMWU3Rkw5V1NjT1FtOTlPOXZqREs0SFJYQ2NmSTBSSVRYZVF3SFNxMGFzOUdWSXRteml3dGsyazAyNDM5Nkl6MDJRb1JBVzhxdXVJSmh4SzA3OWtyMHl5WQ?oc=5",
-        "titulo": "El petróleo de Texas sube un 1,47% tras ataque a una refinería saudí - Banca y Negocios",
-        "titulo_es": "El petróleo de Texas sube un 1,47% tras ataque a una refinería saudí - Banca y Negocios",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-26T21:49:35-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El petróleo de Texas sube un 1,47% tras ataque a una refinería saudí Banca y Negocios",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "resumen_es": "Irán incrementa ataques a petroleros en el estrecho de Hormuz, elevando los precios internacionales del crudo, lo que encarece las importaciones guatemaltecas.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzYtQkQ5TEFWY1NIY2QxSlEweDJVQ09YeGRGYmFpX1RQbU0zNzZ3T19YVU5VdUc2bHZYRXNTcVY2NWVZRFdpejBwcVFrSWQ1U0taZlV6WXBHS0FKZF9wODRmSEpUN3ZxbjFQd3g5VEZJQXlrWmhqX0lqYWVVZ0ExdnlmendiYW1JSmViZTVWSFRNZ3NuUkFoMWE1d1BVOGpObnhHbXdjbU1kb1oydFdB?oc=5",
         "titulo": "Precio de la gasolina en Guatemala hoy: nueva rebaja este 26 de noviembre - Prensa Libre",
-        "titulo_es": "Nueva rebaja del precio de la gasolina en Guatemala el 26 de noviembre",
+        "titulo_es": "Guatemala rebaja precio de la gasolina el 26 de noviembre",
         "medio": "Google News ES",
         "publicado_at": "2026-11-26T18:09:04-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El precio de la gasolina se redujo el 26 de noviembre, lo que disminuye el costo para los consumidores guatemaltecos.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 5,
-        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOZlRYU19ERFE4bndPem9uNjRTZ01SS1dzOURfaU9MV2JCY05RQjZEcFhYNXVPaVRJY1c4eC15dEl0QVY2ejRUMWRkUmc1cld5bTdPY1hyTWtDMDZ5V2w0b1FZTWtWM1pWVzMxSWRVMTRLTkNYS20ybDctYktxSDFOT21zaFAyZWMyZ2V4dkZGM0lZRHNyUXYtWnI2YkViazVaTlNoZGtUWDZoeko5RmdWYUhUWW5VQ2RPX2ppWWtfTnBpNXpNbnBMNXFyVXBqbDdhZnZpN0kwc0lKUktybGdTcVp1bmJub1hvTXVCVDN1Yk1Gd2ZhMXhBTmk5bjJBU1JKaGZPWQ?oc=5",
-        "titulo": "Precio del galón de combustible en Guatemala sigue bajando: cuánto cuestan las gasolinas este 23 de noviembre y qué explica la reducción - Prensa Libre",
-        "titulo_es": "Continúa la caída del precio del galón de combustible en Guatemala",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-23T16:30:38-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los precios del galón continúan descendiendo, impulsados por la caída del crudo y la política fiscal, beneficiando a los guatemaltecos.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "relevancia": 5,
+        "resumen_es": "El gobierno reduce el precio de la gasolina a nivel nacional, lo que baja el costo para los consumidores guatemaltecos.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
         "id": 2,
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5HQWZTNUt5bkMwNHJpbWVIa3BfVG9UQk1laTk5ZWR4TGd3RWhFbGFLblBPMWVsZFdZTGNWY05lbjB6d0VqZnlVVVFWZU1XQUJqdURsZTJIOGExOE9SbXB6VFh2b2JQT2tqcDJ0X29WLVdnM3VSa2YxU0NaLXFMLUZFbllza1BK?oc=5",
         "titulo": "Combustibles en Guatemala: MEM reporta baja en precios de gasolinas y diésel - Prensa Libre",
-        "titulo_es": "Baja de precios de gasolina y diésel reportada por el MEM en Guatemala",
+        "titulo_es": "Baja precios de gasolina y diésel en Guatemala según MEM",
         "medio": "Google News ES",
         "publicado_at": "2026-11-22T14:54:11-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El Ministerio de Energía y Minas informó una caída de precios de gasolina y diésel, reduciendo el gasto de los usuarios en Guatemala.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "relevancia": 5,
+        "resumen_es": "El Ministerio de Energía y Minas anuncia disminución de precios de gasolina y diésel, reduciendo el gasto de transporte en el país.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
         "id": 3,
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9jejR6dHBIOHVZcFFvOEpmTzdfSDBSRUxCWVdzeEFGZHZ4WjNPYnZUT3U1V1VELWlZVzAtMzhucDYzSGNOenVfbjctbVcwb2Y2N1haX0lobVhsa3l5OEI4VDJSVE9CcnpzcUE?oc=5",
-        "titulo": "CONGRESO AMPLÍA EXENCIÓN DE IMPUESTOS A COMBUSTIBLES - Congreso de la República de Guatemala",
-        "titulo_es": "Congreso amplía exención de impuestos a los combustibles",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-18T02:00:00-06:00",
-        "categoria": "finanzas",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El Congreso amplió la exención de impuestos a los combustibles, lo que debería bajar los precios al consumidor.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 4,
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLWF6Q2pLWVRqZk9NMXB6VnlJM3dVZEhZbkdQalltZXRkVGttbTE0eGZiUWZELUJ4cEw1N3ozbkFaRklpUjJCd3p0eXhhWDkxVEN1bEZGaTk4bXlxNmtlU0lOTmxRNWgxNnZyOU5QbFVYQVZTNDRzS1lCeDl6eV9fbC1WQmJRR3pfZzVVSHRBaV9La3F5WDR4U0JudURRYjdRSElJOTFoYTloTWxiZzRTV2NYYmdvQzcyeEtBcjQ1ZG91OXU3NGtEdEd6NXNwZFMtMzBmMTg3NVl3VFRqVEE?oc=5",
         "titulo": "Precio de gasolina en Guatemala hoy, 16 de noviembre: regular baja hasta Q28.49 - Prensa Libre",
-        "titulo_es": "Precio de la gasolina regular baja a Q28.49 el 16 de noviembre",
+        "titulo_es": "Gasolina regular baja a Q28.49 el 16 de noviembre en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-11-16T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "El precio regular de gasolina bajó a Q28.49, reduciendo el costo del transporte en el país.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "relevancia": 5,
+        "resumen_es": "El precio de la gasolina regular cae a Q28.49, reflejando la tendencia a la baja del mercado interno y beneficiando a los usuarios.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
         "id": 7,
-        "url": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
-        "titulo": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
-        "titulo_es": "Agricultores de maíz exigen mayor uso de etanol E‑15 en EE. UU.",
+        "url": "https://oilprice.com/Energy/Crude-Oil/Iraq-Threatens-to-Quit-OPEC-After-Fresh-Dispute-Over-Oil-Production-Quotas.html",
+        "titulo": "Iraq Threatens to Quit OPEC After Fresh Dispute Over Oil Production Quotas",
+        "titulo_es": "Irak amenaza con abandonar la OPEP por disputa de cuotas de producción",
         "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T16:00:00-06:00",
-        "categoria": "demanda",
+        "publicado_at": "2026-11-30T12:00:00-06:00",
+        "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Los agricultores de maíz presionan para ampliar el uso de etanol E‑15 en EE. UU., lo que podría aumentar la demanda global de etanol y afectar los precios internacionales del combustible.",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "relevancia": 4,
+        "resumen_es": "Irak considera salir de la OPEP tras desacuerdo con Arabia Saudita, lo que podría alterar la oferta mundial de petróleo y afectar los precios de importación en Guatemala.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
-        "id": 19,
+        "id": 10,
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9IZXdwZThzWXczZ09NUldnMTgxXy1pd0YxT25lSklVZWZnNmdYUEpZOHlDa2p6WG1kOWtfRHYtYUJLWnY4V19yQTQ4MnoxdGE4ZHlVYmJ5RnloLWFjcVVNYlZDa0h2V1NfSmhHbmx0VGdHeVhzQnNWcW90dHQ?oc=5",
+        "titulo": "Ministerio saudí: ataque afecta a una refinería | 27 nov 2026 - www.tmgm.com",
+        "titulo_es": "Ataque saudí afecta a una refinería, según el Ministerio",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-27T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Un ataque en Arabia Saudí daña una refinería clave, reduciendo la oferta de crudo y potencialmente aumentando los precios de importación en Guatemala.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 8,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Niger-Strips-Chinas-CNPC-of-Undeveloped-Oil-Fields.html",
+        "titulo": "Niger Strips China’s CNPC of Undeveloped Oil Fields",
+        "titulo_es": "Níger expulsa a CNPC de campos petroleros no desarrollados",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T11:30:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "El gobierno de Níger retira a la empresa china CNPC de bloques de petróleo, generando incertidumbre en la oferta global y posible presión al alza de precios para importadores guatemaltecos.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 9,
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9HMi1TM25fN2phTVloTUhQa29ZWlJWOGkyeDRBbXJrLXBnSHNQY1ZYaFZVbTRmcVVQOFFwMnVuM1VkOVFHZEJOU0tnajR2SXVWamg3U0k1ZTJFcm9KXzlUNmExSkR3blZtSFVsWTRCdXhUYVpJR2ZlMg?oc=5",
+        "titulo": "Novoshakinsk Oil Refinery Attack: Was Ukraine’s Strike Lawful? - Diplomacy and Law",
+        "titulo_es": "Ataque a la refinería de Novoshakinsk: ¿es legal la acción ucraniana?",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-28T10:20:54-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "Ucrania golpea la refinería rusa de Novoshakinsk, provocando interrupciones en la producción de crudo que pueden elevar los precios internacionales y repercutir en Guatemala.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 5,
+        "url": "https://oilprice.com/Alternative-Energy/Biofuels/Corn-Farmers-Want-More-Ethanol-in-Your-Gas-Refiners-Say-Youll-Pay-for-It.html",
+        "titulo": "Corn Farmers Want More Ethanol in Your Gas. Refiners Say You'll Pay for It",
+        "titulo_es": "Agricultores de maíz presionan por mayor uso de etanol en gasolina",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T16:00:00-06:00",
+        "categoria": "oferta",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "Productores de maíz EE. UU. buscan ampliar el uso de etanol E‑15, lo que podría aumentar costos de combustible importado y afectar precios en Guatemala.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 6,
+        "url": "https://oilprice.com/Geopolitics/Middle-East/Houthis-Submit-New-Peace-Proposal-to-Saudi-Arabia-Through-Oman.html",
+        "titulo": "Houthis Submit New Peace Proposal to Saudi Arabia Through Oman",
+        "titulo_es": "Los hutíes presentan nueva propuesta de paz a Arabia Saudita vía Omán",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-11-30T15:00:00-06:00",
+        "categoria": "diplomacia",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "Los hutíes ofrecen un plan de paz que podría reducir la inestabilidad en el Golfo, pero su impacto directo en los precios del crudo para Guatemala es limitado.",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 16,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Rystad-Warns-of-Massive-5-Million-Bpd-Oil-Glut-in-2027.html",
+        "titulo": "Rystad Warns of Massive 5 Million Bpd Oil Glut in 2027",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-01T04:00:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "The oil market faces such a significant surplus next year that the OPEC+ group may end up cutting collective supply, according to consultancy Rystad Energy. Rising supply from the Middle East and from the Americas amid reduced demand due to this year’s high prices could tip the oil market into a surplus of as much as 5 million barrels per day (bpd) in 2027, Lin Ye, vice president of oil markets at Rystad Energy, told Bloomberg Television on Tuesday. The analyst, however, warned of continued risk",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 17,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Asias-Crude-Oil-Imports-Hit-Record-High-as-Middle-Eastern-Shipments-Rebound.html",
+        "titulo": "Asia’s Crude Oil Imports Hit Record High as Middle Eastern Shipments Rebound",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-01T02:45:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "Asia’s seaborne crude oil imports hit a record high of 28.40 million barrels daily last month, as shipments from the Middle East rebounded, data from Kpler cited by Reuters’ Clyde Russell has shown. The November 2026 total is up from 26.84 million barrels daily for October and from a previous high of 27.59 million barrels daily recorded for December 2025, the data showed. However, as Russell noted in his report, much of the additional oil left the Middle East in September and October, when flows",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
+      },
+      {
+        "id": 31,
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQV1duX25YZG5mdVpwMjRySUJVOEpmN09QUy1BVDJPcXBnZFJCU3dqeG1oRlJSNDlEdllXLW9RaU9qVGlhakR5Y1NwZF81Y2I4TUlLVzQ3RGxqZ2MzNHV3eVlUMHlzRXpfcUd6dXk4M0l5OTY3NUI0YkZfZmFjUGFrS3kzWG9MQTlmT1ZZdGhNY3VRdnpoeGVWS0V1ekxkeXhkaU9sR3JCakZZempWWUR2VGtwbklEeW0wbmJ4c2NqWG1wUGRIQkE?oc=5",
-        "titulo": "Oil rebounds as fresh Hormuz attacks offset global supply glut concerns - Investing.com",
+        "titulo": "Oil rebounds as fresh Hormuz attacks offset global supply surplus expectations - Investing.com",
         "titulo_es": null,
         "medio": "Google News EN",
         "publicado_at": "2026-11-30T23:47:46-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Oil rebounds as fresh Hormuz attacks offset global supply glut concerns Investing.com",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "resumen_es": "Oil rebounds as fresh Hormuz attacks offset global supply surplus expectations Investing.com",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
-        "id": 33,
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRzhJTEdzdkJPVUE5ejBhaURXc1J5SGR5dHJzTmdLb2FGMEUxY2xxOHV3c0tEekxFVXRQb2R6U1JZNklfVlZQVVRpTkxtS0FUZllieG1QX2ZnREF2OTFHNTU5bEVNdHlfMkxzM0VUR0l3ejc1QjlrZTdFYVE5b3QzdURXdjRBdWhOWlRsUtIBkgFBVV95cUxOZzBLTUhZWWllS2YtclE2VG50LW1QU25EcE83d245ZzlNU092c2RoRGIzNFB1bGNMUC0tVUFydzBmWGU5TExNZlBtaVI3Y2tCOXBxbUN3bmdJa1VmcW9XaXJYSUJoLWJXYmcwYTZhMUZEOGNpd0lzRk1qVUx5bWdjM3MwRWdaX3dpbEVGRnQ1ZFJPUQ?oc=5",
-        "titulo": "Oil edges higher as Mideast disruptions counter supply glut concern - CNBC",
+        "id": 18,
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28?oc=5",
+        "titulo": "Oil rises as Mideast disruptions counter supply glut concern - Reuters",
         "titulo_es": null,
         "medio": "Google News EN",
-        "publicado_at": "2026-11-30T22:55:00-06:00",
+        "publicado_at": "2026-11-30T19:45:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Oil edges higher as Mideast disruptio",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "resumen_es": "Oil rises as Mideast disruptions counter supply glut concern Reuters",
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       },
       {
-        "id": 20,
+        "id": 19,
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv?oc=5",
         "titulo": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open - WSJ",
         "titulo_es": null,
@@ -5596,33 +5622,7 @@
         "pais": null,
         "relevancia": null,
         "resumen_es": "Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open WSJ",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 21,
-        "url": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
-        "titulo": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T19:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Back in September, the U.S. Federal Reserve announced a 0.25% rate hike to a target range of 3.75-4.00%, marking its first rate hike in three years thanks to surging inflation amid high energy prices. Overall U.S. energy prices were up more than 20% year-over-year in September, with the Iran and Ukraine wars leading to massive supply disruptions and Oil & Gas price spikes. Meanwhile, the latest inflation report revealed that consumer prices are still increasing at a rapid clip, with U.S. inflati",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
-      },
-      {
-        "id": 34,
-        "url": "https://oilprice.com/Energy/Energy-General/El-Nio-Is-Spoiling-the-Party-for-Natural-Gas-Bulls.html",
-        "titulo": "El Niño Is Spoiling the Party for Natural Gas Bulls",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-11-30T18:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Meteorological winter in the Northern Hemisphere begins Tuesday, and the good news is that an El Niño pattern is forecast to keep temperatures in parts of the US above their 30-year seasonal averages through the first half of December. The warmer outlook sent US natural gas futures for January delivery tumbling 4.6% on Friday to $3.491 per million British thermal units, extending a decline from around $3.70 in mid-November. Bloomberg cited private weather forecaster Commodity Weather Group, whic",
-        "fetched_at": "2026-12-01T00:36:29-06:00"
+        "fetched_at": "2026-12-01T04:54:50-06:00"
       }
     ],
     "llm": {
