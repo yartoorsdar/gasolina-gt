@@ -79,7 +79,8 @@ try {
 
   // 10 personas distintas a la vez
   const r10 = await Promise.all(Array.from({ length: 10 }, (_, i) =>
-    post({ producto: 'regular', tipo: 'otro', precio: 43.2 + i * 0.01, token: tok(i) }, `10.2.0.${i}`)));
+    // 'coincide': un precio escrito fijo queda > Q15 del oficial cuando el precio real cambia
+    post({ producto: 'regular', tipo: 'coincide', token: tok(i) }, `10.2.0.${i}`)));
   assert.deepEqual(r10.map((r) => r.status), Array(10).fill(201));
   paso('10 personas votando a la vez: 10 votos guardados (201)');
 

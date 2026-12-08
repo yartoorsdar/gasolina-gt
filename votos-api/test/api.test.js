@@ -237,7 +237,7 @@ test('el export cumple el contrato que lee collector/calibracion.py (validado co
 test('el resumen se calcula con la misma lógica y trae caché corta', async () => {
   const env = entorno();
   const precios = [38.6, 38.7, 38.65, 38.75, 38.7, 38.68, 38.72, 38.66, 38.71, 38.69, 38.7, 38.67];
-  for (let i = 0; i < precios.length; i++) await votar(env, 400 + i, { tipo: 'otro', precio: precios[i] }, { fetchFn: oficialOk });
+  for (let i = 0; i < precios.length; i++) await votar(env, 400 + i, { tipo: 'otro', precio: precios[i] }, { fetchFn: oficialOk, ip: `10.4.${i}.1` });
   // el oficial es 43.29 y la comunidad reporta ~38.69: posible cambio (pero el voto lejano >15 no aplica: la diferencia es 4.6)
   const r = await llamar(env, 'GET', '/api/resumen');
   assert.equal(r.estado, 200);
@@ -254,7 +254,7 @@ test('el resumen se calcula con la misma lógica y trae caché corta', async () 
 
 test('10 personas distintas votando a la vez: los 10 votos quedan guardados', async () => {
   const env = entorno();
-  const r = await Promise.all(Array.from({ length: 10 }, (_, i) => votar(env, 500 + i, { tipo: 'otro', precio: 43.2 + i * 0.01 })));
+  const r = await Promise.all(Array.from({ length: 10 }, (_, i) => votar(env, 500 + i, { tipo: 'otro', precio: 43.2 + i * 0.01 }, { ip: `10.5.${i}.1` })));
   assert.ok(r.every((x) => x.estado === 201), JSON.stringify(r.map((x) => x.estado)));
   const n = (await env.DB.prepare("SELECT COUNT(*) AS n FROM votos WHERE producto = 'regular'").first()).n;
   assert.equal(n, 10);
@@ -266,4 +266,29 @@ test('10 toques simultáneos de la misma persona: solo uno cuenta', async () => 
   assert.equal(r.filter((x) => x.estado === 201).length, 1);
   assert.equal(r.filter((x) => x.estado === 409).length, 9);
   assert.equal((await env.DB.prepare('SELECT COUNT(*) AS n FROM votos').first()).n, 1);
+});
+
+// ── abuso desde una sola conexión ──────────────────────────
+
+test('una sola IP no puede fabricar más de 6 votantes por producto y día', async () => {
+  const env = entorno();
+  const r = [];
+  for (let i = 0; i < 9; i++) r.push((await votar(env, 700 + i, { tipo: 'otro', precio: 45.0 }, { ip: '10.7.7.7' })).estado);
+  assert.deepEqual(r, [201, 201, 201, 201, 201, 201, 429, 429, 429]);
+  // otro producto desde la misma IP sí puede votar (el tope es por producto)
+  assert.equal((await votar(env, 700, { producto: 'superior' }, { ip: '10.7.7.7' })).estado, 201);
+  // un voto repetido (409) no gasta cupo
+  const env2 = entorno();
+  for (let k = 0; k < 8; k++) await votar(env2, 800, {}, { ip: '10.8.8.8' });
+  for (let i = 1; i < 6; i++) assert.equal((await votar(env2, 800 + i, {}, { ip: '10.8.8.8' })).estado, 201);
+});
+
+test('zona no se guarda y el identificador del dispositivo cambia cada día', async () => {
+  const env = entorno();
+  await votar(env, 900, { zona: 'llamame al 5555-1234' });
+  await votar(env, 900, {}, { ahora: new Date(AHORA.getTime() + 24 * 3600 * 1000) });
+  const { results } = await env.DB.prepare('SELECT zona, dispositivo FROM votos ORDER BY ts').all();
+  assert.equal(results.length, 2);
+  assert.ok(results.every((v) => v.zona === null));
+  assert.notEqual(results[0].dispositivo, results[1].dispositivo);
 });

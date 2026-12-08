@@ -60,7 +60,8 @@ def main() -> int:
     from collector.db import hace_dias_gt, hoy_gt
 
     descargar(
-        [hace_dias_gt(1), hoy_gt()],
+        # 4 días: si fallan todos los runs de un día, sus votos llegan al siguiente (idempotente)
+        [hace_dias_gt(3), hace_dias_gt(2), hace_dias_gt(1), hoy_gt()],
         os.environ.get("VOTOS_EXPORT_TOKEN", "").strip(),
         os.environ.get("VOTOS_API_URL", API_POR_DEFECTO).rstrip("/"),
     )

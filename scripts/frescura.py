@@ -12,11 +12,15 @@ Cualquier duda o error = saltar=false (mejor un run de más que uno de menos).
 
 import json
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 CONSOLIDADO = Path(__file__).resolve().parent.parent / "data" / "export" / "consolidado.json"
 HORAS_FRESCO = 6   # > retraso máximo del cron de GitHub tras el run de las 11:52 y < 7 h entre runs
+# Horarios de los runs puntuales de Cloudflare (hora de Guatemala). El 8-dic GitHub retrasó
+# su cron ~13 h y corrió a las 22:51 GT: la regla de 6 h no lo saltó y gastó cuota.
+HORARIOS_GT = ((4, 52), (11, 52))
+_GT = timezone(timedelta(hours=-6))
 
 
 def edad_horas(ruta: Path = CONSOLIDADO, ahora: datetime | None = None) -> float | None:
@@ -31,12 +35,28 @@ def edad_horas(ruta: Path = CONSOLIDADO, ahora: datetime | None = None) -> float
     return (ahora - actualizado).total_seconds() / 3600
 
 
+def ultimo_horario(ahora: datetime) -> datetime:
+    """Último horario programado (HORARIOS_GT) que ya pasó, en hora de Guatemala."""
+    local = ahora.astimezone(_GT)
+    candidatos = [local.replace(hour=h, minute=m, second=0, microsecond=0) - timedelta(days=d)
+                  for d in (0, 1) for h, m in HORARIOS_GT]
+    return max(c for c in candidatos if c <= local)
+
+
 def decidir(evento: str, ruta: Path = CONSOLIDADO, ahora: datetime | None = None, horas: float = HORAS_FRESCO) -> bool:
-    """True = saltar el run. Solo el evento `schedule` puede saltarse; todo lo demás corre siempre."""
+    """True = saltar el run. Solo el evento `schedule` puede saltarse; todo lo demás corre siempre.
+
+    Se salta si el consolidado tiene menos de `horas` o si se generó DESPUÉS del último
+    horario programado (ese run ya trajo los datos; uno más no aporta nada nuevo)."""
     if evento != "schedule":
         return False
+    ahora = ahora or datetime.now(timezone.utc)
     edad = edad_horas(ruta, ahora)
-    return edad is not None and 0 <= edad < horas
+    if edad is None or edad < 0:
+        return False
+    if edad < horas:
+        return True
+    return ahora - timedelta(hours=edad) >= ultimo_horario(ahora)
 
 
 def main() -> int:

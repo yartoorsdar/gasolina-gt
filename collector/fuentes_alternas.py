@@ -40,20 +40,11 @@ CHAPINTV_SEARCH_URL = (
     "https://www.chapintv.com/buscar/"  # Buscador interno de Chapin TV
 )
 
-# URLs conocidas de artículos con precios
-ARTICULOS_PRECIOS = [
-    {
-        "url": "https://www.chapintv.com/noticia/gasolina-aumenta-un-quetzal-por-galon-este-5-de-septiembre-asi-estan-los-precios",
-        "label": "Gasolina sube Q1 - 5 sept 2026",
-    },
-    {
-        "url": (
-            "https://www.chapintv.com/noticia/gasolina-superior-regular-y-diesel"
-            "-estos-son-los-precios-actualizados-en-guatemala"
-        ),
-        "label": "Precios actualizados - marzo 2026",
-    },
-]
+# RETIRADO (2026-12-08): eran 2 URLs FIJAS de notas de sept y marzo. La de "marzo" hoy
+# muestra precios de diciembre con fecha de marzo, y sin fecha usaba la de hoy: fuente
+# riesgosa que no aportaba nada (0 registros en los últimos runs). Chapin TV sigue
+# entrando por el consejo de precios (Bing), nota por nota y con su fecha real.
+ARTICULOS_PRECIOS: list[dict] = []
 
 # Regex para extraer precios tipo Q44.61 del texto
 PRECIO_RE = re.compile(r"Q(\d+\.\d{2})")
@@ -307,6 +298,7 @@ def ejecutar() -> dict:
     # ── Fuente 1: GlobalPetrolPrices ─────────────────────
     print("[alternas] 1. Consultando GlobalPetrolPrices...")
     gpp_html = _fetch(GPP_URL)
+    gpp_data = None  # sin esto, GPP caído = UnboundLocalError y se perdía Chapin TV
     if gpp_html:
         gpp_data = extraer_precios_gpp(gpp_html)
         if gpp_data:

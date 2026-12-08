@@ -328,9 +328,66 @@ class TestPrecision:
         guardar_precios(conn, [{"producto": "superior", "fecha": HOY, "precio": 45.29}], "MEM")
         guardar_observaciones(conn, [_obs("exacto", 45.29), _obs("errado", 46.29)])
         p = precision_fuentes(conn)
-        assert p["exacto"]["error_medio"] == 0 and p["exacto"]["peso"] == 1.0
-        assert p["errado"]["error_medio"] == 1.0 and p["errado"]["peso"] < p["exacto"]["peso"]
+        assert p["exacto"]["error_medio"] == 0 and p["errado"]["error_medio"] == 1.0
+        # Con 1 solo día el peso se encoge hacia 0.5 (no basta un acierto para valer 1.0)
+        assert 0.5 < p["exacto"]["peso"] < 1.0 and p["errado"]["peso"] < 0.5
         assert p[MEDIO_OFICIAL]["peso"] == 1.0
+
+    def test_sin_mem_se_mide_contra_los_demas_medios(self, conn):
+        """Desde oct-2026 no hay MEM: el medio se compara con los otros del mismo día."""
+        for dia in ("2026-09-18", "2026-09-19", "2026-09-20", "2026-09-21"):
+            guardar_observaciones(conn, [_obs("a", 45.29, dia), _obs("b", 45.29, dia),
+                                         _obs("c", 45.30, dia), _obs("errado", 46.29, dia)])
+        p = precision_fuentes(conn)
+        assert p["a"]["error_medio"] <= 0.01 and p["errado"]["error_medio"] >= 0.99
+        assert p["a"]["peso"] > 0.75 > 0.4 > p["errado"]["peso"]
+
+    def test_sin_acuerdo_entre_los_otros_no_hay_referencia(self, conn):
+        guardar_observaciones(conn, [_obs("a", 45.29), _obs("b", 46.29), _obs("c", 47.29)])
+        assert set(precision_fuentes(conn)) == {MEDIO_OFICIAL}
+
+
+class TestFrescuraYContinuidad:
+    def test_una_fuente_de_hoy_gana_a_dos_de_ayer(self, conn):
+        """Cambio de precio: lo de hoy manda; lo de ayer que difiere no lo contradice."""
+        guardar_observaciones(conn, [_obs("a", 45.29, "2026-09-23"), _obs("b", 45.29, "2026-09-23"),
+                                     _obs("c", 44.00, HOY)])
+        v = consejo(conn, "superior", "autoservicio", HOY, {})
+        assert v["precio"] == 44.00 and v["fecha"] == HOY and v["n_fuentes"] == 1
+        assert {f["medio"] for f in v["fuentes"] if f["superado"]} == {"a", "b"}
+
+    def test_mismo_dia_que_difiere_si_contradice(self, conn):
+        guardar_observaciones(conn, [_obs("a", 45.29), _obs("b", 45.29), _obs("c", 44.00)])
+        v = consejo(conn, "superior", "autoservicio", HOY, {})
+        assert v["precio"] == 45.29 and v["n_fuentes"] == 3 and v["confianza"] == "media"
+
+    def test_una_fuente_que_repite_el_precio_confirmado_es_media(self, conn):
+        guardar_precios(conn, [{"producto": "superior", "fecha": "2026-09-22", "precio": 45.29}], "Consejo")
+        guardar_observaciones(conn, [_obs("a", 45.29)])
+        v = consejo(conn, "superior", "autoservicio", HOY, {})
+        assert v["confianza"] == "media" and v["continuidad"]["fecha"] == "2026-09-22"
+
+    def test_continuidad_exige_el_mismo_precio_y_dias_recientes(self, conn):
+        guardar_precios(conn, [{"producto": "superior", "fecha": "2026-09-22", "precio": 45.19}], "Consejo")
+        guardar_observaciones(conn, [_obs("a", 45.29)])
+        assert consejo(conn, "superior", "autoservicio", HOY, {})["confianza"] == "baja"
+        guardar_precios(conn, [{"producto": "regular", "fecha": "2026-09-10", "precio": 43.29}], "Consejo")
+        guardar_observaciones(conn, [_obs("a", 43.29, producto="regular")])
+        assert consejo(conn, "regular", "autoservicio", HOY, {})["confianza"] == "baja"
+
+
+class TestTipoPorCita:
+    def test_de_x_a_y(self):
+        from collector.consenso_precios import _tipo_efectivo
+        cita = "Gasolina regular: de Q25.97 a Q25.99"
+        assert _tipo_efectivo("monitoreado", cita, 25.97) == "historico"
+        assert _tipo_efectivo("monitoreado", cita, 25.99) == "referencia"
+
+    def test_pasado_explicito_es_historico(self):
+        from collector.consenso_precios import _tipo_efectivo
+        assert _tipo_efectivo("monitoreado", "precios promedio habían descendido a Q28.14", 28.14) == "historico"
+        assert _tipo_efectivo("referencia", "la semana pasada costaba Q30.10", 30.10) == "historico"
+        assert _tipo_efectivo("monitoreado", "Regular: Q27.19 por galón.", 27.19) == "monitoreado"
 
 
 class TestGuardarObservaciones:

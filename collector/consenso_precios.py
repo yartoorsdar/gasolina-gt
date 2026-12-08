@@ -68,6 +68,8 @@ DECAIMIENTO_DIA = 0.85    # peso × 0.85 por cada día de antigüedad dentro del
 # Lo observado en gasolineras manda sobre lo anunciado: el 1-oct-2026 el MEM anunció
 # diésel Q42.94 (cálculo con el precio del 28-sep) y en bomba amaneció en Q41.69.
 PESO_TIPO = {"monitoreado": 1.0, "oficial": 1.0, "referencia": 0.7}
+DIAS_CONTINUIDAD = 4          # precio confirmado previo que puede respaldar a una sola fuente
+TOLERANCIA_CONTINUIDAD = 0.05  # más estricta que TOLERANCIA: debe ser "el mismo precio"
 MEDIO_OFICIAL = "MEM (oficial)"
 
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -568,9 +570,40 @@ _RE_CITA_NO_OBSERVADA = re.compile(
     r"\bde\s+q\.?\s?\d{2}[.,]\d{1,2}\s+a\s+q", re.I)
 
 
-def _tipo_efectivo(tipo: str, cita: str | None) -> str:
-    """Tipo de la observación corregido por su cita (regla fija, no depende del LLM)."""
-    if tipo == "monitoreado" and _RE_CITA_NO_OBSERVADA.search(cita or ""):
+# "de Q25.97 a Q25.99": el primer número es el precio ANTERIOR (Prensa Libre 7-dic: el
+# LLM tomó Q25.97 como precio del día).
+_RE_DE_A = re.compile(r"\bde\s+q\.?\s?(\d{2}[.,]\d{1,2})\s+a\s+q\.?\s?(\d{2}[.,]\d{1,2})", re.I)
+# Pasado explícito: "habían descendido a Q28.14" (DCA/Prensa Libre 23-nov: promedio de la
+# semana anterior etiquetado como monitoreado; ese día en bomba ya estaba en Q27.19).
+_RE_CITA_PASADA = re.compile(
+    r"\bhab[íi]an?\s+(?:bajado|subido|descendido|aumentado|estado|cerrado|llegado|registrado)|"
+    r"\b(?:estaba|estaban|eran|costaba|costaban)\b|semana pasada|anteriormente", re.I)
+
+
+def _num(texto: str) -> float:
+    return float(texto.replace(",", "."))
+
+
+def _tipo_efectivo(tipo: str, cita: str | None, precio=None) -> str:
+    """Tipo de la observación corregido por su cita (regla fija, no depende del LLM).
+
+    - Cita en pasado explícito → `historico` (queda fuera del veredicto).
+    - "de QX a QY": X es `historico`; Y (el precio nuevo) es `referencia` si venía
+      como monitoreado, igual que toda cita en condicional o futuro.
+    """
+    cita = cita or ""
+    if tipo not in ("monitoreado", "referencia"):
+        return tipo
+    m = _RE_DE_A.search(cita)
+    if m and precio is not None:
+        try:
+            if abs(float(precio) - _num(m.group(1))) < 0.005 and abs(_num(m.group(1)) - _num(m.group(2))) >= 0.005:
+                return "historico"
+        except (TypeError, ValueError):
+            pass
+    if _RE_CITA_PASADA.search(cita):
+        return "historico"
+    if tipo == "monitoreado" and _RE_CITA_NO_OBSERVADA.search(cita):
         return "referencia"
     return tipo
 
@@ -603,7 +636,7 @@ def normalizar_observaciones(crudas: list[dict], nota: dict, extractor: str,
     pub = datetime.strptime(nota["publicado"], "%Y-%m-%d")
     salida = []
     for o in crudas:
-        tipo = _tipo_efectivo(str(o.get("tipo", "")).lower(), o.get("cita"))
+        tipo = _tipo_efectivo(str(o.get("tipo", "")).lower(), o.get("cita"), o.get("precio"))
         modalidad = str(o.get("modalidad", "")).lower().replace(" ", "_")
         if (tipo not in ("monitoreado", "referencia")
                 or modalidad not in ("autoservicio", "servicio_completo", MODALIDAD_DESCONOCIDA)):
@@ -650,26 +683,54 @@ def observaciones_gpp() -> list[dict]:
 # 3-4. Precisión por fuente y veredicto del consejo
 # ──────────────────────────────────────────────
 
-def precision_fuentes(conn) -> dict[str, dict]:
-    """Error de cada medio contra el precio OFICIAL del MEM del mismo día,
-    producto y modalidad. peso = 1 / (1 + 2·error medio), entre 0.2 y 1.
+PRECISION_PREVIA = 2      # días "imaginarios" con peso neutro: un medio con 1 acierto no llega a 1.0
 
-    Medio sin días comparables → peso neutro 0.5.
+
+def precision_fuentes(conn) -> dict[str, dict]:
+    """Error de cada medio contra una referencia del MISMO día, producto y modalidad.
+
+    Referencia: el precio OFICIAL del MEM si existe; si no (el MEM no se puede leer
+    desde oct-2026: Cloudflare 403), la mediana de los OTROS medios de ese día cuando
+    al menos 2 coinciden entre sí (±TOLERANCIA). El medio evaluado nunca es su propia
+    referencia. Sin esto todos los medios pesaban 0.5 y el consejo no aprendía.
+    "Coinciden" = al menos 2 y el 60 % de los otros caen a ±TOLERANCIA de su mediana
+    (un medio errado no deja sin referencia a los demás).
+
+    peso = 1 / (1 + 2·error medio), entre 0.2 y 1, encogido hacia 0.5 con pocos días
+    (PRECISION_PREVIA). Medio sin días comparables → 0.5.
     """
-    rows = conn.execute("""
-        SELECT o.medio, ABS(o.precio - p.precio) AS err
-        FROM observaciones o
-        JOIN precios p ON p.fecha = o.fecha AND p.producto = o.producto
-                      AND p.modalidad = o.modalidad AND p.fuente = 'MEM'
-    """).fetchall()
+    from collector.db import MODALIDAD_DESCONOCIDA
+    from statistics import median
+
+    oficial = {(r[0], r[1], r[2]): r[3] for r in conn.execute(
+        "SELECT fecha, producto, modalidad, precio FROM precios WHERE fuente = 'MEM'")}
+    dia: dict[tuple, dict[str, list[float]]] = {}
+    for fecha, producto, modalidad, medio, precio, tipo, cita in conn.execute(
+            "SELECT fecha, producto, modalidad, medio, precio, tipo, cita FROM observaciones"):
+        if modalidad == MODALIDAD_DESCONOCIDA or _tipo_efectivo(tipo, cita, precio) not in PESO_TIPO:
+            continue
+        dia.setdefault((fecha, producto, modalidad), {}).setdefault(medio, []).append(precio)
     errores: dict[str, list[float]] = {}
-    for medio, err in rows:
-        errores.setdefault(medio, []).append(err)
+    for clave, por_medio in dia.items():
+        propio = {m: median(v) for m, v in por_medio.items()}
+        for medio, valor in propio.items():
+            ref = oficial.get(clave)
+            if ref is None:
+                otros = [v for m, v in propio.items() if m != medio]
+                if len(otros) < 2:
+                    continue
+                ref = median(otros)
+                cerca = sum(1 for v in otros if abs(v - ref) <= TOLERANCIA + 1e-9)
+                if cerca < 2 or cerca / len(otros) < 0.6:
+                    continue
+            errores.setdefault(medio, []).append(abs(valor - ref))
     res = {}
     for medio, errs in errores.items():
         mae = sum(errs) / len(errs)
-        res[medio] = {"error_medio": round(mae, 3), "n": len(errs),
-                      "peso": round(min(1.0, max(0.2, 1 / (1 + 2 * mae))), 3)}
+        bruto = min(1.0, max(0.2, 1 / (1 + 2 * mae)))
+        n = len(errs)
+        res[medio] = {"error_medio": round(mae, 3), "n": n,
+                      "peso": round(0.5 + (bruto - 0.5) * n / (n + PRECISION_PREVIA), 3)}
     res[MEDIO_OFICIAL] = {"error_medio": 0.0, "n": None, "peso": 1.0}
     return res
 
@@ -770,7 +831,8 @@ def consejo(conn, producto: str, modalidad: str, hoy: str, precision: dict,
         (producto, desde, hoy),
     )]
     for f in filas:  # también corrige filas ya guardadas antes de la regla
-        f["tipo"] = _tipo_efectivo(f["tipo"], f.pop("cita"))
+        f["tipo"] = _tipo_efectivo(f["tipo"], f.pop("cita"), f["precio"])
+    filas = [f for f in filas if f["tipo"] in PESO_TIPO]
     cand = [f for f in filas if f["modalidad"] == modalidad]
     cand += [{"fecha": r[0], "precio": r[1], "medio": MEDIO_OFICIAL, "url": "https://mem.gob.gt/",
               "tipo": "oficial", "modalidad": modalidad}
@@ -802,10 +864,14 @@ def consejo(conn, producto: str, modalidad: str, hoy: str, precision: dict,
     if not votos:  # el único medio con dato reciente se contradijo
         return None
 
+    # Frescura primero: manda el grupo con más peso del día MÁS RECIENTE; lo anterior solo
+    # respalda o desempata. Antes 2 notas de ayer (0.85 + 0.85) le ganaban a 1 de hoy
+    # (1.0) y un cambio de precio llegaba un día tarde.
     mejor = None
     for centro in votos:
         grupo = [v for v in votos if abs(v["precio"] - centro["precio"]) <= TOLERANCIA + 1e-9]
-        clave = (sum(_peso_efectivo(v, precision, ultima) for v in grupo), len(grupo),
+        clave = (sum(_peso_efectivo(v, precision, ultima) for v in grupo if v["fecha"] == ultima),
+                 sum(_peso_efectivo(v, precision, ultima) for v in grupo), len(grupo),
                  max(v["fecha"] for v in grupo))
         if mejor is None or clave > mejor[0]:
             mejor = (clave, grupo, centro)
@@ -828,8 +894,13 @@ def consejo(conn, producto: str, modalidad: str, hoy: str, precision: dict,
     grupo = grupo + respaldo
     votos = votos + respaldo
     medios_grupo = {v["medio"] for v in grupo}
+    fecha_v = max(v["fecha"] for v in grupo)
+    # Un medio que no coincide pero cuyo dato es de un día ANTERIOR al veredicto no lo
+    # contradice: el precio pudo cambiar después (queda en `fuentes` como superado).
+    superados = {v["medio"] for v in votos if v["medio"] not in medios_grupo and v["fecha"] < fecha_v}
 
-    n_c, n_t = len(grupo), len(votos)
+    n_c = len(grupo)
+    n_t = len(votos) - len(superados)
     oficial = MEDIO_OFICIAL in medios_grupo
     if (n_c >= 3 and n_c / n_t >= 0.6) or (oficial and n_c >= 2):
         confianza = "alta"
@@ -837,19 +908,38 @@ def consejo(conn, producto: str, modalidad: str, hoy: str, precision: dict,
         confianza = "media"
     else:
         confianza = "baja"
+    precio = _mediana_ponderada([(v["precio"], _peso_efectivo(v, precision, ultima)) for v in grupo])
+
+    # Continuidad: una sola fuente, sin nadie que la contradiga, que repite el precio ya
+    # confirmado de los días previos → media (se escribe). Llena los días sin noticia
+    # nueva en los que un medio reporta "sigue igual"; nunca rellena un día sin fuente.
+    continuidad = None
+    if confianza == "baja" and n_t == 1:
+        previo = conn.execute(
+            "SELECT fecha, precio, fuente FROM precios WHERE producto = ? AND modalidad = ? "
+            "AND fuente IN ('MEM', 'Consejo') AND fecha < ? AND fecha >= ? ORDER BY fecha DESC LIMIT 1",
+            (producto, modalidad, fecha_v,
+             (datetime.strptime(fecha_v, "%Y-%m-%d") - timedelta(days=DIAS_CONTINUIDAD)).strftime("%Y-%m-%d")),
+        ).fetchone()
+        if previo and abs(previo[1] - precio) <= TOLERANCIA_CONTINUIDAD + 1e-9 \
+                and con_impuestos(previo[0]) == con_impuestos(fecha_v):
+            confianza = "media"
+            continuidad = {"fecha": previo[0], "precio": previo[1], "fuente": previo[2]}
 
     return {
-        "fecha": max(v["fecha"] for v in grupo),
+        "continuidad": continuidad,
+        "fecha": fecha_v,
         "producto": producto,
         "modalidad": modalidad,
-        "precio": _mediana_ponderada([(v["precio"], _peso_efectivo(v, precision, ultima)) for v in grupo]),
+        "precio": precio,
         "confianza": confianza,
         "n_coinciden": n_c,
         "n_fuentes": n_t,
         "fuentes": sorted(
             ({"medio": v["medio"], "precio": v["precio"], "fecha": v["fecha"], "url": v["url"],
               "tipo": v["tipo"], "modalidad_inferida": bool(v.get("inferida")),
-              "coincide": v["medio"] in medios_grupo, "peso": _peso(v["medio"], precision)}
+              "coincide": v["medio"] in medios_grupo, "superado": v["medio"] in superados,
+              "peso": _peso(v["medio"], precision)}
              for v in votos),
             key=lambda f: (not f["coincide"], -f["peso"], f["medio"]),
         ),
@@ -999,7 +1089,8 @@ def ejecutar(cfg: dict = None) -> dict:
             res["veredictos"][f"{producto}/{modalidad}"] = (
                 f"Q{v['precio']:.2f} {v['confianza']} ({v['n_coinciden']}/{v['n_fuentes']})")
             print(f"[consejo] {producto:9s} {modalidad:17s} Q{v['precio']:.2f} "
-                  f"confianza {v['confianza']} ({v['n_coinciden']}/{v['n_fuentes']} fuentes)")
+                  f"confianza {v['confianza']} ({v['n_coinciden']}/{v['n_fuentes']} fuentes)"
+                  + (f" | mismo precio que el {v['continuidad']['fecha']}" if v.get("continuidad") else ""))
 
     res["llm_error"] = _last_llm_error
     conn.close()

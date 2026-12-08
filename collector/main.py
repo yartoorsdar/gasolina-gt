@@ -451,7 +451,6 @@ def construir_consolidado(conn: sqlite3.Connection, dias_historial: int = 365) -
                 "titulos_es_hoy": es_hoy,
                 "total_hoy": total_hoy,
                 "error": getattr(_noticias_mod, "_last_llm_error", None),
-                "key_fp": getattr(_noticias_mod, "_llm_key_fp", None),
             },
         },
     }

@@ -152,12 +152,19 @@ def fetch_precio_petroleo(code: str, api_key: str) -> dict | None:
     if created_at:
         try:
             dt = datetime.fromisoformat(created_at.replace("Z", "+00:00"))
+            if dt.tzinfo:  # UTC de la API -> fecha de Guatemala
+                dt = dt.astimezone(timezone(timedelta(hours=-6)))
             fecha_normalizada = dt.strftime("%Y-%m-%d")
         except (ValueError, AttributeError):
             fecha_normalizada = created_at[:10]
 
+    if not fecha_normalizada:
+        # Sin fecha no se sabe de qué día es el precio: no se guarda como "de hoy"
+        print(f"[petroleo] Respuesta sin fecha para '{code}': se descarta")
+        return None
+
     return {
-        "fecha": fecha_normalizada or datetime.now(timezone(timedelta(hours=-6))).strftime("%Y-%m-%d"),
+        "fecha": fecha_normalizada,
         "usd_barril": round(float(precio), 2),
         "referencia": referencia,
     }
@@ -192,12 +199,12 @@ def guardar_precios_petroleo(precios: list[dict], cfg: dict = None) -> int:
         with open(config_path, "r", encoding="utf-8") as f:
             cfg = json.load(f)
 
-    from collector.db import conectar, guardar_precios, hoy_gt
+    from collector.db import conectar, guardar_precios
     conn = conectar()
 
-    # Upsert: re-ejecutar hoy ACTUALIZA el WTI del día (historial intacto)
-    hoy = hoy_gt()
-    filas = [{"producto": "wti", "fecha": hoy, "precio": p["usd_barril"]} for p in precios]
+    # Upsert con la fecha QUE TRAE LA API (no la de hoy): un sábado la API devuelve el
+    # precio del viernes y antes se guardaba como del sábado (días de mercado inventados).
+    filas = [{"producto": "wti", "fecha": p["fecha"], "precio": p["usd_barril"]} for p in precios]
     conteo = guardar_precios(conn, filas, fuente="OilPriceAPI")
     conn.close()
     return conteo["insertados"] + conteo["actualizados"]

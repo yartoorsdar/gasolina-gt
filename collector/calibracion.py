@@ -426,7 +426,8 @@ def reporte(conn, hasta: str = None, criterios: dict = None, u: dict = None) -> 
             "mae": round(statistics.fmean(f["error_abs"] for f in con_error), 4) if con_error else None,
             "sesgo": round(statistics.fmean(f["error_mediana"] for f in con_error), 4) if con_error else None,
             "pct_dias_ok": round(len(ok) / len(con_error), 4) if con_error else None,
-            "pct_coincide": round(statistics.fmean(f["pct_coincide"] for f in fp if f["pct_coincide"] is not None), 4),
+            "pct_coincide": (round(statistics.fmean(c), 4)
+                             if (c := [f["pct_coincide"] for f in fp if f["pct_coincide"] is not None]) else None),
             "dias_sin_referencia": sum(1 for f in fp if f["ref_precio"] is None),
             "dias_ref_mem": sum(1 for f in fp if f["ref_fuente"] == "MEM"),
             "dias_ref_consejo": sum(1 for f in fp if f["ref_fuente"] == "Consejo"),

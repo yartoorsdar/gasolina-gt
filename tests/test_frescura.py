@@ -28,6 +28,17 @@ def test_el_cron_de_github_se_salta_si_los_datos_son_frescos(tmp_path):
     assert frescura.decidir("schedule", _consolidado(tmp_path, 4.6), AHORA) is True    # cron tardio tras el run de las 11:52
 
 
+def test_cron_muy_tardio_se_salta_si_ya_corrio_el_ultimo_horario(tmp_path):
+    """8-dic: GitHub corrió a las 22:51 GT, 11 h después del run de las 11:52."""
+    noche = datetime(2026, 12, 9, 4, 51, tzinfo=timezone.utc)                    # 22:51 GT
+    ruta = tmp_path / "consolidado.json"
+    ruta.write_text(json.dumps({"actualizado_at": "2026-12-08T11:55:00-06:00"}), encoding="utf-8")
+    assert frescura.decidir("schedule", ruta, noche) is True
+    # Si Cloudflare falló a las 11:52 (último dato de la madrugada), el cron SÍ corre
+    ruta.write_text(json.dumps({"actualizado_at": "2026-12-08T04:56:00-06:00"}), encoding="utf-8")
+    assert frescura.decidir("schedule", ruta, noche) is False
+
+
 def test_el_cron_de_github_corre_si_los_datos_son_viejos(tmp_path):
     assert frescura.decidir("schedule", _consolidado(tmp_path, 8), AHORA) is False
     assert frescura.decidir("schedule", _consolidado(tmp_path, 6), AHORA) is False     # justo en el limite: corre

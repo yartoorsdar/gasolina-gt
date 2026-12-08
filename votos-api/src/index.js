@@ -108,6 +108,7 @@ async function postVoto(req, env, deps) {
   if (!origenPermitido(req, env)) return responder(req, env, 403, { error: 'origen_no_permitido' });
   if (!env.VOTOS_SALT || String(env.VOTOS_SALT).length < 16) return responder(req, env, 503, { error: 'servidor_sin_configurar' });
 
+  if (Number(req.headers.get('Content-Length') || 0) > MAX_CUERPO) return responder(req, env, 413, { error: 'cuerpo_demasiado_grande' });
   const texto = await req.text();
   if (texto.length > MAX_CUERPO) return responder(req, env, 413, { error: 'cuerpo_demasiado_grande' });
   let cuerpo;
@@ -129,7 +130,10 @@ async function postVoto(req, env, deps) {
   if (fila.n === 1) await env.DB.prepare('DELETE FROM limites WHERE ventana < ?1').bind(ventana).run();
   if (fila.n > Number(env.LIMITE_IP_HORA || 120)) return responder(req, env, 429, { error: 'demasiados_intentos' }, { 'Retry-After': '3600' });
 
-  const dispositivo = (await sha256hex(`${env.VOTOS_SALT}|disp|${voto.token}`)).slice(0, 32);
+  // La fecha va en el hash: mantiene "1 voto por día" pero el mismo teléfono tiene otro
+  // identificador cada día, así no se puede seguir su historial en votos.csv (público).
+  const dispositivo = (await sha256hex(`${env.VOTOS_SALT}|disp|${fecha}|${voto.token}`)).slice(0, 32);
+
   const oficial = await precioOficial(env, voto.producto, voto.modalidad, deps);
   if (voto.tipo === 'otro' && oficial !== null && Math.abs(voto.precio - oficial) > UMBRALES.max_desvio_ref) {
     return responder(req, env, 400, { error: 'precio_lejos_del_oficial' });
@@ -142,8 +146,25 @@ async function postVoto(req, env, deps) {
     'INSERT INTO votos (id_voto, fecha, producto, modalidad, tipo, precio, precio_mostrado, vio_oficial, dispositivo, zona, ts) ' +
     'VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9, ?10, ?11) ON CONFLICT(id_voto) DO NOTHING',
   ).bind(idVoto, fecha, voto.producto, voto.modalidad, voto.tipo, voto.precio,
-         voto.vio_oficial ? oficial : null, voto.vio_oficial, dispositivo, voto.zona, ts).run();
+         voto.vio_oficial ? oficial : null, voto.vio_oficial, dispositivo, null, ts).run();
+  // `zona` no se guarda: era texto libre que terminaba en votos.csv (público) y el sitio no la usa.
   if (!res.meta.changes) return responder(req, env, 409, { error: 'ya_votaste_hoy', producto: voto.producto });
+
+  // Tope de dispositivos distintos por IP, producto y día: sin esto un script con tokens
+  // al azar fabricaba "10 personas" desde una sola conexión. Generoso porque en redes
+  // móviles muchas personas comparten IP. Se cuenta DESPUÉS de guardar (un voto repetido
+  // no gasta cupo) y, si se pasa, se retira ese voto. Ventana `${fecha}T99`: la borra la
+  // limpieza horaria del día siguiente.
+  const claveProd = 'p' + (await sha256hex(`${env.VOTOS_SALT}|ipprod|${ip}|${voto.producto}`)).slice(0, 15);
+  const ventanaDia = `${fecha}T99`;
+  const cupo = await env.DB
+    .prepare('INSERT INTO limites (clave, ventana, n) VALUES (?1, ?2, 1) ON CONFLICT(clave, ventana) DO UPDATE SET n = n + 1 RETURNING n')
+    .bind(claveProd, ventanaDia).first();
+  if (cupo.n > Number(env.LIMITE_IP_PRODUCTO_DIA || 6)) {
+    await env.DB.prepare('DELETE FROM votos WHERE id_voto = ?1').bind(idVoto).run();
+    await env.DB.prepare('UPDATE limites SET n = n - 1 WHERE clave = ?1 AND ventana = ?2').bind(claveProd, ventanaDia).run();
+    return responder(req, env, 429, { error: 'demasiados_votos_desde_esta_red' }, { 'Retry-After': '3600' });
+  }
 
   return responder(req, env, 201, { ok: true, resumen: await calcularResumen(env, fecha, deps) });
 }
@@ -165,6 +186,7 @@ async function postVisita(req, env, deps) {
   const lim = await env.DB
     .prepare('INSERT INTO limites (clave, ventana, n) VALUES (?1, ?2, 1) ON CONFLICT(clave, ventana) DO UPDATE SET n = n + 1 RETURNING n')
     .bind(claveIp, ventana).first();
+  if (lim.n === 1) await env.DB.prepare('DELETE FROM limites WHERE ventana < ?1').bind(ventana).run();
   if (lim.n > Number(env.LIMITE_VISITAS_HORA || 30)) return responder(req, env, 200, { visitas_hoy: await visitasDeHoy(env, fecha), contada: false });
   const f = await env.DB
     .prepare('INSERT INTO visitas (fecha, total) VALUES (?1, 1) ON CONFLICT(fecha) DO UPDATE SET total = total + 1 RETURNING total')
