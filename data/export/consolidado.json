@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-07T11:54:57-06:00",
+  "actualizado_at": "2026-12-07T22:53:42-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-07",
   "productos": {
@@ -13,7 +13,7 @@
         "fecha": "2026-12-07",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-07T11:54:22-06:00",
+        "fetched_at": "2026-12-07T22:52:46-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1183,16 +1183,26 @@
             "fecha": "2026-12-07",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:54:22-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
             "fecha": "2026-12-07",
             "precio": 25.99,
             "confianza": "alta",
-            "n_coinciden": 3,
-            "n_fuentes": 3,
+            "n_coinciden": 4,
+            "n_fuentes": 4,
             "fuentes": [
+              {
+                "coincide": true,
+                "fecha": "2026-12-07",
+                "medio": "prensalibre.com",
+                "modalidad_inferida": false,
+                "peso": 0.772,
+                "precio": 25.97,
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/diesel-baja-q4-en-13-dias-estos-son-los-precios-de-los-combustibles-este-7-de-diciembre/"
+              },
               {
                 "coincide": true,
                 "fecha": "2026-12-07",
@@ -1286,7 +1296,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:53:37-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1358,7 +1368,7 @@
         "fecha": "2026-12-07",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-07T11:54:22-06:00",
+        "fetched_at": "2026-12-07T22:52:46-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -2536,16 +2546,26 @@
             "fecha": "2026-12-07",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:54:22-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
             "fecha": "2026-12-07",
             "precio": 28.49,
             "confianza": "alta",
-            "n_coinciden": 3,
-            "n_fuentes": 3,
+            "n_coinciden": 4,
+            "n_fuentes": 4,
             "fuentes": [
+              {
+                "coincide": true,
+                "fecha": "2026-12-07",
+                "medio": "prensalibre.com",
+                "modalidad_inferida": false,
+                "peso": 0.772,
+                "precio": 28.47,
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/diesel-baja-q4-en-13-dias-estos-son-los-precios-de-los-combustibles-este-7-de-diciembre/"
+              },
               {
                 "coincide": true,
                 "fecha": "2026-12-07",
@@ -2639,7 +2659,7 @@
             "fecha": "2026-12-02",
             "precio": 29.76,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:53:37-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2703,7 +2723,7 @@
         "fecha": "2026-12-07",
         "precio": 34.39,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-07T11:54:22-06:00",
+        "fetched_at": "2026-12-07T22:52:46-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3873,16 +3893,26 @@
             "fecha": "2026-12-07",
             "precio": 34.39,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:54:22-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
             "fecha": "2026-12-07",
             "precio": 34.39,
-            "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 3,
+            "confianza": "alta",
+            "n_coinciden": 3,
+            "n_fuentes": 4,
             "fuentes": [
+              {
+                "coincide": true,
+                "fecha": "2026-12-07",
+                "medio": "prensalibre.com",
+                "modalidad_inferida": false,
+                "peso": 0.772,
+                "precio": 34.37,
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/diesel-baja-q4-en-13-dias-estos-son-los-precios-de-los-combustibles-este-7-de-diciembre/"
+              },
               {
                 "coincide": true,
                 "fecha": "2026-12-07",
@@ -3976,7 +4006,7 @@
             "fecha": "2026-11-30",
             "precio": 37.79,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-07T11:53:37-06:00",
+            "fetched_at": "2026-12-07T22:52:46-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4034,9 +4064,9 @@
       "orden": 4,
       "actual": {
         "fecha": "2026-12-07",
-        "precio": 82.07,
+        "precio": 81.26,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-07T11:54:23-06:00",
+        "fetched_at": "2026-12-07T22:53:08-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -5170,7 +5200,7 @@
         },
         {
           "fecha": "2026-12-07",
-          "precio": 82.07
+          "precio": 81.26
         }
       ],
       "mensual": [],
@@ -5191,7 +5221,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 85.39,
+          "promedio": 85.38,
           "dias": 265,
           "meses": null,
           "fuente": "diario"
@@ -5202,9 +5232,9 @@
           "nombre": "Spot",
           "actual": {
             "fecha": "2026-12-07",
-            "precio": 82.07,
+            "precio": 81.26,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-07T11:54:23-06:00",
+            "fetched_at": "2026-12-07T22:53:08-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5331,7 +5361,7 @@
             },
             {
               "fecha": "2026-12-07",
-              "precio": 82.07
+              "precio": 81.26
             }
           ]
         }
@@ -5376,8 +5406,8 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 55,
-    "notas_leidas": 263,
+    "observaciones_7d": 59,
+    "notas_leidas": 264,
     "medios": [
       "agn.gt",
       "chapintv.com",
@@ -5397,98 +5427,46 @@
     ]
   },
   "noticias": {
-    "total": 49,
+    "total": 42,
     "top": [
       {
-        "id": 1,
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVMwUl9LVzJFb3FRQ01BcTZYaG85YmY3WkhCLWZYTHU4WUpYOGVPYVAwMWtwT1FhNWRVd3NmWTQ1N0p0SGhRa2ptTXRTR19lYzhZQWh4V0E2MmlpX1EzNTQ1SkNMVEVDUjhPTnNEQ3A0QXdDbi01OG1SU09vbVlBaGZpT2I0em5wa2NVVERZWjJPTlpuTXQwWm1IZlB2RUNRTFJzSmZyVm9SSjNtZ05yMGR2MFN5Zll5amVfWUZUVlJYLVJDa2NrZWtyT2pyd1d6Z2c?oc=5",
-        "titulo": "Guatemala amplía la exención de impuestos a los combustibles hasta el 30 de junio de 2027 - Prensa Libre",
-        "titulo_es": "Guatemala extiende exención de impuestos a combustibles hasta junio 2027",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-01T11:24:12-06:00",
-        "categoria": "finanzas",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Guatemala extiende la exención de impuestos a los combustibles hasta junio 2027, manteniendo bajos los precios al reducir la carga fiscal sobre gasolina y diésel.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 2,
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5HQWZTNUt5bkMwNHJpbWVIa3BfVG9UQk1laTk5ZWR4TGd3RWhFbGFLblBPMWVsZFdZTGNWY05lbjB6d0VqZnlVVVFWZU1XQUJqdURsZTJIOGExOE9SbXB6VFh2b2JQT2tqcDJ0X29WLVdnM3VSa2YxU0NaLXFMLUZFbllza1BK?oc=5",
-        "titulo": "Combustibles en Guatemala: MEM reporta baja en precios de gasolinas y diésel - Prensa Libre",
-        "titulo_es": "Baja de precios de gasolina y diésel en Guatemala según MEM",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-22T02:00:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El Ministerio de Energía y Minas reporta caída de precios de gasolina y diésel, reflejando menores costos internacionales y el efecto de la exención fiscal.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVWlYRG1HZ29aSTVLTUU5QkI5NjZGWFlkZmZudThmSWxZOGRmcUNyelA1RUlNUmw3eUYyVElkcDJDQkVnbkZmWGVRQlQ3bW1tZVhEc1otZ2FDSGo3Vnd4b0VfY2JXNkxVV1hnVWstN2h0M1VWcW5VNGNCWVRMaldfbzQzSGVLMFRhQnlxNg?oc=5",
-        "titulo": "Precios del petróleo suben casi 2% tras ataques a petroleros en Medio Oriente - Finanzas Digital",
-        "titulo_es": "El petróleo sube casi 2% tras ataques a buques en Oriente Medio",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-07T05:12:45-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los precios del crudo subieron casi 2 % tras ataques a buques petroleros en el Medio Oriente, elevando los costos de importación de combustibles para Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 10,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Attacks-Beyond-Hormuz-Threaten-Gulf-Oil-Export-Recovery.html",
-        "titulo": "Tanker Attacks Beyond Hormuz Threaten Gulf Oil Export Recovery",
-        "titulo_es": "Ataques a petroleros fuera de Hormuz amenazan exportaciones del Golfo",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T03:45:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Ataques a petroleros fuera del estrecho de Hormuz amenazan la recuperación de exportaciones del Golfo, pudiendo reducir la oferta mundial y presionar al alza los precios del combustible en Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 4,
+        "id": 5,
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YeVVuSzlMa1Vza0JNYXpXbGw2emp5RndTVHplTzB1QllobEw0SW5Dc3VyTFhwMFJnMkpRSEJEZnhPOFFZYWZhckZXaUlKdTZPRzNyOGNzLWp0YUZDOHM4N0xZQWZHVm9zOHRPbXp1a040YUHSAXhBVV95cUxNcG02RV9VeGk3SG90SjhQdWEyTGd3RVdNRmw4YkZreEZmY2JHUU5nVGNBQklaSmFES0ppelA3UmZFVFVUdVF0RzlzdVBtWWF1emF1U3o1N0x4T25VRDVTMS1Od3BWZnhTVERFN0hJd1Bud1hHdkk3MnA?oc=5",
         "titulo": "Yemen's Houthis claim attacks on Saudi oil refinery as Trump warns of new strikes next year - CNBC",
-        "titulo_es": "Hutíes denuncian ataque a refinería saudí, alerta de nuevas ofensivas",
+        "titulo_es": "Hutíes atacan refinería saudí; EE. UU. advierte nuevos golpes",
         "medio": "Google News EN",
         "publicado_at": "2026-11-22T02:00:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los hutíes afirman haber atacado una refinería saudí, lo que podría limitar la oferta del mayor exportador mundial y elevar los precios internacionales, repercutiendo en Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "relevancia": 5,
+        "resumen_es": "Los hutíes afirman haber atacado una refinería saudí y EE. UU. advierte nuevos golpes, amenazando el suministro de crudo del Golfo y disparando los precios del combustible importado por Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 5,
+        "id": 6,
         "url": "https://oilprice.com/Energy/Energy-General/Why-a-Weaker-OPEC-Could-Be-Bad-News-for-American-Oil-Producers.html",
         "titulo": "Why a Weaker OPEC Could Be Bad News for American Oil Producers",
-        "titulo_es": "Un OPEP más débil podría generar volatilidad en precios del petróleo",
+        "titulo_es": "Un OPEP más débil podría perjudicar a productores estadounidenses",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-07T11:00:00-06:00",
-        "categoria": "precios",
+        "categoria": "oferta",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Un debilitamiento de la OPEP reduciría su capacidad de controlar la oferta, generando mayor volatilidad y posibles fluctuaciones de precios que afectarían el costo de los combustibles importados por Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "relevancia": 4,
+        "resumen_es": "Un OPEP más débil reduciría su capacidad de controlar la producción, incrementando la oferta mundial y presionando a la baja los precios, lo que afecta los costos de importación de combustibles en Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
         "id": 8,
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxObTVMamhWX0pQVkMyNkxfWW9PN0lVcV8wYVA2bm5WUURoUzRBNFM1UloxMzZIUnRRV2hHWW9jdThzdlQyS2VsVXExRnl6R1RYeUYxWFZ3cXRtaDNLOWp2dDQ2LURObVBDNjYxZWdscEVpQkwtaExxQl9SemlJUzVITVlVZXRvZGV1TklTTWhXcWJtd281aHFFaGtEazlvWWFta0VqeHJSYWFuc3ExZGkxU3lzX2ZrWmwzbnA1SlRpc3BHZWRWNmV0b1lhZw?oc=5",
-        "titulo": "UAVs are attacking industrial facilities in Tyumen region of Russian Federation: refinery workers are being evacuated - Цензор.НЕТ",
-        "titulo_es": "Drones atacan refinería en Tyumen, Rusia, y evacuan trabajadores",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRkdhNUo0YU9oTHp4aTZDb1NaUjFRaHlPNWNJZ1poVlZZNTBBTHlSWnZZYXdkWHU3aEV2XzZTN3o4SlRTRW0wSDdMODB3am03YjYwc2lrbG0tc19OeUU4UzRVUFlybG9RaE9WeDYzem1mY0p3VnFlOEQ2QlJ3OVgwS0xTQm9XM0VoanlRcXVBLUtFeUJaNWMw0gGcAUFVX3lxTE9KUE4zcUU4OHVnV1h3cUVDQ3hIUXFIWk4yMTB4a3N4Q05nMU5ncnVDMG0xRmd4SnVzVFFmb0tBT3VUX05abEtPRUk0WFhFN0J5MmhTaHBxWk5EYnBvVEZvRzYzQlpZbDl2eVI2SEhtREJDM1ZpQlVIYnYyZXhldHhFTEJrY0Qyam5MTm1FTlNzYi0yUkUwWmlVaGN0NQ?oc=5",
+        "titulo": "Ukrainian drones attack oil refinery in Russia’s Tyumen - Meduza",
+        "titulo_es": "Drones ucranianos atacan refinería rusa en Tyumen",
         "medio": "Google News EN",
-        "publicado_at": "2026-12-07T07:11:00-06:00",
+        "publicado_at": "2026-12-07T08:11:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Drones atacan instalaciones industriales en la región de Tyumen, Rusia, obligando a evacuar una refinería; la interrupción de la producción rusa podría reducir la oferta global y elevar precios, impactando a Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "relevancia": 4,
+        "resumen_es": "Drones ucranianos atacan una refinería en Tyumen, Rusia, generando interrupciones en la producción de crudo y posibles alzas de precios internacionales que repercutirán en Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
         "id": 3,
@@ -5499,105 +5477,157 @@
         "publicado_at": "2026-12-03T16:42:34-06:00",
         "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Drones atacan la refinería TANECO en Nizhnekamsk, Rusia; el daño podría reducir la producción de crudo y presionar al alza los precios internacionales, impactando indirectamente a Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "relevancia": 4,
+        "resumen_es": "Drones atacan la refinería TANECO en Nizhnekamsk, Rusia, generando riesgo de interrupción de producción y posible alza de precios internacionales, lo que impacta los combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 6,
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREFvYVBCRDFfY0ExUmJ2UGVCUHVYNmtKUmZnTGZLMXdZdE5VTUFvLUI2anBubW5wSFU2OGdlVEtfWmFMNktMRHNZc0RSSmw1RVQyU3QtdkZHbXZOMy1WVWNjQndGcmo1T09FanAxNHpfNGpNb1VNZGhWNlRWQ0dLS2c4bXloVUVzcWxUYkE2Qmc0MzdVQnhmZi1R?oc=5",
+        "titulo": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz - Yahoo Finanzas",
+        "titulo_es": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz - Yahoo Finanzas",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-02T04:14:51-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz Yahoo Finanzas",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXp4RUFWa3lRRjd0ak9fcU1PSEhuZVRqbWQxcjlydGlKQThaQVQzaEVXYXNyYTZ6VFhlSUI1aWo0YjJoUmlhb3VQQ0g0YlN6cmkyMmNZa2Z6RlpnVGQxeWpJakp2OC1fQWRqQW45MDE5TVFVbmxsZTU1YTBVeGdOZm54dnVOOTQyNTZJcF9JUVE?oc=5",
+        "titulo": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo - CNN en Español",
+        "titulo_es": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo - CNN en Español",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-27T02:00:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo CNN en Español",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 4,
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU84NEdvMUNJQm9PS05hNjB2UXkzLWRBRXU2ZnoyQmFlS1dhaVh6NGQ3NWU0bzN6NUp4ZnBieFphSXBYSEl3Z1hVaWphTDhodmp0YjU4bmcya1pSODYtVjBIOE9KNXlTckhaREZaOFhlUGZad21sM3M2bUhvdG8xWU5UeEd5RmNCYVMzRzVDMnZFQ3haWElzTEZXcW9iZzV2QXhkMG1CUFlXdVhFRjVZMEJnaw?oc=5",
+        "titulo": "Russian oil refinery in Krasnodar region on fire after drone attack - Reuters",
+        "titulo_es": "Incendio por drones en refinería rusa de Krasnodar",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-26T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Un incendio provocado por drones en una refinería de Krasnodar, Rusia, reduce la capacidad de producción de petróleo, lo que puede elevar los precios internacionales y afectar a Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 1,
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVMwUl9LVzJFb3FRQ01BcTZYaG85YmY3WkhCLWZYTHU4WUpYOGVPYVAwMWtwT1FhNWRVd3NmWTQ1N0p0SGhRa2ptTXRTR19lYzhZQWh4V0E2MmlpX1EzNTQ1SkNMVEVDUjhPTnNEQ3A0QXdDbi01OG1SU09vbVlBaGZpT2I0em5wa2NVVERZWjJPTlpuTXQwWm1IZlB2RUNRTFJzSmZyVm9SSjNtZ05yMGR2MFN5Zll5amVfWUZUVlJYLVJDa2NrZWtyT2pyd1d6Z2c?oc=5",
+        "titulo": "Guatemala amplía la exención de impuestos a los combustibles hasta el 30 de junio de 2027 - Prensa Libre",
+        "titulo_es": "Guatemala extiende exención de impuestos a combustibles hasta junio 2027",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-01T11:24:12-06:00",
+        "categoria": "finanzas",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "Guatemala amplía la exención de impuestos a los combustibles hasta junio de 2027, manteniendo precios más bajos para los consumidores y reduciendo ingresos fiscales, lo que influye en el costo interno del combustible.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOME5HQWZTNUt5bkMwNHJpbWVIa3BfVG9UQk1laTk5ZWR4TGd3RWhFbGFLblBPMWVsZFdZTGNWY05lbjB6d0VqZnlVVVFWZU1XQUJqdURsZTJIOGExOE9SbXB6VFh2b2JQT2tqcDJ0X29WLVdnM3VSa2YxU0NaLXFMLUZFbllza1BK?oc=5",
+        "titulo": "Combustibles en Guatemala: MEM reporta baja en precios de gasolinas y diésel - Prensa Libre",
+        "titulo_es": "Bajan precios de gasolina y diésel en Guatemala, según MEM",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-22T02:00:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "El Ministerio de Energía y Minas reporta una caída de precios de gasolina y diésel, beneficiando a los consumidores y reflejando menores costos de importación.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 7,
         "url": "https://oilprice.com/Geopolitics/Europe/CIA-Warns-Ukraine-War-Will-Drag-On-Through-Winter.html",
         "titulo": "CIA Warns Ukraine War Will Drag On Through Winter",
-        "titulo_es": "CIA prevé que la guerra en Ucrania se prolongará durante el invierno",
+        "titulo_es": "CIA prevé que la guerra en Ucrania se extenderá hasta el invierno",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-07T09:00:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 2,
-        "resumen_es": "La CIA advierte que la guerra en Ucrania se prolongará, manteniendo la incertidumbre en los mercados energéticos y presionando los precios internacionales, con posible efecto en Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "resumen_es": "La CIA advierte que la guerra en Ucrania se prolongará hasta el invierno, manteniendo la incertidumbre en los mercados energéticos y pudiendo influir levemente en los precios del petróleo importado por Guatemala.",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 7,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Diesel-Prices-Dip-Below-550-for-First-Time-Since-August.html",
-        "titulo": "U.S. Diesel Prices Dip Below $5.50 for First Time Since August",
-        "titulo_es": "El diésel en EE. UU. baja bajo $5.50 por galón",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T08:30:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 2,
-        "resumen_es": "El precio del diésel en EE. UU cayó bajo $5.50 por galón gracias a menores precios internacionales y alta producción refinera, lo que podría aliviar presiones de precios en mercados importadores como Guatemala.",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 22,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-Power-Grid-Data-as-Ukrainian-Drones-Close-In.html",
-        "titulo": "Russia Bans Power Grid Data as Ukrainian Drones Close In",
+        "id": 17,
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUjZ3NWNjSUdNYTlsakFyQ1JUZWdmU21XUVp4MDYwaUpBTEFua0VvMmxPNWFHUVNKemdDRDhqUFQ5bGdKR1NLSW8wNE1sanRSc2tKTUN1UDFSY3AwbjVTbVptdUJOMWVOVjNqWGYtVXF3N2xIdFNvcmhfSkdGM3B2blpkQTVSaEd3dFJ6SElWU2pYT3I0SjZzeVAzbFBidmZiLVE3OQ?oc=5",
+        "titulo": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit - WSJ",
         "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T11:30:00-06:00",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-07T21:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Russia has banned disclosure of its electricity demand, its power-system operations, the location and characteristics of its power plants and grids, and the sector's investment projects and development plans, under a government resolution published last week, Reuters reported on Monday. The resolution cites the security of Russia's power facilities. Most of the restrictions apply retroactively from September 1. Moscow now restricts data on its oil and power sectors, both of which Ukraine is atta",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "resumen_es": "How the Iran War Is Pushing ‘Shadow Tankers’ to Go Legit WSJ",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 23,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Tatneft-Caps-Fuel-Sales-as-Ukrainian-Drones-Cripple-Russian-Supply.html",
-        "titulo": "Tatneft Caps Fuel Sales as Ukrainian Drones Cripple Russian Supply",
+        "id": 18,
+        "url": "https://oilprice.com/Geopolitics/Africa/Libyas-Oil-Revival-Threatened-by-Spillover-From-the-Ukraine-War.html",
+        "titulo": "Libya’s Oil Revival Threatened by Spillover From the Ukraine War",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T10:30:00-06:00",
+        "publicado_at": "2026-12-07T19:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Russian oil company Tatneft has joined other distributors and gas station chains to limit fuel sales for residents nationwide as Ukrainian drones continue to pound Russia’s refineries and cripple gasoline and diesel production. Majors Rosneft and Gazprom Neft already have caps on fuel sales. Rosneft, Russia’s biggest oil producer, returned fuel sale limits in November, while Gazprom Neft limited gasoline sales volumes at all its gas stations across the Russian Federation, effective December 1. T",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "resumen_es": "Libya's oil and Russia's foothold in eastern Libya are both at stake as Khalifa Haftar balances his Russian arms supplier against his new Turkish partner. On December 7, an African Union official said the Türkiye-Africa summit in Tripoli had been postponed until further notice, and no reason was given. Erdogan had been due to attend on December 8 and 9, on his first visit to Libya since 2011, and was expected to meet officials from both rival governments. Turkey needs both of those governments t",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 24,
-        "url": "https://oilprice.com/Energy/Crude-Oil/The-Oil-Lesson-Warren-Buffett-Wrote-in-1979.html",
-        "titulo": "The Oil Lesson Warren Buffett Wrote in 1979",
+        "id": 19,
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1MRXRpMXVRMW1VMUVRRmgzb3hCX2tla2VjMENIUGhhMi1qUmZwQXZibDBWT0lMaHg2UHc5TjlIVjQ5MTJoRWhaNXRYZzZBSmFSbG9WdmtlNFhaamd4ejlza3BxNl9DZXF2TlE?oc=5",
+        "titulo": "US Treasury removes eight tankers with ties to Tehran from sanctions list - The Jerusalem Post",
+        "titulo_es": null,
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-07T18:46:53-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "US Treasury removes eight tankers with ties to Tehran from sanctions list The Jerusalem Post",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
+      },
+      {
+        "id": 30,
+        "url": "https://oilprice.com/Energy/Natural-Gas/Qatar-LNG-Squeeze-to-Extend-into-2029.html",
+        "titulo": "Qatar LNG Squeeze to Extend into 2029",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T10:00:00-06:00",
+        "publicado_at": "2026-12-07T18:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Warren Buffett, who died last Tuesday at 96, spent four decades arguing that a government can print money but cannot create oil, a conviction the war with Iran put to the test in his final year. In his 1979 letter to Berkshire Hathaway shareholders, Buffett measured the company's book value against gold and wrote that \"a similar comparison could be drawn with Middle Eastern oil.\" The government, he wrote, \"has been exceptionally able in printing money and creating promises, but is unable to prin",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "resumen_es": "Qatar will need until 2029 to restore liquefied natural gas production and complete its expansion project at the North Field. The news, delivered by the country’s energy minister, suggests the global LNG crunch is not going to be over soon. It also suggests talk about the normalization of traffic via the Strait of Hormuz was premature. QatarEnergy announced plans to double the production capacity of its part of the world’s largest natural gas field over six years ago. The expansion project would",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       },
       {
-        "id": 37,
-        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-        "titulo": "Pacific Northwest refineries supply transportation fuel across the West Coast",
-        "titulo_es": null,
-        "medio": "EIA Today in Energy",
-        "publicado_at": "2026-12-07T08:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along Washington's Puget Sound. Combined, their atmospheric distillation capacity totals around 650,000 barrels per calendar day (a measure of capacity under normal operating conditions), about 27% of total refining",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
-      },
-      {
-        "id": 25,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Strikes-Tanker-Trying-to-Breach-Blockade-Against-Iran.html",
-        "titulo": "U.S. Strikes Tanker Trying to Breach Blockade Against Iran",
+        "id": 31,
+        "url": "https://oilprice.com/Energy/Energy-General/Laser-Uranium-Enrichment-Gets-Its-First-Commercial-License.html",
+        "titulo": "Laser Uranium Enrichment Gets Its First Commercial License",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-07T07:30:00-06:00",
+        "publicado_at": "2026-12-07T16:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "The U.S. military has struck with precision munitions a tanker with liquefied petroleum gas (LPG) in the Gulf of Oman, disabling the vessel that was attempting to breach the U.S. blockade against Iran, the U.S. Central Command (CENTCOM) said. The U.S. Army’s Central Command announced it had disabled a commercial tanker in the Gulf of Oman on Sunday, “after the ship’s crew repeatedly disregarded directions from U.S. forces while trying to violate the naval blockade against Iran.” “A U.S. military",
-        "fetched_at": "2026-12-07T11:54:57-06:00"
+        "resumen_es": "The United States’ Nuclear Regulatory Commission just issued a commercial license to a company that aims to be the first in the world to enrich uranium using lasers for use as nuclear fuel. The development comes as part of a broader push to establish energy independence in the United States and wean the sector off of foreign supply chains. Global Laser Enrichment plans to use its laser-based technology to re-enrich depleted uranium currently stored at a Department of Energy site located near Pa",
+        "fetched_at": "2026-12-07T22:53:42-06:00"
       }
     ],
     "llm": {
       "titulos_es_hoy": 10,
-      "total_hoy": 49,
+      "total_hoy": 42,
       "error": null,
       "key_fp": {
         "GEMINI_API_KEY": "AQ.A*** len=53 sha=a31a3d48",
