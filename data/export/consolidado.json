@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-08T11:54:56-06:00",
+  "actualizado_at": "2026-12-09T04:54:32-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-08",
   "productos": {
@@ -13,14 +13,10 @@
         "fecha": "2026-12-08",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-08T11:54:23-06:00",
+        "fetched_at": "2026-12-09T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-08",
-          "precio": 27.42
-        },
         {
           "fecha": "2025-12-09",
           "precio": 27.42
@@ -1183,7 +1179,7 @@
             "fecha": "2026-12-08",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:54:23-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1293,7 +1289,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:53:37-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1366,14 +1362,10 @@
         "fecha": "2026-12-08",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-08T11:54:23-06:00",
+        "fetched_at": "2026-12-09T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-08",
-          "precio": 28.41
-        },
         {
           "fecha": "2025-12-09",
           "precio": 28.41
@@ -2544,7 +2536,7 @@
             "fecha": "2026-12-08",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:54:23-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2665,7 +2657,7 @@
             "fecha": "2026-12-02",
             "precio": 29.76,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:53:37-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2685,6 +2677,17 @@
                 "superado": false,
                 "tipo": "referencia",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+              },
+              {
+                "coincide": false,
+                "fecha": "2026-12-07",
+                "medio": "globalpetrolprices.com",
+                "modalidad_inferida": false,
+                "peso": 0.721,
+                "precio": 26.95,
+                "superado": true,
+                "tipo": "monitoreado",
+                "url": "https://globalpetrolprices.com/Guatemala/"
               }
             ]
           },
@@ -2730,14 +2733,10 @@
         "fecha": "2026-12-08",
         "precio": 34.39,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-08T11:54:23-06:00",
+        "fetched_at": "2026-12-09T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-08",
-          "precio": 26.38
-        },
         {
           "fecha": "2025-12-09",
           "precio": 26.38
@@ -3900,7 +3899,7 @@
             "fecha": "2026-12-08",
             "precio": 34.39,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:54:23-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4021,7 +4020,7 @@
             "fecha": "2026-11-30",
             "precio": 37.79,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-08T11:53:37-06:00",
+            "fetched_at": "2026-12-09T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4041,6 +4040,17 @@
                 "superado": false,
                 "tipo": "referencia",
                 "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+              },
+              {
+                "coincide": false,
+                "fecha": "2026-12-07",
+                "medio": "globalpetrolprices.com",
+                "modalidad_inferida": false,
+                "peso": 0.721,
+                "precio": 35.93,
+                "superado": true,
+                "tipo": "monitoreado",
+                "url": "https://globalpetrolprices.com/Guatemala/"
               }
             ]
           },
@@ -4079,17 +4089,13 @@
       "unidad": "USD/barril",
       "orden": 4,
       "actual": {
-        "fecha": "2026-12-08",
-        "precio": 81.54,
+        "fecha": "2026-12-09",
+        "precio": 82.06,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-08T11:54:23-06:00",
+        "fetched_at": "2026-12-09T04:53:58-06:00",
         "incluye_impuestos": null
       },
       "historial": [
-        {
-          "fecha": "2025-12-08",
-          "precio": 59.58
-        },
         {
           "fecha": "2025-12-09",
           "precio": 58.62
@@ -5157,6 +5163,10 @@
         {
           "fecha": "2026-12-08",
           "precio": 81.54
+        },
+        {
+          "fecha": "2026-12-09",
+          "precio": 82.06
         }
       ],
       "mensual": [],
@@ -5177,8 +5187,8 @@
         },
         {
           "anio": 2026,
-          "promedio": 84.96,
-          "dias": 250,
+          "promedio": 84.95,
+          "dias": 251,
           "meses": null,
           "fuente": "diario"
         }
@@ -5187,10 +5197,10 @@
         "spot": {
           "nombre": "Spot",
           "actual": {
-            "fecha": "2026-12-08",
-            "precio": 81.54,
+            "fecha": "2026-12-09",
+            "precio": 82.06,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-08T11:54:23-06:00",
+            "fetched_at": "2026-12-09T04:53:58-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5282,6 +5292,10 @@
             {
               "fecha": "2026-12-08",
               "precio": 81.54
+            },
+            {
+              "fecha": "2026-12-09",
+              "precio": 82.06
             }
           ]
         }
@@ -5356,8 +5370,8 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 42,
-    "notas_leidas": 265,
+    "observaciones_7d": 38,
+    "notas_leidas": 268,
     "medios": [
       "agn.gt",
       "chapintv.com",
@@ -5377,23 +5391,88 @@
     ]
   },
   "noticias": {
-    "total": 41,
+    "total": 39,
     "top": [
       {
-        "id": 4,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Brent-Breaks-Below-90-as-the-2027-Demand-Outlook-Darkens.html",
-        "titulo": "Brent Breaks Below $90 as the 2027 Demand Outlook Darkens",
-        "titulo_es": "El Brent cae bajo 90 dólares ante debilitamiento de la demanda",
+        "id": 5,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Climbs-Back-Above-90-as-Middle-East-Tensions-Rise.html",
+        "titulo": "Brent Climbs Back Above $90 as Middle East Tensions Rise",
+        "titulo_es": "Brent supera los 90 dólares por tensiones en Oriente Medio",
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T10:30:00-06:00",
+        "publicado_at": "2026-12-09T00:00:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "El Brent cayó bajo los 90 dólares ante la caída de la demanda global y temores de alzas de tipos, lo que presiona a la baja los precios de importación de combustibles en Guatemala.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "resumen_es": "El Brent superó los 90 dólares tras reportes de minas en el estrecho de Hormuz y ataques a buques, elevando los precios internacionales del petróleo y el costo de los combustibles en Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 2,
+        "id": 7,
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCdG44MUs3SHk4dVdBMzVnVzBQbV82SWNqRXRBVi1IdVl2d1J5aE1QZ1hQR3hqYjJaeGhhemF4c0FXLTRVSkNxQ2tZdUl5c0E?oc=5",
+        "titulo": "Petróleo de Texas sube hasta los 82.29 dólares, tras nuevos ataques en Ormuz - El Comentario",
+        "titulo_es": "Petróleo de Texas sube a 82.29 dólares tras ataques en Ormuz",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-08T18:36:31-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "El crudo de Texas subió a 82.29 dólares tras nuevos ataques en el estrecho de Ormuz, lo que eleva los precios internacionales del petróleo y afecta a Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 3,
+        "url": "https://oilprice.com/Energy/Crude-Oil/Soaring-Freight-Costs-Wipe-Out-Asian-Refiners-Profits.html",
+        "titulo": "Soaring Freight Costs Wipe Out Asian Refiners’ Profits",
+        "titulo_es": "Altos costos de flete reducen ganancias de refinerías asiáticas",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-08T18:00:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Los costos de flete marítimo se dispararon, erosionando ganancias de refinerías asiáticas y presionando al alza los precios internacionales del crudo, lo que afectará a Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 10,
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0wyd3NDQmZYdkxZLTk4azlaNUt3YjQ4OTFPSmNNMi1IVWlqaDZ3UDhZU28tV19nbENrZXRzSWZqWVNkc1p6TGlNeF9BMWh6N1hZLUFRck1XYWY4MG9TYVkwTFFvQ2wyYWk5aFFLUi1IZjNBTlBIcFp0QXY2RzBEYi1FTm1pSndLdDBuVzNMX1JNd3dMbjctdnB6TElzRkNJT0QtWV9qbWFZUjdkUUREV3padw?oc=5",
+        "titulo": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent",
+        "titulo_es": "Ucrania ataca refinería y hub de oleoductos en Rostov, Rusia",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-28T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Ucrania atacó una refinería y un hub de oleoductos en Rostov, reduciendo la capacidad exportadora rusa y generando presión al alza en los precios del crudo importado por Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NMmotcEo1OE9xa3JKamt1dnZ3OUFWeWh1VHU1QVdMa2pFM1FvOW1LRlFXd2RoVDlabnB0cG9BMkd2STc4aXU2VWtzSldWTVg3YjdaSWpBUDB4blVOLUJHWVJOQTPSAXBBVV95cUxNUEtIdTFWME9uemFOUzlXMW9aLVZBRjZWSHB4N2VfNmU0R09Zd09aNkN4cnlNd1dpUTJaZGx6R2t5WlpYdk4xSGdyNE1pdG9VdFcwX0NZZ252cm5CdzV1OVVSSWM1Q19GN3NUZ25DWHRK?oc=5",
+        "titulo": "Russian oil refinery in Novoshakhtinsk and Samara oil pumping station come under attack – videos - Українська правда",
+        "titulo_es": "Ataques a refinería de Novoshakhtinsk y bomba de Samara en Rusia",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-28T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Ataques a la refinería de Novoshakhtinsk y a la estación de bombeo de Samara dañaron infraestructura rusa, limitando la oferta mundial de petróleo y elevando los precios en Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR1M3TldZaDJ4V1U5cUZOc09oSnU0WVM0d3ZRLXJocEJkN3hlZHE0ZDJFalc0TlpBZzRqeGh3WjRHb0FRNG9jaDBYR1VXb3hWcFZudG4xYmFfODhnN2pjV2dCSndBSWEzYlRRazk5eHRVNlk2QnNMb2ZHdU5OUzljZVpTLVhLNW5xWDNyWHVhcHJZNkpm?oc=5",
+        "titulo": "Ataque a refinería en Arabia Saudita causa muerte de un trabajador y paraliza algunas operaciones - Yahoo",
+        "titulo_es": "Ataque a refinería saudí causa muerte y paraliza operaciones",
+        "medio": "Google News ES",
+        "publicado_at": "2026-11-26T15:30:43-06:00",
+        "categoria": "infraestructura",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Un ataque a una refinería saudí causó una muerte y paralizó parte de sus operaciones, reduciendo la oferta global de crudo y presionando al alza los precios en Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 4,
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU84NEdvMUNJQm9PS05hNjB2UXkzLWRBRXU2ZnoyQmFlS1dhaVh6NGQ3NWU0bzN6NUp4ZnBieFphSXBYSEl3Z1hVaWphTDhodmp0YjU4bmcya1pSODYtVjBIOE9KNXlTckhaREZaOFhlUGZad21sM3M2bUhvdG8xWU5UeEd5RmNCYVMzRzVDMnZFQ3haWElzTEZXcW9iZzV2QXhkMG1CUFlXdVhFRjVZMEJnaw?oc=5",
         "titulo": "Russian oil refinery in Krasnodar region on fire after drone attack - Reuters",
         "titulo_es": "Incendio en refinería rusa de Krasnodar tras ataque con drones",
@@ -5402,182 +5481,117 @@
         "categoria": "infraestructura",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Una refinería rusa en Krasnodar se incendió tras un ataque con drones, disminuyendo la capacidad de producción y presionando al alza los precios internacionales que importa Guatemala.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "resumen_es": "Un ataque con drones provocó un incendio en una refinería rusa de Krasnodar, reduciendo la capacidad de producción y generando incertidumbre en los mercados globales.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 5,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatari-LNG-Tanker-Ablaze-After-Strike-in-Strait-of-Hormuz.html",
-        "titulo": "Qatari LNG Tanker Ablaze After Strike in Strait of Hormuz",
-        "titulo_es": "Incendio en buque de GNL qatarí tras ataque en el estrecho de Hormuz",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T03:15:00-06:00",
-        "categoria": "geopolitica",
+        "id": 14,
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWHpfX3p2RFoxU2l0SGZVbVdSejdGYkc0NFpERWlxVEtab0pQbGd1NUtqQ3c0cXprdWItUF9fRmVVVElET3BNbklnbElwaC1UZ0xoNnd4dE9Wb2dFVDFGN2JyQ3YyUVhfTWxsNGFWNFNURG5kX1pMdVBtb2QyLXFMaXZPM0ZPdGdud1hWdHFuTEpNQXBtdUh6RmpWcW1jelhTU0JHdmp3dWphb0hB?oc=5",
+        "titulo": "Brent settles higher as mine strikes, refinery attack stoke Middle East supply concerns - Reuters",
+        "titulo_es": "Brent sube por huelgas en minas y ataques a refinerías en Oriente Medio",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-26T02:00:00-06:00",
+        "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Un proyectil provocó incendio en un buque portador de GNL en el estrecho de Hormuz, amenazando la seguridad del suministro de gas y elevando los precios internacionales que podría pagar Guatemala.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 7,
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQTJFd05HdVNhMGptdE14RmhwWHNNV0Z1enZ1UEVkOHdIVkNOZDJlUkk0X09HZDI4Snl5c2w5VWtkVW13NGNDTEdaZUVLS2VKUVNUdGtGamFFV1gwUGZiWFlZUTVWdlBycEJxb0t3NnNuSmNvWWFvbEdmb2J4RVZNSGNUalIzeXJwVndQLXlhWjNSQm44ZUZKci04Y1dURUJPVWVkbUZQRk0teVZiOEhtUE42N3ZPZ0J0Vkx2Z0hqNUNnVkt2Mm5yaVJHZGNlMnc?oc=5",
-        "titulo": "Los hutíes reivindicaron un ataque contra Ras Tanura, la mayor refinería saudita - Identidad Correntina",
-        "titulo_es": "Los hutíes reivindicaron un ataque contra Ras Tanura, la mayor refinería saudita - Identidad Correntina",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-07T17:13:46-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los hutíes reivindicaron un ataque contra Ras Tanura, la mayor refinería saudita Identidad Correntina",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "relevancia": 5,
+        "resumen_es": "El Brent cerró al alza tras huelgas en minas y ataques a refinerías en Oriente Medio, generando temores de escasez y elevando los precios internacionales del petróleo para Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRW1hdncyQjhsdndOVlpoTmNPeWRkRHA1Q0lsSFJIRWJhY3dORXhSbDNXS0Z6NWlpc2ZodHcwZTlGNkllb3B1dlV6YV9NZGdzejY4am9MQS1SMjlsOE55LTU0OVhuVUJUR1FmNXJ4ZDRwdmlZSU4tdlhnQ01IWk8xVk1zalJ0NU50dlYxMndRY0tWeDBHZFYwWVdoRTFhbWFzSjk3WU5oUUFvaV9ibmQtY0xwdWN3OUdxUkhWaVJlR19qeVdQb1E?oc=5",
         "titulo": "Combustibles registran una leve rebaja este viernes: estos son los nuevos precios - Tv Azteca Guatemala",
-        "titulo_es": "Combustibles bajan ligeramente este viernes: nuevos precios",
+        "titulo_es": "Combustibles bajan ligeramente este viernes en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-12-04T07:29:05-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Los precios de gasolina y diésel bajaron ligeramente este viernes, reduciendo el costo para los consumidores guatemaltecos y reflejando la tendencia de precios internacionales.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "resumen_es": "Los precios de los combustibles bajaron ligeramente este viernes, reduciendo el costo para los guatemaltecos.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 12,
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPREFvYVBCRDFfY0ExUmJ2UGVCUHVYNmtKUmZnTGZLMXdZdE5VTUFvLUI2anBubW5wSFU2OGdlVEtfWmFMNktMRHNZc0RSSmw1RVQyU3QtdkZHbXZOMy1WVWNjQndGcmo1T09FanAxNHpfNGpNb1VNZGhWNlRWQ0dLS2c4bXloVUVzcWxUYkE2Qmc0MzdVQnhmZi1R?oc=5",
-        "titulo": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz - Yahoo Finanzas",
-        "titulo_es": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz - Yahoo Finanzas",
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbzYtQkQ5TEFWY1NIY2QxSlEweDJVQ09YeGRGYmFpX1RQbU0zNzZ3T19YVU5VdUc2bHZYRXNTcVY2NWVZRFdpejBwcVFrSWQ1U0taZlV6WXBHS0FKZF9wODRmSEpUN3ZxbjFQd3g5VEZJQXlrWmhqX0lqYWVVZ0ExdnlmendiYW1JSmViZTVWSFRNZ3NuUkFoMWE1d1BVOGpObnhHbXdjbU1kb1oydFdB?oc=5",
+        "titulo": "Precio de la gasolina en Guatemala hoy: nueva rebaja este 26 de noviembre - Prensa Libre",
+        "titulo_es": "Precio de la gasolina en Guatemala baja este 26 de noviembre",
         "medio": "Google News ES",
-        "publicado_at": "2026-12-02T04:14:51-06:00",
-        "categoria": "otro",
+        "publicado_at": "2026-11-26T02:00:00-06:00",
+        "categoria": "precios",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Precios del petróleo suben cerca del 1% ante nuevos ataques a embarcaciones en el estrecho de Ormuz Yahoo Finanzas",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "resumen_es": "La gasolina registró una nueva rebaja el 26 de noviembre, lo que disminuye el gasto de los consumidores y la presión inflacionaria.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 15,
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQXp4RUFWa3lRRjd0ak9fcU1PSEhuZVRqbWQxcjlydGlKQThaQVQzaEVXYXNyYTZ6VFhlSUI1aWo0YjJoUmlhb3VQQ0g0YlN6cmkyMmNZa2Z6RlpnVGQxeWpJakp2OC1fQWRqQW45MDE5TVFVbmxsZTU1YTBVeGdOZm54dnVOOTQyNTZJcF9JUVE?oc=5",
-        "titulo": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo - CNN en Español",
-        "titulo_es": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo - CNN en Español",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-27T02:00:00-06:00",
+        "id": 8,
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "titulo": "Natural gas generation set summer record as renewables gained market share",
+        "titulo_es": "Generación de gas natural en EE.UU. alcanza récord de verano",
+        "medio": "EIA Today in Energy",
+        "publicado_at": "2026-12-03T08:00:00-06:00",
         "categoria": "otro",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los ataques en Medio Oriente vuelven a impulsar al alza los precios del petróleo CNN en Español",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 16,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPemNjdUVnaFJwNHVJMWk1cWNqZ293blZJWmZ0dmpkamtMWlk2a2tLMUVCWFdFcnVDOWN4U1FTdmpmQVQxUDVoNG9oY3BkbXdHTzE2WnhsQ0VkT3dGcjlZeHN1eXlJbE1jWlBBa0dPZUdIRk5WTnJQdmcwVWt5Y0kteHpyRlNoS3JSemxZOVYzTWVKQzlWeEhIcmxnZnR4VTVnZm1ZRGFqd1pkWnZfbHVBUUlYX0IyN1hObU9Z?oc=5",
-        "titulo": "Petróleo de Texas sube 1.47% tras ataque a refinería en Arabia Saudita - LatinUS",
-        "titulo_es": "Petróleo de Texas sube 1.47% tras ataque a refinería en Arabia Saudita - LatinUS",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-26T16:01:05-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Petróleo de Texas sube 1.47% tras ataque a refinería en Arabia Saudita LatinUS",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "relevancia": 2,
+        "resumen_es": "EE.UU. alcanzó un récord de generación eléctrica con gas natural y renovables, indicando mayor demanda de gas que podría influir levemente en los precios internacionales.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
         "id": 6,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Oil-Imports-Surge-Above-Pre-War-Levels.html",
-        "titulo": "China’s Oil Imports Surge Above Pre-War Levels",
-        "titulo_es": "China eleva sus importaciones de crudo por encima de niveles preguerra",
+        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+        "titulo": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+        "titulo_es": "Exportaciones de GNL de Canadá podrían subir precios locales del gas",
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T02:00:00-06:00",
-        "categoria": "demanda",
+        "publicado_at": "2026-12-08T19:00:00-06:00",
+        "categoria": "otro",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "China incrementó sus importaciones de crudo por encima de niveles preconflicto, aumentando la demanda mundial y presionando al alza los precios que Guatemala importa.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "relevancia": 1,
+        "resumen_es": "Las exportaciones de GNL de Canadá podrían subir los precios locales del gas, pero no tienen impacto significativo en el mercado de combustibles guatemalteco.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 3,
-        "url": "https://oilprice.com/Geopolitics/Asia/The-Iran-War-Is-Reshaping-Chinas-Eurasian-Trade-Routes.html",
-        "titulo": "The Iran War Is Reshaping China’s Eurasian Trade Routes",
-        "titulo_es": "La guerra en Irán obliga a China a usar rutas ferroviarias centroasiáticas",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T11:00:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 2,
-        "resumen_es": "La guerra en Irán obliga a China e Irán a usar rutas ferroviarias centroasiáticas, alterando los corredores de energía y pudiendo influir en los precios globales que paga Guatemala.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 20,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Sanctions-Oil-Smuggling-Network-With-Russian-Ties.html",
-        "titulo": "U.S. Sanctions Oil Smuggling Network With Russian Ties",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T11:30:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "The United States sanctioned an international shipping network Tuesday that it says transported hundreds of millions of dollars' worth of Iranian oil, including shipments involving vessels linked to Iran's Revolutionary Guards. The man allegedly running the operation, Viktor Baranskyi, is a former Ukrainian politician who became a Russian national. According to the Treasury Department, Baranskyi and his associates spent part of this year trying to circumvent the U.S. naval blockade of the Strait",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 21,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
-        "titulo": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T09:30:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Russian energy products sold in Europe have generated billions of dollars of income for the Kremlin since 2022 as supplies have trickled despite bans and embargoes. The latest evidence of Europe paying for fuels made from Russian crude oil emerged on Tuesday in new research by the Center for the Study of Democracy, a public policy institute that studies Russian influence in Europe. Third-country refining and transit has been one of the three key pathways for Russian fuels reaching Europe, the s",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 32,
-        "url": "https://oilprice.com/Energy/Energy-General/Why-the-Collapse-of-COP31-Wont-Derail-the-Energy-Transition.html",
-        "titulo": "Why the Collapse of COP31 Won’t Derail the Energy Transition",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T09:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "COP31 ended without a deal, but not without direction. The talks in Antalya, co-hosted by Turkiye and Australia, ran two days past their scheduled close and ended without a banner proclamation – the overarching political statement that normally closes a summit. The last time this happened at a COP meet was in Copenhagen in 2009. This time, the dividing line ran through the future of fossil fuels. What led to the breakdown of talks was an inability of nearly 200 participating countries to agree o",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
-      },
-      {
-        "id": 22,
-        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-        "titulo": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-        "titulo_es": null,
+        "id": 9,
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+        "titulo": "Nevada relies on neighboring states for its transport fuels",
+        "titulo_es": "Nevada depende de estados vecinos para suministrar combustibles",
         "medio": "EIA Today in Energy",
-        "publicado_at": "2026-12-08T08:00:00-06:00",
-        "categoria": null,
+        "publicado_at": "2026-12-02T08:00:00-06:00",
+        "categoria": "infraestructura",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Arizona is one of the fastest-growing states in the country by population, leading to growing demand for transportation fuel. It is also the only state in PADD 5 without any operating petroleum refineries, receiving refined products via pipeline from Southern California, New Mexico, and Texas.",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "relevancia": 1,
+        "resumen_es": "Nevada depende de combustibles transportados desde estados vecinos, mostrando vulnerabilidad en su cadena de suministro, sin efecto directo en Guatemala.",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       },
       {
-        "id": 33,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Papua-LNG-Signs-Marubeni-to-15-Year-Supply-Deal.html",
-        "titulo": "Papua LNG Signs Marubeni to 15-Year Supply Deal",
+        "id": 15,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Morgan-Stanley-Cuts-Oil-Price-Forecast-as-2027-Supply-Glut-Looms.html",
+        "titulo": "Morgan Stanley Cuts Oil Price Forecast as 2027 Supply Glut Looms",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-08T06:30:00-06:00",
+        "publicado_at": "2026-12-09T03:45:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "The partners in the Papua LNG project on Tuesday signed a long-term supply agreement to supply liquefied natural gas to Japan’s energy trading giant Marubeni, bringing Papua New Guinea’s project closer to a final investment decision (FID). Lakatoi Marketing Pte Ltd, the LNG marketing joint venture between TotalEnergies and the Papua New Guinea state-related entities Kumul Petroleum and MRDC, will supply Marubeni Corporation with 900,000 tons of LNG per year for 15 years from the start of the Pap",
-        "fetched_at": "2026-12-08T11:54:56-06:00"
+        "resumen_es": "A potential global glut of about 2.8 million barrels per day (bpd) in 2027 has prompted Morgan Stanley to cut its Brent price outlook for the first quarter next year to $95 from $100 per barrel previously expected. While acknowledging that risks to oil shipping in the Middle East remain high, the bank’s analysts noted that the expected oversupply could put downward pressure on oil prices. As a result of the glut many Wall Street banks are now forecasting for 2027, Morgan Stanley lowered its Q1",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
+      },
+      {
+        "id": 16,
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE81cFk2N1k1WEhsQUU0YWRTWWpkb05ZMzBTUEg1VUlkV1dkS19uamtxYnhyblpVZWxpT1k0akV1emZmT1p4MjBJNmFRaw?oc=5",
+        "titulo": "US sanctions former Ukrainian politician over alleged Iran oil shipping network - The New Region",
+        "titulo_es": null,
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-09T02:54:46-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "US sanctions former Ukrainian politician over alleged Iran oil shipping network The New Region",
+        "fetched_at": "2026-12-09T04:54:32-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 10,
-      "total_hoy": 41,
+      "titulos_es_hoy": 14,
+      "total_hoy": 39,
       "error": null
     }
   }
