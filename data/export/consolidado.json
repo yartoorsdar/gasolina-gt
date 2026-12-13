@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-13T04:54:44-06:00",
+  "actualizado_at": "2026-12-13T11:54:08-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-11",
   "productos": {
@@ -13,7 +13,7 @@
         "fecha": "2026-12-11",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-13T04:53:31-06:00",
+        "fetched_at": "2026-12-13T11:53:08-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1175,7 +1175,7 @@
             "fecha": "2026-12-11",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1263,7 +1263,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1324,7 +1324,7 @@
         "fecha": "2026-12-11",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-13T04:53:31-06:00",
+        "fetched_at": "2026-12-13T11:53:08-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -2494,7 +2494,7 @@
             "fecha": "2026-12-11",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2604,7 +2604,7 @@
             "fecha": "2026-12-11",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2672,7 +2672,7 @@
         "fecha": "2026-12-11",
         "precio": 34.39,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-13T04:53:31-06:00",
+        "fetched_at": "2026-12-13T11:53:08-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3834,7 +3834,7 @@
             "fecha": "2026-12-11",
             "precio": 34.39,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3944,7 +3944,7 @@
             "fecha": "2026-12-11",
             "precio": 35.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4008,7 +4008,7 @@
         "fecha": "2026-12-11",
         "precio": 76.95,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-13T04:53:31-06:00",
+        "fetched_at": "2026-12-13T11:53:08-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -5108,7 +5108,7 @@
             "fecha": "2026-12-11",
             "precio": 76.95,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-13T04:53:31-06:00",
+            "fetched_at": "2026-12-13T11:53:08-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5291,111 +5291,150 @@
     ]
   },
   "noticias": {
-    "total": 41,
+    "total": 36,
     "top": [
       {
-        "id": 1,
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qb2NPX3VidElzVlRuRXVqRE9nLTFYLXIwVjExYzZmRDBzdk5uczBBNU41N0xqb1VCckVFREo0U1EzZmIxeXFpYWFDblJuSmxFRVBienhJVTVLak8yY0E?oc=5",
-        "titulo": "Live - Houthis claim Saudi pipeline attack, Iran extends strikes to UAE's Fujairah - Iran International",
-        "titulo_es": "Houthis afirman ataque a oleoducto saudí y Irán amplía ataques a Fujairah",
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5",
+        "titulo": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC",
+        "titulo_es": "Irán reporta tres petroleros dañados por minas en Ormuz",
         "medio": "Google News EN",
-        "publicado_at": "2026-12-13T00:12:03-06:00",
+        "publicado_at": "2026-12-13T07:40:33-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Houthis afirman haber atacado un oleoducto de Arabia Saudí y Irán amplía sus ataques a Fujairah, lo que podría reducir la oferta mundial de crudo y elevar los precios que paga Guatemala.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "Irán informó que tres petroleros fueron dañados por minas en el estrecho de Ormuz, aumentando el riesgo de interrupciones en el paso del crudo y elevando los precios para Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
-        "id": 2,
+        "id": 1,
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
         "titulo": "Houthis claim attacks on Saudi oil pipeline, Riyadh financial district, Jeddah Port - Anadolu Ajansı",
-        "titulo_es": "Houthis denuncian ataques a oleoducto saudí, distrito financiero y puerto de Yeda",
+        "titulo_es": "Houthis afirman ataques a oleoducto y puerto saudí",
         "medio": "Google News EN",
         "publicado_at": "2026-12-12T16:49:21-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Houthis denuncian ataques a un oleoducto saudí, al distrito financiero de Riyadh y al puerto de Yeda, incrementando la tensión en la principal zona productora de petróleo y presionando al alza los precios internacionales.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "Houthis dijeron haber atacado oleoducto, distrito financiero y puerto de Jeddah, lo que podría reducir exportaciones saudíes y elevar precios del combustible en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
+      },
+      {
+        "id": 4,
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
+        "titulo": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen - France 24",
+        "titulo_es": "Houthis anuncian nuevos ataques contra Arabia Saudí",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-12T15:59:37-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Houthis anunciaron nuevos ataques contra objetivos saudíes, aumentando la incertidumbre sobre el flujo de petróleo saudí y potencialmente elevando los precios en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
+      },
+      {
+        "id": 8,
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
+        "titulo": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port - The Kyiv Independent",
+        "titulo_es": "Ucrania ataca refinería rusa Ust‑Luga y puerto báltico",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-10T23:21:35-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Ucrania atacó la refinería rusa de Ust‑Luga y un puerto del Báltico, limitando la producción de crudo y potencialmente aumentando los precios del combustible en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
+      },
+      {
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1NMmotcEo1OE9xa3JKamt1dnZ3OUFWeWh1VHU1QVdMa2pFM1FvOW1LRlFXd2RoVDlabnB0cG9BMkd2STc4aXU2VWtzSldWTVg3YjdaSWpBUDB4blVOLUJHWVJOQTPSAXBBVV95cUxNUEtIdTFWME9uemFOUzlXMW9aLVZBRjZWSHB4N2VfNmU0R09Zd09aNkN4cnlNd1dpUTJaZGx6R2t5WlpYdk4xSGdyNE1pdG9VdFcwX0NZZ252cm5CdzV1OVVSSWM1Q19GN3NUZ25DWHRK?oc=5",
+        "titulo": "Russian oil refinery in Novoshakhtinsk and Samara oil pumping station come under attack – videos - Українська правда",
+        "titulo_es": "Atacan refinería rusa de Novoshakhtinsk y estación Samara",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-28T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Un ataque a la refinería de Novoshakhtinsk y a la estación de bombeo de Samara en Rusia compromete la producción y transporte de crudo, lo que puede encarecer el combustible en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
+      },
+      {
+        "id": 12,
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb0wyd3NDQmZYdkxZLTk4azlaNUt3YjQ4OTFPSmNNMi1IVWlqaDZ3UDhZU28tV19nbENrZXRzSWZqWVNkc1p6TGlNeF9BMWh6N1hZLUFRck1XYWY4MG9TYVkwTFFvQ2wyYWk5aFFLUi1IZjNBTlBIcFp0QXY2RzBEYi1FTm1pSndLdDBuVzNMX1JNd3dMbjctdnB6TElzRkNJT0QtWV9qbWFZUjdkUUREV3padw?oc=5",
+        "titulo": "Ukraine strikes oil refinery in Rostov Oblast, key pipeline hub over 1,300 km from front lines, Defense Ministry says - The Kyiv Independent",
+        "titulo_es": "Ucrania ataca refinería y hub de oleoductos en Rostov",
+        "medio": "Google News EN",
+        "publicado_at": "2026-11-28T02:00:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Ucrania bombardeó una refinería y un importante hub de oleoductos en Rostov, reduciendo la capacidad exportadora rusa y presionando al alza los precios del crudo en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
+      },
+      {
+        "id": 3,
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWFNdVBkeUpMWS0xTFFJNmVwem5ZZHV6a1ZuQy1MZGV2QnNvMlB5ZTJqSkJiR1lkTGJ2TzFXYXNmd3hHNm5rR0RwNEpJWU9VeTlINWlmSS1hdkpyMlltRmNydWRNclJUR2F2OU1PM2Vjc19QY0VPS1lVYlRidUlpWGhOY3o3YVF2cEEzSm5BeTZMNWtiVHVyNDBaaUdKS294eVpvY2Zqb2Nxa0hHNUVZRkNNbmxUTHYwSzVSNkJMb3dyRmhSNHpWVnNSZw?oc=5",
+        "titulo": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Energía",
+        "titulo_es": "Putin afirma que Rusia seguirá importando petróleo tras ataques ucranianos",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-13T02:54:55-06:00",
+        "categoria": "demanda",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Putin declaró que Rusia seguirá importando petróleo tras ataques ucranianos a sus refinerías, incrementando la demanda mundial y presionando al alza los precios del crudo para Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
         "id": 6,
         "url": "https://oilprice.com/Energy/Crude-Oil/Irans-Oil-Trade-Faces-a-Fresh-Wave-of-US-Sanctions.html",
         "titulo": "Iran’s Oil Trade Faces a Fresh Wave of U.S. Sanctions",
-        "titulo_es": "EE.UU. impone nuevas sanciones al comercio de crudo iraní",
+        "titulo_es": "EE.UU. impone nuevas sanciones al crudo iraní",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-11T10:00:11-06:00",
-        "categoria": "diplomacia",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "EE.UU. impone sanciones a exportadores de crudo iraní, limitando su acceso a mercados y reduciendo la oferta global, lo que probablemente eleve los precios del combustible para Guatemala.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
-      },
-      {
-        "id": 4,
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0Ny1NVWd0cXc0cjVGSVhtZTdDY2s2X1ViWlF5MXhaeC1zRUFzXzBRZkkyWDVpRHU4eTRNSDR6R2N4YzhHQzUwM3I3ck5heWxENkJuc2JUcTZkWHgxcVE4UTZ5Wldqczg?oc=5",
-        "titulo": "Houthis claim new strikes on Saudi Arabia after deadly attack in Aden - Khaama Press",
-        "titulo_es": "Houthis anuncian nuevos ataques a Arabia Saudita tras ataque mortal en Aden",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-13T00:45:04-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Tras un ataque mortal en Aden, los Houthis anuncian nuevos ataques contra Arabia Saudita, aumentando la inestabilidad en la región productora de crudo y pudiendo subir los precios en Guatemala.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "EE.UU. impuso nuevas sanciones a la exportación de crudo iraní, limitando la oferta mundial y pudiendo encarecer el combustible importado por Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
         "id": 7,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
-        "titulo": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port - The Kyiv Independent",
-        "titulo_es": "Ucrania ataca la refinería de petróleo de Ust-Luga, confirma el Estado Mayor; se informa de incendios en el puerto ruso",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNblpaVDBYOTE5dnp2ZWZNeVVxR05iUlBnWm1zaXlYMGt4NjItTEhrcklpM0ZfY1RPVU5uNlNfSXgtbk4zS1cxZzJhNUgweEtqMmp0SzhTVjdlZ1dzQ053Q2pPWF95dEFHaW5vT2lVYnN5VmFSbTBDX3RBSXkteWd3bjdwOW01RTNfc3Z2WkotQ2pnUGI3bjRndUJVcXVobnkwNEFmSVNhdjNCQQ?oc=5",
+        "titulo": "November 2026 — Monthly analysis of Russian fossil fuel exports and sanctions - Centre for Research on Energy and Clean Air",
+        "titulo_es": "Análisis mensual de exportaciones rusas y sanciones",
         "medio": "Google News EN",
-        "publicado_at": "2026-12-10T23:21:35-06:00",
-        "categoria": "otro",
+        "publicado_at": "2026-12-11T01:00:00-06:00",
+        "categoria": "geopolitica",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Ucrania ataca la refinería de petróleo de Ust-Luga, confirma el Estado Mayor; se informa de incendios en el puerto ruso del mar Báltico The Kyiv Independent",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "El informe mensual analiza cómo las sanciones reducen las exportaciones de combustibles rusos, lo que puede disminuir la oferta global y elevar los precios en Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
-        "id": 8,
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWFNdVBkeUpMWS0xTFFJNmVwem5ZZHV6a1ZuQy1MZGV2QnNvMlB5ZTJqSkJiR1lkTGJ2TzFXYXNmd3hHNm5rR0RwNEpJWU9VeTlINWlmSS1hdkpyMlltRmNydWRNclJUR2F2OU1PM2Vjc19QY0VPS1lVYlRidUlpWGhOY3o3YVF2cEEzSm5BeTZMNWtiVHVyNDBaaUdKS294eVpvY2Zqb2Nxa0hHNUVZRkNNbmxUTHYwSzVSNkJMb3dyRmhSNHpWVnNSZw?oc=5",
-        "titulo": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Energía",
-        "titulo_es": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Ene",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-10T05:50:53-06:00",
-        "categoria": "otro",
+        "id": 14,
+        "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
+        "titulo": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
+        "titulo_es": "Aerolíneas verán 18 % más gasto en combustible al expirar coberturas",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-12T18:00:00-06:00",
+        "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías El Periódico de la E",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCdG44MUs3SHk4dVdBMzVnVzBQbV82SWNqRXRBVi1IdVl2d1J5aE1QZ1hQR3hqYjJaeGhhemF4c0FXLTRVSkNxQ2tZdUl5c0E?oc=5",
-        "titulo": "Petróleo de Texas sube hasta los 82.29 dólares, tras nuevos ataques en Ormuz - El Comentario",
-        "titulo_es": "Petróleo de Texas sube hasta los 82.29 dólares, tras nuevos ataques en Ormuz - El Comentario",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-08T18:36:31-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Petróleo de Texas sube hasta los 82.29 dólares, tras nuevos ataques en Ormuz El Comentario",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "relevancia": 3,
+        "resumen_es": "Las aerolíneas enfrentarán un aumento del 18 % en gasto de combustible al expirar coberturas baratas, reflejando alzas en los precios del crudo que también impactarán a Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
         "id": 15,
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02ZkZiV1lscWhjSlcxVmhkYjFTbnNFcjVnOEcwXzloN09tSk9hM0FIaExtQWFUb0RTSEMycU5SVDZVNF9VU3VUb1VaV091ZlE?oc=5",
-        "titulo": "Ministerio de Salud: Ciudadano fallecido en ataque saudíta contra depósito de petróleo en el distrito de Jahran, Dhamar - وكالة سبأ",
-        "titulo_es": "Ministerio de Salud: Ciudadano fallecido en ataque saudíta contra depósito de petróleo en el distrito de Jahran, Dhamar",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-12T04:58:29-06:00",
-        "categoria": "otro",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Drilling-Inches-Up-Just-as-Prices-Crash.html",
+        "titulo": "U.S. Oil Drilling Inches Up Just as Prices Crash",
+        "titulo_es": "Producción de petróleo en EE.UU. sube ligeramente mientras precios caen",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-11T13:30:00-06:00",
+        "categoria": "precios",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Ministerio de Salud: Ciudadano fallecido en ataque saudíta contra depósito de petróleo en el distrito de Jahran, Dhamar وكالة سبأ",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "La producción de petróleo en EE.UU. creció ligeramente mientras los precios caían, lo que podría estabilizar o reducir los costos del crudo importado por Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
         "id": 5,
@@ -5407,91 +5446,52 @@
         "categoria": "demanda",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Sinopec indica que China superó su pico de demanda de petróleo, lo que podría reducir la demanda global y ejercer presión a la baja sobre los precios del crudo importado por Guatemala.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "Sinopec indica que China superó su pico de demanda de petróleo, lo que reduce la presión sobre los precios internacionales y beneficia a los importadores guatemaltecos.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
-        "id": 3,
+        "id": 2,
         "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbExPQ3B4UkNSa0NCQXIyTmhldjRtQ1NLeURENWtIaVdTOGVMZDZVNUVTcDEzTWxHSTRXeXFhX0ZVb3JUM3JHWUhPdUxSalU0a1Jaek1WOGZ5U0pfZ3VneTVsVUtMTjdtUWdGQjh5Mnd3MXlzd2t3QUs2VVpHV2tpS0tzTjdKZ1JYMUlFaXB2VWhrNTVpTWxDSVhtNGNOb0hCei1BdWpUb0oydFBBcks3MnQ1WUFiRWU3OExEYUhPWVZadnBmeEtkRVN0aG9Fd09XTFN5ZnVGOXJWQjdtdl9fTGlKOWF6bGd1ZUtWRUVOU0NGLTBFRkN4anZ2TEc?oc=5",
         "titulo": "Dutch police investigate possible deliberate attack on Rotterdam hydrogen pipeline - S&P Global",
-        "titulo_es": "Policía holandesa investiga posible ataque a oleoducto de hidrógeno en Rotterdam",
+        "titulo_es": "Policía holandesa investiga posible ataque a oleoducto de hidrógeno",
         "medio": "Google News EN",
         "publicado_at": "2026-12-11T00:40:34-06:00",
-        "categoria": "infraestructura",
+        "categoria": "otro",
         "pais": null,
         "relevancia": 1,
-        "resumen_es": "La policía de Países Bajos investiga un posible sabotaje a un oleoducto de hidrógeno en Rotterdam; aunque no afecta directamente al petróleo, muestra vulnerabilidad de infraestructuras energéticas.",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "resumen_es": "Policía holandesa investiga posible sabotaje a oleoducto de hidrógeno en Rotterdam; no afecta directamente al suministro de combustibles de Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
-        "id": 14,
-        "url": "https://oilprice.com/Energy/Energy-General/Airlines-Face-18-Higher-Fuel-Spending-as-Cheap-Hedges-Expire.html",
-        "titulo": "Airlines Face 18% Higher Fuel Spending as Cheap Hedges Expire",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-12T18:00:00-06:00",
-        "categoria": null,
+        "id": 9,
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+        "titulo": "Natural gas generation set summer record as renewables gained market share",
+        "titulo_es": "Generación de gas natural en EE.UU. alcanza récord de verano",
+        "medio": "EIA Today in Energy",
+        "publicado_at": "2026-12-03T08:00:00-06:00",
+        "categoria": "otro",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Airlines are set to spend 18% more on fuel next year even though jet fuel prices are forecast to rise less than 4%, largely as the cheap hedges that cushioned this year's spike run out. Those hedges were mostly tied to crude oil, while the refining margin on jet fuel, now about three times its pre-pandemic level, is set to stay high as depleted storage hubs restock. The International Air Transport Association's December forecast puts the industry fuel bill at $250 billion in 2025, $372 billion i",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "relevancia": 1,
+        "resumen_es": "La generación de gas natural en EE.UU. alcanzó récord de verano, pero no impacta directamente el suministro de combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       },
       {
-        "id": 28,
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS21kNmtWUDdCWkdjV01uS2wwMkFoMnJQc2ZWZW5DbjNZcnI0cThIc0l4RGl1WVZFTjZUNEpURVFoMS1VUXlpSTZNc1FicGdmbmlDdWVoLWlsb0FBOXJIR2FsZ05WeHdNX0MzLVduVUk1bjVGa3RIbnVDX3E5N3BobUlkNXFLbm55Z0F0QkhfREcwMF80WlJrQQ?oc=5",
-        "titulo": "Decline in Libyan oil production contributes to a drop in OPEC supplies - The Libya Observer",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-12T12:43:03-06:00",
-        "categoria": null,
+        "id": 10,
+        "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+        "titulo": "Nevada relies on neighboring states for its transport fuels",
+        "titulo_es": "Nevada depende de estados vecinos para combustibles de transporte",
+        "medio": "EIA Today in Energy",
+        "publicado_at": "2026-12-02T08:00:00-06:00",
+        "categoria": "otro",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Decline in Libyan oil production contributes to a drop in OPEC supplies The Libya Observer",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
-      },
-      {
-        "id": 16,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaUk3V2NHd3FSenpNeUhXcmthcWNiZ1JZRlZwcmVweHF1cDNnSG9sQkRGOHVFdVBNOG1aMUNkeTdsMFMxX3BkUUtQeS12a1l3VHVnTlFBWlczNmwySEJGaEJMZ1A4Ul9aaW9GandCTGwtcGlma1hFV3d3RVZZVEdsZTZ3OG9iRENFbVRpQ1pYMkotRm94T0hvczZhNHJzUmVKNEUzVGhjUzZPY2E3TTZlVXlpSEtBM3NOekhR?oc=5",
-        "titulo": "Iran War Could Usher in a New Energy World Order - The New York Times",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-12T04:01:04-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Iran War Could Usher in a New Energy World Order The New York Times",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
-      },
-      {
-        "id": 17,
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNUmFvaDdRTF84VkZBU3h3NkNVdEk3cGFlX1FydEZ4d29wV0FmWFR6Nm1XUTVnZy1yekxucklPWVlFLXVIYjNSUWZFUktYdjNpN09oSTNobjJmbGlzVUZVYzZiMi1QMnBZaFhISHpxcDg3Unl3OWZ4aGQtVEpmN0dZZUdobzd5Y2pMOE81NDktZlN4aThjMGRiV2RGMzhwUlVzUUlVNkNnTml1Q2RQMkpTTjlTUlVKM09uNUx6NDRhNWJtWWZwQm1OZU5YeTlxbzluQ3FpelhQaDNvVlVSbUtBN0l4dFZLNnJqakk2eHlia1hfcmlsSnBlT0lzcjhFdm5oeEc1cWFHOTlFUQ?oc=5",
-        "titulo": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Iran Attack - Haaretz",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-12T00:55:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Oil Prices Fall as New Israeli Government Eases Risk of Unilateral Ir",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
-      },
-      {
-        "id": 29,
-        "url": "https://oilprice.com/Energy/Energy-General/The-Harsh-Economics-Behind-Venezuelas-Oil-Comeback.html",
-        "titulo": "The Harsh Economics Behind Venezuela’s Oil Comeback",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-11T17:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Judging by the number of oil deals signed in Caracas lately and the headlines announcing active appetite for Venezuelan heavy crude on the US Gulf Coast, a much-talked-about return to 2 million b/d production might sound within reach for the Latin American producer. The picture at Venezuela’s ports and oil fields is different. While crude production has regained some ground, reaching approximately 1.23 million b/d in November, exports of crude and refined products fell by 22% from their May peak",
-        "fetched_at": "2026-12-13T04:54:44-06:00"
+        "relevancia": 1,
+        "resumen_es": "Nevada depende de estados vecinos para gasolina y diésel, situación sin repercusión directa en el mercado guatemalteco.",
+        "fetched_at": "2026-12-13T11:54:08-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 10,
-      "total_hoy": 41,
+      "titulos_es_hoy": 15,
+      "total_hoy": 36,
       "error": null
     }
   }
