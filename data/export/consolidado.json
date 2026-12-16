@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-15T11:54:00-06:00",
+  "actualizado_at": "2026-12-16T04:54:33-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-14",
   "productos": {
@@ -13,14 +13,10 @@
         "fecha": "2026-12-14",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-15T11:53:08-06:00",
+        "fetched_at": "2026-12-16T04:53:27-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-15",
-          "precio": 27.22
-        },
         {
           "fecha": "2025-12-16",
           "precio": 27.22
@@ -1175,7 +1171,7 @@
             "fecha": "2026-12-14",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1282,7 +1278,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1343,14 +1339,10 @@
         "fecha": "2026-12-14",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-15T11:53:08-06:00",
+        "fetched_at": "2026-12-16T04:53:27-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-15",
-          "precio": 28.22
-        },
         {
           "fecha": "2025-12-16",
           "precio": 28.22
@@ -2513,7 +2505,7 @@
             "fecha": "2026-12-14",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2631,15 +2623,15 @@
             "fecha": "2026-12-14",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
             "fecha": "2026-12-14",
             "precio": 29.59,
-            "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "confianza": "alta",
+            "n_coinciden": 3,
+            "n_fuentes": 3,
             "fuentes": [
               {
                 "coincide": true,
@@ -2651,6 +2643,17 @@
                 "superado": false,
                 "tipo": "monitoreado",
                 "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-12-14",
+                "medio": "globalpetrolprices.com",
+                "modalidad_inferida": false,
+                "peso": 0.721,
+                "precio": 29.53,
+                "superado": false,
+                "tipo": "monitoreado",
+                "url": "https://globalpetrolprices.com/Guatemala/"
               },
               {
                 "coincide": true,
@@ -2703,14 +2706,10 @@
         "fecha": "2026-12-14",
         "precio": 34.39,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-15T11:53:08-06:00",
+        "fetched_at": "2026-12-16T04:53:27-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-15",
-          "precio": 25.85
-        },
         {
           "fecha": "2025-12-16",
           "precio": 25.85
@@ -3861,7 +3860,7 @@
             "fecha": "2026-12-14",
             "precio": 34.39,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3975,15 +3974,15 @@
             "fecha": "2026-12-14",
             "precio": 35.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-15T11:53:08-06:00",
+            "fetched_at": "2026-12-16T04:53:27-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
             "fecha": "2026-12-14",
             "precio": 35.49,
-            "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "confianza": "alta",
+            "n_coinciden": 3,
+            "n_fuentes": 3,
             "fuentes": [
               {
                 "coincide": true,
@@ -3995,6 +3994,17 @@
                 "superado": false,
                 "tipo": "monitoreado",
                 "url": "https://tvaztecaguate.com/nacionales/2026/12/11/asi-amanecieron-los-precios-de-los-combustibles-este-viernes/"
+              },
+              {
+                "coincide": true,
+                "fecha": "2026-12-14",
+                "medio": "globalpetrolprices.com",
+                "modalidad_inferida": false,
+                "peso": 0.721,
+                "precio": 35.45,
+                "superado": false,
+                "tipo": "monitoreado",
+                "url": "https://globalpetrolprices.com/Guatemala/"
               },
               {
                 "coincide": true,
@@ -4040,17 +4050,13 @@
       "unidad": "USD/barril",
       "orden": 4,
       "actual": {
-        "fecha": "2026-12-15",
-        "precio": 75.87,
+        "fecha": "2026-12-16",
+        "precio": 76.7,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-15T11:53:27-06:00",
+        "fetched_at": "2026-12-16T04:53:40-06:00",
         "incluye_impuestos": null
       },
       "historial": [
-        {
-          "fecha": "2025-12-15",
-          "precio": 57.14
-        },
         {
           "fecha": "2025-12-16",
           "precio": 55.78
@@ -5118,6 +5124,10 @@
         {
           "fecha": "2026-12-15",
           "precio": 75.87
+        },
+        {
+          "fecha": "2026-12-16",
+          "precio": 76.7
         }
       ],
       "mensual": [],
@@ -5138,8 +5148,8 @@
         },
         {
           "anio": 2026,
-          "promedio": 84.84,
-          "dias": 255,
+          "promedio": 84.81,
+          "dias": 256,
           "meses": null,
           "fuente": "diario"
         }
@@ -5148,10 +5158,10 @@
         "spot": {
           "nombre": "Spot",
           "actual": {
-            "fecha": "2026-12-15",
-            "precio": 75.87,
+            "fecha": "2026-12-16",
+            "precio": 76.7,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-15T11:53:27-06:00",
+            "fetched_at": "2026-12-16T04:53:40-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5243,6 +5253,10 @@
             {
               "fecha": "2026-12-15",
               "precio": 75.87
+            },
+            {
+              "fecha": "2026-12-16",
+              "precio": 76.7
             }
           ]
         }
@@ -5317,7 +5331,7 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 39,
+    "observaciones_7d": 33,
     "notas_leidas": 283,
     "medios": [
       "agn.gt",
@@ -5339,114 +5353,127 @@
     ]
   },
   "noticias": {
-    "total": 55,
+    "total": 47,
     "top": [
       {
-        "id": 1,
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcU1vX2gtcWFvZUM2eVRzZllac25ieFR1TDA3LUVQRnlqVHdaTFM2VWNla0RSTk9iVFBWeF9KZExfV1o5S3FtckpLYkRjbGJ4Ui1GbHBlTTB1UXlLSUI2OXBaRElpT3pxRmN0NkYybDhrX3hhS3F4WUtwMnZZS3d0aTdyUTFadGYyQ0lBSzN3?oc=5",
-        "titulo": "Precio del diésel en Guatemala baja Q1.60 - Prensa Libre",
-        "titulo_es": "Precio del diésel en Guatemala baja Q1.60",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-07T08:05:00-06:00",
-        "categoria": "precios",
+        "id": 4,
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+        "titulo": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+        "titulo_es": "Los hutíes de Yemen reivindican ataques contra el puerto de Yeda y el oleoducto saudí - Reuters",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-12T14:54:19-06:00",
+        "categoria": "otro",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "El precio del diésel bajó Q1.60, reduciendo el costo para consumidores y transportistas en Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "resumen_es": "Los hutíes de Yemen reivindican ataques contra el puerto de Yeda y el oleoducto saudí Reuters",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 3,
+        "id": 5,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+        "titulo": "1. Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+        "titulo_es": "1. Goldman Sachs predice un auge de la inversión energética mundial tras la crisis del estrecho de Ormuz",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-16T04:20:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "La inversión energética mundial en el suministro y la infraestructura de petróleo y gas va a aumentar, ya que tanto los exportadores como los importadores tratan de mitigar los riesgos de suministro tras la interrupción del tráfico en el estrecho de Ormuz, según Goldman Sachs. A medida que los productores y los compradores buscan diversificar los puntos de exportación y lograr una mayor seguridad energética, la capacidad combinada de los oleoductos que evitan el estrecho de Ormuz va a aumentar e",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 6,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
+        "titulo": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
+        "titulo_es": "Los precios de importación del petróleo crudo de Japón se disparan un 82 % hasta alcanzar un máximo histórico",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-16T01:30:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Japón pagó una cantidad récord en yenes por sus importaciones de crudo el mes pasado, con un promedio para el período de 125 120 yenes por kilolitro, y el debilitamiento de la moneda nacional contribuyó a la inflación de las importaciones de petróleo. En términos de volumen, las importaciones de crudo de noviembre aumentaron un modesto 1 % con respecto al año anterior. Sin embargo, incluso en dólares, Japón pagó una buena suma por el crudo el mes pasado: un barril costó 125,73 $ a los compradore",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 7,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
+        "titulo": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
+        "titulo_es": "Los precios del petróleo se recuperan tras una inesperada reducción de las reservas de crudo en EE. UU.",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-15T23:45:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Los precios del crudo han recuperado hoy parte de sus pérdidas anteriores tras el informe semanal de existencias del American Petroleum Institute, que mostraba una reducción de unos 1,43 millones de barriles frente a un aumento previsto de 500 000 barriles para la semana pasada. Como resultado, en el momento de redactar este artículo, el crudo Brent se cotizaba a 83,85 $ por barril, mientras que el West Texas Intermediate se situaba en 76,56 $ por barril. Ambos están muy por debajo de sus máximo",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 8,
+        "url": "https://oilprice.com/Energy/Energy-General/Soaring-LNG-Prices-Are-Forcing-South-Korea-to-Rethink-Its-Coal-Exit.html",
+        "titulo": "Soaring LNG Prices Are Forcing South Korea to Rethink Its Coal Exit",
+        "titulo_es": "La subida de los precios del GNL está obligando a Corea del Sur a replantearse su abandono del carbón",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-15T19:00:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Corea del Sur se ha convertido en uno de los ejemplos más llamativos de cómo el aumento de los precios del GNL tras el estallido de la guerra entre Estados Unidos e Irán ha reconfigurado los mercados energéticos de Asia. Tras haberse comprometido a eliminar progresivamente la generación de energía a partir del carbón para 2040, la cuarta economía de Asia ha dedicado gran parte de 2026 a animar a las empresas de servicios públicos a quemar más carbón, a relajar los controles estacionales de la co",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 15,
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbi1yVXlaX1NCMWxtUGhUdlJQQU1TYVVIMUxIeHNhUktvVU9KRmhFLWR4dnBhaXR2SVRObFJvODFJUEMtSFY2c21oeHF4d3JGMHpmZExhOHpWVjA4UTAyZ3o4cXcyOGdOZTJ5RXFOOVg5NmlLdVpRdkdvNE1vT0ZUZEJwUTNIYVRZUDIyWVlZbUtiMEJ1azljem1qYjNwS2p0dXdHb3BDVnRMbF9mclIzQ24yanhZcUtt?oc=5",
+        "titulo": "Los precios del petróleo cierran con ligera alza ante nuevos ataques en Oriente Medio - Banca y Negocios",
+        "titulo_es": "Los precios del petróleo cierran con ligera alza ante nuevos ataques en Oriente Medio - Banca y Negocios",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-14T15:18:19-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Los precios del petróleo cierran con ligera alza ante nuevos ataques en Oriente Medio Banca y Negocios",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 18,
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWFNdVBkeUpMWS0xTFFJNmVwem5ZZHV6a1ZuQy1MZGV2QnNvMlB5ZTJqSkJiR1lkTGJ2TzFXYXNmd3hHNm5rR0RwNEpJWU9VeTlINWlmSS1hdkpyMlltRmNydWRNclJUR2F2OU1PM2Vjc19QY0VPS1lVYlRidUlpWGhOY3o3YVF2cEEzSm5BeTZMNWtiVHVyNDBaaUdKS294eVpvY2Zqb2Nxa0hHNUVZRkNNbmxUTHYwSzVSNkJMb3dyRmhSNHpWVnNSZw?oc=5",
+        "titulo": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Energía",
+        "titulo_es": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Ene",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-10T05:50:53-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías El Periódico de la E",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 2,
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeVMwUl9LVzJFb3FRQ01BcTZYaG85YmY3WkhCLWZYTHU4WUpYOGVPYVAwMWtwT1FhNWRVd3NmWTQ1N0p0SGhRa2ptTXRTR19lYzhZQWh4V0E2MmlpX1EzNTQ1SkNMVEVDUjhPTnNEQ3A0QXdDbi01OG1SU09vbVlBaGZpT2I0em5wa2NVVERZWjJPTlpuTXQwWm1IZlB2RUNRTFJzSmZyVm9SSjNtZ05yMGR2MFN5Zll5amVfWUZUVlJYLVJDa2NrZWtyT2pyd1d6Z2c?oc=5",
         "titulo": "Guatemala amplía la exención de impuestos a los combustibles hasta el 30 de junio de 2027 - Prensa Libre",
-        "titulo_es": "Guatemala amplía exención de impuestos a combustibles hasta 2027",
+        "titulo_es": "Guatemala extiende exención de impuestos a combustibles hasta junio 2027",
         "medio": "Google News ES",
         "publicado_at": "2026-12-01T02:00:00-06:00",
         "categoria": "finanzas",
         "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El gobierno extendió la exención de impuestos a los combustibles hasta junio de 2027, manteniendo precios más bajos y mejorando la asequibilidad.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 4,
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMFVybXM0VU5qbXFKcV9KcmZJbF9ubGlYb1FFdlJpaFVaWUE1NkZmcXNxTENKSkdXejdKVVdYaHZTeW5DUnpkTlNZQVZxcEFFVkN1d0FQeGZxR2lOQVcydWd5ZU44dW1CeWQ1T1lnOG0tcmdkSzh6V1ZKdWNHb2JTcDF2MVFpak10NTZWQk84MHduX2hPeFQ5Znc0WEtmOEJaOHdPM0I3U1NibnVGS3AwQjE2ZUh2YUdZdHpONXhxblphR3Zwb0EtVWVjaWl1Zm1kTTZGaVpITmJVRmdKWHBz?oc=5",
-        "titulo": "Precio de las gasolinas en Guatemala: cuánto cuestan este 30 de noviembre y cómo cierran los precios este mes - Prensa Libre",
-        "titulo_es": "Precio de las gasolinas en Guatemala al 30 de noviembre",
-        "medio": "Google News ES",
-        "publicado_at": "2026-11-30T02:00:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Se publicaron los precios de la gasolina al 30 de noviembre, información clave para consumidores y para prever la evolución del costo del combustible.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 10,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Builds-Oil-Stocks-Again-as-Refining-Rates-Slide.html",
-        "titulo": "China Builds Oil Stocks Again as Refining Rates Slide",
-        "titulo_es": "China aumenta sus reservas de crudo mientras baja el refinado",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-15T06:30:00-06:00",
-        "categoria": "oferta",
-        "pais": null,
         "relevancia": 4,
-        "resumen_es": "China aumentó sus reservas de crudo mientras disminuye el refinado, reduciendo la demanda global y pudiendo presionar a la baja los precios del petróleo importado por Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "resumen_es": "El gobierno extiende la exención de impuestos a los combustibles hasta junio 2027, manteniendo precios más bajos y aliviando la carga para los importadores.",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 11,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Chinas-Oil-Demand-Has-Peaked-but-Its-Crude-Imports-Havent.html",
-        "titulo": "China’s Oil Demand Has Peaked, but Its Crude Imports Haven’t",
-        "titulo_es": "Demanda de petróleo de China alcanza su pico, pero sus importaciones siguen altas",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-14T19:00:00-06:00",
-        "categoria": "demanda",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Se confirmó que la demanda de petróleo de China alcanzó su pico, aunque sus importaciones siguen altas, manteniendo presión sobre el mercado mundial y los precios para Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 7,
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
-        "titulo": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
-        "titulo_es": "Los hutíes reclaman ataques al puerto de Jeddah y a oleoducto saudí",
+        "id": 3,
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHc5MXEzLWlZbWdlNkJJYWxlNXR1dTdLVmRWa1F1enNWM0pGUWNiXzRtelFkSmNYVDdXakZOQXY3WnFOVnZiZlhqNlBWWWI4ejVXSFU3UUdteHRIUDM5clg4N3B4YWNTdm5kWDZDZVp6ZW5ZblNiMFFZREFFd3h1Y3UxOVM2VXZUU3ZvT2FlU0pBLXpNVVZucW1mZHdiRXNRWGRLVzh4OXRCUjhXRV9tSFBUZTRnSERrQXZ4MHBqLU15RGh3b3hiRQ?oc=5",
+        "titulo": "Druzhba pipeline station in Russia catches fire after drone attack; Belarus reports normal oil flows - Belsat",
+        "titulo_es": "Incendio en estación del oleoducto Druzhba tras ataque con dron",
         "medio": "Google News EN",
-        "publicado_at": "2026-12-12T14:54:19-06:00",
-        "categoria": "geopolitica",
+        "publicado_at": "2026-12-14T04:35:00-06:00",
+        "categoria": "infraestructura",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los hutíes afirmaron ataques al puerto de Jeddah y a un oleoducto saudí, incrementando la tensión en la región productora de petróleo y pudiendo elevar los precios del crudo importado por Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "relevancia": 3,
+        "resumen_es": "Un incendio en una estación del oleoducto Druzhba tras un ataque con dron interrumpe temporalmente el flujo de crudo ruso, lo que podría reducir la oferta mundial y presionar al alza los precios.",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 14,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
-        "titulo": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port - The Kyiv Independent",
-        "titulo_es": "Ucrania ataca la refinería rusa Ust-Luga",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-10T23:21:35-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Ucrania atacó la refinería rusa de Ust-Luga, reduciendo la capacidad de procesamiento de crudo ruso y potencialmente encareciendo el petróleo que importa Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 15,
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNWFNdVBkeUpMWS0xTFFJNmVwem5ZZHV6a1ZuQy1MZGV2QnNvMlB5ZTJqSkJiR1lkTGJ2TzFXYXNmd3hHNm5rR0RwNEpJWU9VeTlINWlmSS1hdkpyMlltRmNydWRNclJUR2F2OU1PM2Vjc19QY0VPS1lVYlRidUlpWGhOY3o3YVF2cEEzSm5BeTZMNWtiVHVyNDBaaUdKS294eVpvY2Zqb2Nxa0hHNUVZRkNNbmxUTHYwSzVSNkJMb3dyRmhSNHpWVnNSZw?oc=5",
-        "titulo": "Putin afirma que Rusia seguirá importando petróleo ante los ataques ucranianos a sus refinerías - El Periódico de la Energía",
-        "titulo_es": "Putin dice que Rusia seguirá importando petróleo pese a ataques ucranianos",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-10T05:50:53-06:00",
-        "categoria": "diplomacia",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Putin declaró que Rusia seguirá importando petróleo pese a los ataques ucranianos, indicando que la oferta global seguirá disponible aunque la tensión mantenga precios elevados para Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 2,
+        "id": 1,
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRW1hdncyQjhsdndOVlpoTmNPeWRkRHA1Q0lsSFJIRWJhY3dORXhSbDNXS0Z6NWlpc2ZodHcwZTlGNkllb3B1dlV6YV9NZGdzejY4am9MQS1SMjlsOE55LTU0OVhuVUJUR1FmNXJ4ZDRwdmlZSU4tdlhnQ01IWk8xVk1zalJ0NU50dlYxMndRY0tWeDBHZFYwWVdoRTFhbWFzSjk3WU5oUUFvaV9ibmQtY0xwdWN3OUdxUkhWaVJlR19qeVdQb1E?oc=5",
         "titulo": "Combustibles registran una leve rebaja este viernes: estos son los nuevos precios - Tv Azteca Guatemala",
         "titulo_es": "Combustibles registran leve rebaja este viernes y nuevos precios",
@@ -5454,92 +5481,79 @@
         "publicado_at": "2026-12-04T07:29:05-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los precios de los combustibles disminuyeron ligeramente este viernes, aliviando temporalmente los costos de energía en Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://oilprice.com/Energy/Energy-General/UK-Hits-Russia-With-New-Sanctions-Over-Energy-Cyberattack.html",
-        "titulo": "UK Hits Russia With New Sanctions Over Energy Cyberattack",
-        "titulo_es": "Reino Unido impone nuevas sanciones a Rusia por ciberataque energético",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-15T11:00:00-06:00",
-        "categoria": "diplomacia",
-        "pais": null,
         "relevancia": 3,
-        "resumen_es": "Reino Unido impuso nuevas sanciones a Rusia por un ciberataque energético, lo que podría limitar la exportación de petróleo ruso y afectar los precios internacionales que paga Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "resumen_es": "Los precios de los combustibles bajaron ligeramente este viernes, reduciendo temporalmente el costo para los consumidores guatemaltecos.",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 6,
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTHhkZnNhS0d1MFNxc3dkWWxUcndyU3ZHRW1NM0ZlcHlMV1lEb2QyM01oSGs4d0ZZaTlUV3M3eUI2MmwtNFNDS1RaM1ZycXotcGFfeVV5RnRuQUNiT1dSbkpsRTlLLS1lR0xEaFhZTXdpbkx1YlE2SlJWWmpsWGpkMDhWemtlMlJTSmtVYWVVeURjZWl6OUxtdU5VaFdKX0Z3YzFMQVduSGdoY2NVRDFYNnVVVm1vOS1TWHpGLUgwV2Z1QQ?oc=5",
-        "titulo": "Drones attack Russian aircraft-building plant, airfield, infrastructure objects of Druzhba pipeline - Ґвара Медіа",
-        "titulo_es": "Drones atacan planta rusa y partes del oleoducto Druzhba",
+        "id": 21,
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdUJ2ZmxHcVNuenZsNVpiTVZva2RMQ05ueWdhR3RYSmJGYlhwbmptY29qTS1MOS1sdlhTWHdQejlrNFQ5TXVUTXFCd3JOMFRwRnpCQ0cwaGV1cXF3dk51bXBPeGpZZW9JSE15SEZ1QlE2OXhsYUxvaXNuZk95Qm1QZGsxd203YUZxSGM0LUFTajdQaURkcTVZYkR5T1BFWm40T2ZvVDgxRHBMX1dDTEVrY25qYmo0UQ?oc=5",
+        "titulo": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers - Bloomberg.com",
+        "titulo_es": null,
         "medio": "Google News EN",
-        "publicado_at": "2026-12-14T09:56:07-06:00",
-        "categoria": "geopolitica",
+        "publicado_at": "2026-12-16T03:20:23-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Drones atacaron instalaciones rusas y partes del oleoducto Druzhba, generando incertidumbre en el suministro de crudo y potencialmente elevando precios internacionales para Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "relevancia": null,
+        "resumen_es": "US and Mideast Oil States Discuss Unlocking Sanctioned Tankers Bloomberg.com",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 13,
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYzdlakhfMDlIcC03Rml6NnhzYVkwaHZDNkYtbGtTSDFpU2hrcjRWaUZLLTJWZHoxZW1oa2pMXzVjMnJYU1JrdWowcnc0R3JxN1FRR2dWd29VVFo3NElVSmJic2JUQUl2MF9ldWxLRE9iV3Q3ZGQ0ZWVicVRteEZOaFRPWjZzS2l5b3FsMXlPWkdhT0NFWTB4NW5OS1A2eUYwQW5oVXlfakxRaG15S1E?oc=5",
-        "titulo": "Houthis claim new strikes in Saudi Arabia following deadly attack in Yemen - France 24",
-        "titulo_es": "Los hutíes anuncian nuevos ataques en Arabia Saudí",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-12T15:59:37-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Los hutíes anunciaron nuevos ataques en Arabia Saudí, aumentando la inestabilidad en una zona clave de producción y transporte de petróleo, lo que puede elevar los precios internacionales para Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
-      },
-      {
-        "id": 5,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Qatar-Restarts-All-Undamaged-LNG-Production-Units.html",
-        "titulo": "Qatar Restarts All Undamaged LNG Production Units",
-        "titulo_es": "Catar reinicia todas las unidades de LNG sin daños",
+        "id": 36,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Finds-New-Buyers-for-Diesel-Rejected-by-the-US.html",
+        "titulo": "Russia Finds New Buyers for Diesel Rejected by the U.S.",
+        "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-15T09:30:00-06:00",
-        "categoria": "oferta",
+        "publicado_at": "2026-12-16T03:20:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Catar reanudó la producción de LNG en unidades sin daños, incrementando la oferta mundial de gas y pudiendo influir indirectamente en los precios importados por Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "relevancia": null,
+        "resumen_es": "Russia has found buyers for diesel fuel that was shipped to the United States under a deal between the presidents of the two countries agreed in October. “The Americans did in fact refuse to accept those ships with diesel fuel,” Russia’s Foreign Minister Sergey Lavrov told the media at the end of the G20 meeting, as quoted by Reuters. “They got the state authorities who were supposed to receive these shipments on the East Coast, to refuse them,” Lavrov added. “Now, I think the problem is partly",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 12,
-        "url": "https://oilprice.com/Energy/Natural-Gas/Trinidad-Is-Feeding-Its-LNG-Plant-and-Starving-Its-Chemical-Industry.html",
-        "titulo": "Trinidad Is Feeding Its LNG Plant and Starving Its Chemical Industry",
-        "titulo_es": "Trinidad prioriza su planta de LNG sobre la industria química",
+        "id": 22,
+        "url": "https://oilprice.com/Energy/Crude-Oil/BPs-Record-Earnings-Expose-the-Cost-of-Its-Energy-Transition-Gamble.html",
+        "titulo": "BP’s Record Earnings Expose the Cost of Its Energy Transition Gamble",
+        "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-14T18:00:00-06:00",
-        "categoria": "oferta",
+        "publicado_at": "2026-12-15T18:00:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Trinidad y Tobago prioriza su planta de LNG sobre la industria química, lo que podría limitar la disponibilidad de gas natural en el mercado global e impactar indirectamente los precios en Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "relevancia": null,
+        "resumen_es": "Five years ago, BP was the most ambitious Big Oil major in energy transition plans. As these failed to generate the returns promised, BP began to pivot back to its traditional business of producing, refining, and selling oil and gas. Now, with a new CEO and record third-quarter underlying profits, BP has laid out its priorities for investors in its first strategy update under Meg O'Neill. BP posted underlying profits of $8.5 billion for the third quarter of this year. This was the major's highes",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       },
       {
-        "id": 8,
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPbExPQ3B4UkNSa0NCQXIyTmhldjRtQ1NLeURENWtIaVdTOGVMZDZVNUVTcDEzTWxHSTRXeXFhX0ZVb3JUM3JHWUhPdUxSalU0a1Jaek1WOGZ5U0pfZ3VneTVsVUtMTjdtUWdGQjh5Mnd3MXlzd2t3QUs2VVpHV2tpS0tzTjdKZ1JYMUlFaXB2VWhrNTVpTWxDSVhtNGNOb0hCei1BdWpUb0oydFBBcks3MnQ1WUFiRWU3OExEYUhPWVZadnBmeEtkRVN0aG9Fd09XTFN5ZnVGOXJWQjdtdl9fTGlKOWF6bGd1ZUtWRUVOU0NGLTBFRkN4anZ2TEc?oc=5",
-        "titulo": "Dutch police investigate possible deliberate attack on Rotterdam hydrogen pipeline - S&P Global",
-        "titulo_es": "Policía holandesa investiga posible ataque al oleoducto de hidrógeno en Rotterdam",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-11T00:40:34-06:00",
-        "categoria": "infraestructura",
+        "id": 37,
+        "url": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
+        "titulo": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-15T17:00:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 1,
-        "resumen_es": "Policía holandesa investiga un posible ataque al oleoducto de hidrógeno de Rotterdam, un incidente con poca repercusión directa en el suministro de combustibles de Guatemala.",
-        "fetched_at": "2026-12-15T11:54:00-06:00"
+        "relevancia": null,
+        "resumen_es": "The U.S. Energy Information Administration (EIA) has confirmed to Oilprice that its December natural gas demand forecast incorporated historical consumption data now under investigation for a possible reporting error involving roughly 1 billion cubic feet per day of natural gas in Louisiana. The potential error could distort the nation's natural gas supply-demand outlook, making the U.S. market appear tighter than it actually is. The agency's December 8 Short-Term Energy Outlook raised its forec",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
+      },
+      {
+        "id": 38,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Crude-Oil-Inventories-Drop-Despite-Expected-Build.html",
+        "titulo": "US Crude Oil Inventories Drop Despite Expected Build",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-15T15:58:31-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "The American Petroleum Institute (API) estimated that crude oil inventories in the United States fell by 1.432 million barrels in the week ending December 11. In the week prior, US crude oil inventories rose 2.231 million barrels. Analysts had expected a 500,000-barrel build. Commercial crude oil inventories excluding the SPR have lost almost 50 million barrels over the last 35 weeks, but have gained nearly 1.3 million over the course of this year, according to API data, which have been kept in",
+        "fetched_at": "2026-12-16T04:54:33-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 15,
-      "total_hoy": 55,
+      "titulos_es_hoy": 10,
+      "total_hoy": 47,
       "error": null
     }
   }
