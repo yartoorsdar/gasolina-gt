@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-16T11:55:06-06:00",
+  "actualizado_at": "2026-12-17T04:55:20-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-14",
   "productos": {
@@ -13,14 +13,10 @@
         "fecha": "2026-12-14",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-16T11:53:13-06:00",
+        "fetched_at": "2026-12-17T04:53:34-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-16",
-          "precio": 27.22
-        },
         {
           "fecha": "2025-12-17",
           "precio": 27.22
@@ -1171,7 +1167,7 @@
             "fecha": "2026-12-14",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1206,10 +1202,6 @@
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-11-16",
-              "precio": 28.49
-            },
             {
               "fecha": "2026-11-18",
               "precio": 28.49
@@ -1278,7 +1270,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1302,10 +1294,6 @@
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-11-16",
-              "precio": 29.59
-            },
             {
               "fecha": "2026-11-18",
               "precio": 29.59
@@ -1339,14 +1327,10 @@
         "fecha": "2026-12-14",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-16T11:53:13-06:00",
+        "fetched_at": "2026-12-17T04:53:34-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-16",
-          "precio": 28.22
-        },
         {
           "fecha": "2025-12-17",
           "precio": 28.22
@@ -2505,7 +2489,7 @@
             "fecha": "2026-12-14",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2551,10 +2535,6 @@
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-11-16",
-              "precio": 30.99
-            },
             {
               "fecha": "2026-11-18",
               "precio": 30.99
@@ -2623,7 +2603,7 @@
             "fecha": "2026-12-14",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2706,14 +2686,10 @@
         "fecha": "2026-12-14",
         "precio": 34.39,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-16T11:53:13-06:00",
+        "fetched_at": "2026-12-17T04:53:34-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-16",
-          "precio": 25.85
-        },
         {
           "fecha": "2025-12-17",
           "precio": 25.85
@@ -3860,7 +3836,7 @@
             "fecha": "2026-12-14",
             "precio": 34.39,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3906,10 +3882,6 @@
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-11-16",
-              "precio": 39.69
-            },
             {
               "fecha": "2026-11-18",
               "precio": 39.69
@@ -3974,7 +3946,7 @@
             "fecha": "2026-12-14",
             "precio": 35.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-16T11:53:13-06:00",
+            "fetched_at": "2026-12-17T04:53:34-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -4050,17 +4022,13 @@
       "unidad": "USD/barril",
       "orden": 4,
       "actual": {
-        "fecha": "2026-12-16",
-        "precio": 78.29,
+        "fecha": "2026-12-17",
+        "precio": 79.77,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-16T11:53:35-06:00",
+        "fetched_at": "2026-12-17T04:53:54-06:00",
         "incluye_impuestos": null
       },
       "historial": [
-        {
-          "fecha": "2025-12-16",
-          "precio": 55.78
-        },
         {
           "fecha": "2025-12-17",
           "precio": 56.15
@@ -5128,6 +5096,10 @@
         {
           "fecha": "2026-12-16",
           "precio": 78.29
+        },
+        {
+          "fecha": "2026-12-17",
+          "precio": 79.77
         }
       ],
       "mensual": [],
@@ -5148,8 +5120,8 @@
         },
         {
           "anio": 2026,
-          "promedio": 84.82,
-          "dias": 256,
+          "promedio": 84.8,
+          "dias": 257,
           "meses": null,
           "fuente": "diario"
         }
@@ -5158,18 +5130,14 @@
         "spot": {
           "nombre": "Spot",
           "actual": {
-            "fecha": "2026-12-16",
-            "precio": 78.29,
+            "fecha": "2026-12-17",
+            "precio": 79.77,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-16T11:53:35-06:00",
+            "fetched_at": "2026-12-17T04:53:54-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
           "historial": [
-            {
-              "fecha": "2026-11-16",
-              "precio": 85.28
-            },
             {
               "fecha": "2026-11-17",
               "precio": 86.36
@@ -5257,6 +5225,10 @@
             {
               "fecha": "2026-12-16",
               "precio": 78.29
+            },
+            {
+              "fecha": "2026-12-17",
+              "precio": 79.77
             }
           ]
         }
@@ -5331,7 +5303,7 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 33,
+    "observaciones_7d": 27,
     "notas_leidas": 283,
     "medios": [
       "agn.gt",
@@ -5357,84 +5329,97 @@
     "top": [
       {
         "id": 3,
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWjdlaFpRbDlUUlYyMWpyUl9FVEt4Ukl4SlQ4VFRmQXJXSW9mb0FWblV3QXE0ajBwQnlfZXJJR2hITVMwYkJ1YWRLM1l2X3hJbkp5UXZnY1RETDBET003eHVFLUVwN1JiRUZBZmNXVkFXcXBOWF9iN3E0aXN5T2FxN2h5TW5ja2tidU14bHpobmJyT0VOT21mTDRXQU9idmtpdzVyVG13TUNqY0pWT19yd1pR?oc=5",
-        "titulo": "Saudi Oil Loadings Rise Despite Ship-Attack Surge, Images Show - Bloomberg.com",
-        "titulo_es": "Cargas de crudo saudí aumentan pese al alza de ataques a buques, según Bloomberg",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-16T09:13:48-06:00",
-        "categoria": "oferta",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+        "titulo": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+        "titulo_es": "Precios del petróleo suben tras ataques a petroleros en el Golfo Pérsico",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-16T23:40:00-06:00",
+        "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Saudi Arabia incrementó sus cargamentos de crudo pese al aumento de ataques a buques, lo que sugiere una oferta más estable pero con riesgos geopolíticos que pueden presionar los precios internacionales del combustible.",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "relevancia": 5,
+        "resumen_es": "Los precios del crudo suben tras ataques con drones a tres petroleros en Fujairah, reduciendo la oferta y superando temores de exceso.",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
         "id": 4,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html",
-        "titulo": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
-        "titulo_es": "La recuperación de las exportaciones del Golfo mantiene los precios del petróleo cerca de su mínimo en 4 meses",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T07:30:00-06:00",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHc5MXEzLWlZbWdlNkJJYWxlNXR1dTdLVmRWa1F1enNWM0pGUWNiXzRtelFkSmNYVDdXakZOQXY3WnFOVnZiZlhqNlBWWWI4ejVXSFU3UUdteHRIUDM5clg4N3B4YWNTdm5kWDZDZVp6ZW5ZblNiMFFZREFFd3h1Y3UxOVM2VXZUU3ZvT2FlU0pBLXpNVVZucW1mZHdiRXNRWGRLVzh4OXRCUjhXRV9tSFBUZTRnSERrQXZ4MHBqLU15RGh3b3hiRQ?oc=5",
+        "titulo": "Druzhba pipeline station in Russia catches fire after drone attack; Belarus reports normal oil flows - Belsat",
+        "titulo_es": "Se incendia la estación del oleoducto Druzhba en Rusia tras un ataque con drones; Bielorrusia informa de que el flujo de",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-14T04:35:00-06:00",
         "categoria": "otro",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "La recuperación de los flujos de petróleo procedentes del golfo Pérsico está aliviando la preocupación por las interrupciones del suministro, a pesar de los continuos ataques contra los petroleros, lo que mantiene los precios del petróleo cerca del mínimo de cuatro meses alcanzado a principios de esta semana. En la sesión matutina europea del miércoles, los futuros del Brent para el mes más próximo subieron un 0,28 %, hasta los 83,48 $ por barril, el nivel más bajo desde principios de agosto. El",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "relevancia": 5,
+        "resumen_es": "Se incendia la estación del oleoducto Druzhba en Rusia tras un ataque con drones; Bielorrusia informa de que el flujo de petróleo es normal Belsat",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
         "id": 5,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
-        "titulo": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-        "titulo_es": "Goldman Sachs predice un auge de la inversión energética mundial tras la crisis del estrecho de Ormuz",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T04:20:00-06:00",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+        "titulo": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline - Reuters",
+        "titulo_es": "Los hutíes de Yemen reivindican ataques contra el puerto de Yeda y el oleoducto saudí - Reuters",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-12T14:54:19-06:00",
         "categoria": "otro",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "La inversión energética mundial en el suministro y la infraestructura de petróleo y gas va a aumentar, ya que tanto los exportadores como los importadores tratan de mitigar los riesgos de suministro tras la interrupción del tráfico en el estrecho de Ormuz, según Goldman Sachs. A medida que los productores y los compradores buscan diversificar los puntos de exportación y lograr una mayor seguridad energética, la capacidad combinada de los oleoductos que evitan el estrecho de Ormuz aumentará en ca",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
-      },
-      {
-        "id": 6,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Japans-Crude-Oil-Import-Prices-Soar-82-to-Record-High.html",
-        "titulo": "Japan’s Crude Oil Import Prices Soar 82% to Record High",
-        "titulo_es": "Los precios de importación del petróleo crudo de Japón se disparan un 82 % hasta alcanzar un máximo histórico",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T01:30:00-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Japón pagó una cantidad récord en yenes por sus importaciones de crudo el mes pasado, con un precio medio para el periodo de 125 120 yenes por kilolitro, y el debilitamiento de la moneda nacional contribuyó a la inflación de las importaciones de petróleo. En términos de volumen, las importaciones de crudo de noviembre aumentaron un modesto 1 % con respecto al año anterior. Sin embargo, incluso en dólares, Japón pagó una buena suma por el crudo el mes pasado: un barril costó 125,73 $ a los compra",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "relevancia": 5,
+        "resumen_es": "Los hutíes de Yemen reivindican ataques contra el puerto de Yeda y el oleoducto saudí Reuters",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVUU4V0NURE5BWTZWdkwwOGNfZTJ5VFFpaXpKX28zUk0ySld1R3k3NjUtZXRQWVpTZnhBTUY0N0xHS1d6OGhIQU85WW0xQU5KZy1ONG1QR09NVkdpbFI2emZuamNINXdLUlR3Z0JzVHJLT1NoUDRMcFdhdHdYTnpGUzdvc0Ffb1owaHUyMlZjb24zSjNjamUtY1NQY0ZRMUp6?oc=5",
         "titulo": "Combustibles: El Precio Que Bajó Y Los Que Se Mantienen En Guatemala - La Red 106.1 FM",
-        "titulo_es": "Precios de combustibles bajan y se mantienen estables en Guatemala",
+        "titulo_es": "Variación de precios de combustibles en Guatemala: bajan algunos y se mantienen otros",
         "medio": "Google News ES",
         "publicado_at": "2026-12-07T06:55:57-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Se reportan descensos en los precios de algunos combustibles mientras otros se mantienen estables, lo que impacta el costo para los guatemaltecos al depender de importaciones.",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "relevancia": 5,
+        "resumen_es": "Los precios de gasolina y diésel en Guatemala mostraron variaciones: algunos bajaron mientras otros se mantuvieron estables, impactando el costo para consumidores y transportistas.",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
-        "id": 19,
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xMW5NVGFHdlFLcl9VY2FrM2JobTlOUV9HRnhUZ2xZbHZZS2dJblRMdm5jdjBBdFdFaEVmdTlibDl1SGF1WWhrVXJaOXpFRVhWVUFOS0lFa1hMTEE00gFiQVVfeXFMTlFpV2NmbjJRVENaSHR3dnNTZHBIenZUaEROVzFuZDNNZjFla09zZ3liT2JvcHZYZkRxMTdidmU0R3VSOGhGSURJZFI1dDRvLXlaMzdaNFdUdXdhVGRhcjQ0WEE?oc=5",
-        "titulo": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20 - BBC",
-        "titulo_es": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20",
+        "id": 8,
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOT1pQNjBrQ3B2YnY2U2RjLVc1NFRkRVdyVllDR1BfVV9Ebm5mZGJCUkhpQlNMY2hMUlk0czc3TVNtZ1o5akNmazZaWnRqU2xDdmFJSDlNVjRGbDBEVk5NaTlaOEl0NnhOWXpTYlh0Z0tWRkRWc0JLeTM0eWZyNEhJMDFFYzhyd0FBVnlHNmFUMU1kTU5URF9DazRuRTdQYXo5dmdzd3Z4bnI4R3RZZzZVQVp5SWdJYVlsTTBYZjhZZEdvT3c4b0NQWGQ1WFI?oc=5",
+        "titulo": "El petróleo de Texas sube 2,97%, impulsado por los ataques a petroleros en Oriente Medio - Banca y Negocios",
+        "titulo_es": "El petróleo de Texas sube 2,97%, impulsado por los ataques a petroleros en Oriente Medio - Banca y Negocios",
         "medio": "Google News ES",
-        "publicado_at": "2026-12-14T16:20:44-06:00",
+        "publicado_at": "2026-12-16T15:33:13-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "El petróleo de Texas sube 2,97%, impulsado por los ataques a petroleros en Oriente Medio Banca y Negocios",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
+      },
+      {
+        "id": 2,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
+        "titulo": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
+        "titulo_es": "Alza del GNL impulsa demanda récord de carbón y eleva costos energéticos",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-17T03:45:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "Los precios del GNL se disparan por el conflicto en Oriente Medio, impulsando la demanda mundial de carbón a niveles récord y elevando los costos energéticos, lo que podría repercutir en los precios de los combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
+      },
+      {
+        "id": 14,
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVC1qNU01dWdBdWczX1ZrNFFWQ3lHNnd4YjRrdUo1Zl96YVh3bm5Zb05nczhxY3Z1Vk9TN1g0VzB2c0NsbGZUZFZWYzJZZFo2ckw2WlBPY2JNTEhKZVJqSlRFNmwzb05VaVg2Q2FkdDE1XzdsQ25rUVJQNHN3Wm5tcFRMTmJhWVFRRUdDMmNXeGc0NHhPTmtTd01YZnZySkJxQ29uUHRjWThEU2JBbUs4YVliTXJIQlZhd2FQag?oc=5",
+        "titulo": "Ataques contra buques petroleros se intensifican, pero el petróleo sigue fluyendo - DiarioBitcoin",
+        "titulo_es": "Ataques contra buques petroleros se intensifican, pero el petróleo sigue fluyendo - DiarioBitcoin",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-16T20:23:36-06:00",
         "categoria": "otro",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Putin asegura que la guerra de Ucrania \"no es una invasión ilegal\" en una desafiante intervención en la cumbre del G-20 BBC",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "resumen_es": "Ataques contra buques petroleros se intensifican, pero el petróleo sigue fluyendo DiarioBitcoin",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
-        "id": 20,
+        "id": 21,
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNmh2NnlZUXFLOEtXZ1Q0YmR1anlVQ1hXcjdNMnNVODdra2xvQW80cW9IYzN1cVlqZ0dkODMtSkZqOWV1X25KalA1U08yUGxpVWpMeE9xd2NNSUlxZWhLNXpYS3pDSVc5MjZTTWFhQ3ljYk43N0FlclVnRjQ2c0c5NVNxdmlJdkphVm4zcGVRZ01UWXhsWjdB?oc=5",
         "titulo": "Repuntan precios del petróleo por ataques continuos en Oriente Medio - Onexpo Nacional",
         "titulo_es": "Repuntan precios del petróleo por ataques continuos en Oriente Medio - Onexpo Nacional",
@@ -5444,36 +5429,10 @@
         "pais": null,
         "relevancia": 3,
         "resumen_es": "Repuntan precios del petróleo por ataques continuos en Oriente Medio Onexpo Nacional",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
-        "id": 21,
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBTS3ctQ0Y0d2s2aUsweW1RdlltOUhhWWFnRkRYejNlRDQ4OHh1b05HUHhUbzdFMVRYTnVXejdJNnFrQkRNeWFsVzlTalBZQXBTZ1I3dXdod1QtSU41OGg5dnQzTzVoSU55UzMzSjczSEpfRUEweVpZck43cTFFQQ?oc=5",
-        "titulo": "Precios del petróleo rebotan ante ataques en el Golfo - Inspenet",
-        "titulo_es": "Precios del petróleo rebotan ante ataques en el Golfo - Inspenet",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-14T10:53:32-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Precios del petróleo rebotan ante ataques en el Golfo Inspenet",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
-      },
-      {
-        "id": 2,
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUHc5MXEzLWlZbWdlNkJJYWxlNXR1dTdLVmRWa1F1enNWM0pGUWNiXzRtelFkSmNYVDdXakZOQXY3WnFOVnZiZlhqNlBWWWI4ejVXSFU3UUdteHRIUDM5clg4N3B4YWNTdm5kWDZDZVp6ZW5ZblNiMFFZREFFd3h1Y3UxOVM2VXZUU3ZvT2FlU0pBLXpNVVZucW1mZHdiRXNRWGRLVzh4OXRCUjhXRV9tSFBUZTRnSERrQXZ4MHBqLU15RGh3b3hiRQ?oc=5",
-        "titulo": "Druzhba pipeline station in Russia catches fire after drone attack; Belarus reports normal oil flows - Belsat",
-        "titulo_es": "Incendio por dron en estación del oleoducto Druzhba en Rusia",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-14T04:35:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Un dron provocó un incendio en una estación del oleoducto Druzhba en Rusia; aunque Bielorrusia asegura flujos normales, la interrupción podría elevar los precios internacionales del crudo y del combustible importado por Guatemala.",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
-      },
-      {
-        "id": 22,
+        "id": 24,
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNFhkV2hSWGlGYk1yeVdWODFjQm1DdWdpM0pGaUdQYVlpQmJtaHlsaTJOYVZOSUM4YlFseEVHQWlzSEYtSkdESDNNaVR5WkhsZGwtOENXeEdKODJDelpFM1MyS3lsVVkyM1FNM1ZXNVUyMWtNbWpwWE91UmJTVG14Ym5mOGJIVjZEWkZlUlZJLWRjRTgzUzF2SVRUUzR4M2duVGkwakxxSzJYYUE4WUxweE8zRFFrXzlzR1VNWWtLQTdmQXEzaUtCZDZfZVZRUXYza2F3Zi0tYmExREl4amJuS1dncmhUYlJ0ZlQ1NGVNT09nMDEzX1pueFlaQ0dIVEVNOTFyQmw4SQ?oc=5",
         "titulo": "El Euro cae frente al Dólar canadiense mientras el ataque a un petrolero en Ormuz impulsa el petróleo - FXStreet",
         "titulo_es": "El Euro cae frente al Dólar canadiense mientras el ataque a un petrolero en Ormuz impulsa el petróleo - FXStreet",
@@ -5483,72 +5442,85 @@
         "pais": null,
         "relevancia": 3,
         "resumen_es": "El Euro cae frente al Dólar canadiense mientras el ataque a un petrolero",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "fetched_at": "2026-12-17T04:55:20-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVFZG5BamtPLWNyOXBHbXprbTE2bV80NlNJUWxjd3lFOE5UMkNMRDNJNVEwUDlBZWlMaHd5aVFwTTNoM01lSjgzNWtYM3Z6S0lOYThtR2dBTjZ6Y1g1Zi1Qd2VDRUNURk5abG94ck5nM2d0VnJUUUpQRXFSa0FBdkdsS21SMkpmYWFaYmptSFdoNjk4TlZxX2E1UVpNVjhGLXd3eGxPeGh1NkpGTjRTZTNiZGhYZw?oc=5",
+        "titulo": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On - Bloomberg.com",
+        "titulo_es": null,
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-17T04:03:18-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On Bloomberg.com",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
+      },
+      {
+        "id": 28,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
+        "titulo": "U.S. LNG Attracts Another Japanese Energy Giant",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-17T02:30:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "Japanese oil trading major Idemitsu is interested in expanding its presence in liquefied natural gas in the United States, seeing the commodity as a long-term growth area, Bloomberg reported today, citing unnamed sources. The company is currently in talks for LNG deliveries with several U.S. companies from the industry, the Bloomberg sources said, noting the talks were in their early stages. If the talks lead to deals, they would be in line with the broader U.S.-Japan trade agreement that includ",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
         "id": 29,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
-        "titulo": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
+        "titulo": "India’s Reliance Joins $7.5 Billion Oil Project in Venezuela",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T11:35:00-06:00",
+        "publicado_at": "2026-12-17T01:30:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustained crude prices above their budgeting assumptions would not prompt them to alter their existing plans, highlighting the industry's reluctance to chase short-term commodity price gains. That restraint c",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "resumen_es": "India’s Reliance has joined ONGC, Spanish Repsol and Venezuela’s PDVSA in a large-scale oil project in the Orinoco Belt. The Petrocarabobo project, which spans two heavy oil blocks in the Orinoco Belt, currently produces some 7,000 barrels daily, but the companies plan to ramp this up to 210,000 barrels daily, Spain’s Repsol said in a statement. This would require long-term investment of $7.5 billion. Venezuela's state-owned PDVSA currently operates the Orinoco Belt project with a 71% stake. Rep",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
         "id": 30,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
-        "titulo": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ?oc=5",
+        "titulo": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? - Reuters",
         "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T11:30:00-06:00",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-17T01:04:44-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "For the first time since 2018, Argentina's state-run YPF is considering importing crude oil, because Vaca Muerta's record shale output is light oil and the heavy crude its refineries were built to run is dwindling. YPF is looking at heavy, low-sulfur crude to replace the domestic Escalante grade, whose output has declined faster than expected and recently hit its lowest level in at least 20 years, Bloomberg reported on Wednesday, citing people familiar with the plans. Private refiners could also",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "resumen_es": "COMMENTARY: Has the oil industry cracked the Hormuz chokepoint? Reuters",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
-        "id": 31,
-        "url": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
-        "titulo": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+        "id": 6,
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Dd0RjX2xVVXQyQ0pHcjFiQy1ULVhPZGZoSlZPOGE1WDlyb1E1ZTVyUjh3ay1Ic0FlbE1lemNocURYb2NOLWgzVklPamZSSlNvRU5hVVpQNHpCbG1jcTk5TUhNNThEczBQRmV1VDhYZkwwbGxQejRoatIBfkFVX3lxTE1OVTBHWGRkUEJJQW1FanVOVnM2UTFnN21hVnZzMmRWcDZIRlF2anY5YWxyVGFweTl5WmRzYmlmcGpCTDg2WjM5UzhQZE4zdFZfZEI4VHJwZzlUcFB0Q1VtRktpS1dKcGMzSGZuclpTc0ZsM0N2cVRDdDYtbUM2UQ?oc=5",
+        "titulo": "Oil prices rise as Middle East tanker attacks revive supply concerns - CNBC",
         "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T11:00:00-06:00",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-16T20:37:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "World leaders directly challenged Russian President Vladimir Putin over the war in Ukraine, rejecting Moscow's justification for the invasion and pressing him to bring the fighting to an end. Putin addressed the G20 summit on December 14 by video link from Moscow, disputed the fact that Russia invaded its neighbor -- calling it instead an effort to protect the \"legitimate rights\" of people seeking self-determination -- and argued Ukraine must hold elections before a peace deal can be reached. Hi",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "resumen_es": "Oil prices rise as Middle East tanker attacks revive supply concerns <font col",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       },
       {
-        "id": 11,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
-        "titulo": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
+        "id": 7,
+        "url": "https://oilprice.com/Energy/Crude-Oil/Doubling-Oil-Exports-Could-Add-837000-Jobs-and-Boost-Canadas-GDP-by-73.html",
+        "titulo": "Doubling Oil Exports Could Add 837,000 Jobs and Boost Canada’s GDP by 7.3%",
         "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T10:30:00-06:00",
+        "publicado_at": "2026-12-16T19:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Canadian oil and gas mergers and acquisitions jumped 54% this year to more than C$48.8 billion (US$33.9 billion), as high crude prices and Ottawa's push to expand oil and gas development fuel a wave of consolidation. Data provided to Reuters by Sayer Energy Advisors puts 2026 dealmaking at its highest since 2014, second only to the record set in 2012. Deals worth more than about $3.5 million numbered 73 through early December, up from 46 in 2025. Shell's $16.4 billion purchase of ARC Resources,",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
-      },
-      {
-        "id": 12,
-        "url": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
-        "titulo": "US Oil Inventory Rise Falters",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-16T09:45:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The decrease brings commercial stockpiles to 422.5 million barrels, according to government data, which is now just 1% below the five-year average for this time of year. The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inven",
-        "fetched_at": "2026-12-16T11:55:06-06:00"
+        "resumen_es": "Canada’s growing crude oil production and exports, the expanding foothold on Asian markets, and the new federally backed 1-million-barrels-per-day pipeline to the West Coast have prompted economists at the Fraser Institute to run models of what doubling oil exports by 2030 would mean for the Canadian economy. In the Fraser Model in the study published this week, the assumption that Canada could double oil exports by the end of the decade is purely hypothetical, considering physical capacity cons",
+        "fetched_at": "2026-12-17T04:55:20-06:00"
       }
     ],
     "llm": {
