@@ -274,3 +274,4 @@ id_voto,fecha,producto,modalidad,tipo,precio,precio_mostrado,vio_oficial,disposi
 2026-12-07|superior|autoservicio|559ec302e3dc50fb78500c5125de2a15,2026-12-07,superior,autoservicio,coincide,,28.49,1,559ec302e3dc50fb78500c5125de2a15,,2026-12-07T11:06:18-06:00
 2026-12-09|superior|autoservicio|1c71c318ed100d7c5620f01c54f58a61,2026-12-09,superior,autoservicio,coincide,,28.49,1,1c71c318ed100d7c5620f01c54f58a61,,2026-12-09T00:55:53-06:00
 2026-12-14|superior|autoservicio|94e52005f6ca7bc4fcf8dcafe00b4e64,2026-12-14,superior,autoservicio,coincide,,28.49,1,94e52005f6ca7bc4fcf8dcafe00b4e64,,2026-12-14T14:54:51-06:00
+2026-12-18|diésel|autoservicio|b584dd96c95b488190c4b02f69c1f21b,2026-12-18,diésel,autoservicio,otro,34.09,32.99,1,b584dd96c95b488190c4b02f69c1f21b,,2026-12-18T06:32:49-06:00
