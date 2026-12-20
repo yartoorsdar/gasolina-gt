@@ -94,3 +94,5 @@ fecha,producto,modalidad,ref_precio,ref_fuente,ref_previo,n_votos,n_coincide,n_o
 2026-12-14,superior,autoservicio,28.49,Consejo,45.29,1,1,0,0,0,0,0,,,,,1.0,,,sin,0,1,14:54,
 2026-12-18,diésel,autoservicio,,,49.4,1,0,1,0,0,0,0,34.09,0.0,1.0,,0.0,,,sin,0,,06:32,
 2026-12-18,superior,autoservicio,,,45.29,1,0,1,0,0,0,0,28.79,0.0,1.0,,0.0,,,sin,0,,12:01,
+2026-12-19,regular,autoservicio,,,43.29,1,1,0,0,0,0,0,,,,,1.0,,,sin,0,,22:36,
+2026-12-19,superior,autoservicio,,,45.29,3,1,2,0,0,0,0,28.89,0.2,1.0,,0.3333,,,debil,0,,12:56,
