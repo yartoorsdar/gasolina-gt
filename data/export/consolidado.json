@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-25T04:54:21-06:00",
+  "actualizado_at": "2026-12-25T11:53:51-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-19",
   "productos": {
@@ -13,7 +13,7 @@
         "fecha": "2026-12-14",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-25T04:53:37-06:00",
+        "fetched_at": "2026-12-25T11:53:03-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1135,7 +1135,7 @@
             "fecha": "2026-12-14",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1222,7 +1222,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1271,7 +1271,7 @@
         "fecha": "2026-12-14",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-25T04:53:37-06:00",
+        "fetched_at": "2026-12-25T11:53:03-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -2401,7 +2401,7 @@
             "fecha": "2026-12-14",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2488,7 +2488,7 @@
             "fecha": "2026-12-14",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2556,7 +2556,7 @@
         "fecha": "2026-12-19",
         "precio": 32.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-25T04:53:37-06:00",
+        "fetched_at": "2026-12-25T11:53:03-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3682,7 +3682,7 @@
             "fecha": "2026-12-19",
             "precio": 32.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3773,7 +3773,7 @@
             "fecha": "2026-12-21",
             "precio": 34.06,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-25T04:53:37-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3841,7 +3841,7 @@
         "fecha": "2026-12-25",
         "precio": 80.93,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-25T04:53:52-06:00",
+        "fetched_at": "2026-12-25T11:53:03-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -4949,7 +4949,7 @@
             "fecha": "2026-12-25",
             "precio": 80.93,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-25T04:53:52-06:00",
+            "fetched_at": "2026-12-25T11:53:03-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -5141,20 +5141,20 @@
     ]
   },
   "noticias": {
-    "total": 38,
+    "total": 34,
     "top": [
       {
         "id": 4,
         "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
         "titulo": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-        "titulo_es": "Los traders devuelven prima de guerra al crudo tras ataques a petroleros",
+        "titulo_es": "El crudo recupera prima de guerra tras ataques a buques y a instalaciones saudíes",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-24T09:08:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Los ataques a petroleros y a instalaciones saudíes aumentan el riesgo de suministro en Oriente Medio, añadiendo una prima de guerra al crudo y presionando al alza los precios que paga Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "resumen_es": "Los traders añaden prima de guerra al crudo tras ataques a buques y a instalaciones saudíes, incrementando los precios internacionales que Guatemala importa.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
       },
       {
         "id": 5,
@@ -5166,125 +5166,99 @@
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Los hutíes atacan un oleoducto saudí y advierten puertos del Mar Rojo, elevando la incertidumbre sobre el flujo de petróleo y encareciendo los importes guatemaltecos.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 11,
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUxGNzFXdTk0ZndVc2p5YXBaV3ZJQ3dNZS1KTjlfa2U0UU1LWWtzWlVkQTlTRUJiYUJReXBFNjd0MDJoVkwyLVMyaWNKWnd6M0RFLXZHbnExSUg1SW9nUmxJWXIwd251Ulg1NUx4allVOHF5c1hEeW9waHVVN01yMmpJaVNnUQ?oc=5",
-        "titulo": "Precios del petróleo suben por encima de 80 dólares tras ataque de Irán a ocho petroleros - BeInCrypto",
-        "titulo_es": "Precios del petróleo superan los 80 dólares tras ataques iraníes a petroleros",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-18T07:54:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Los ataques iraníes a ocho petroleros disparan el precio del crudo por encima de 80 dólares, incrementando el costo de importación de combustible para Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 12,
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG5FbUw0eUxkaEEtZDgxaUhPeXhwXzI0aW11aDJ0am5JY19IVnF6Qlc5bzRaWDlseVQwNTI3UGliNmJwUmpGR1NTMDgwUHZiSUMzM1c4V1JKNUNhTGdYS0xnYk1UWW9EQVBBQ3dHaTBESmR6WVk0QzBmaGhJY09mellhYnU2NUxOejVjcmxJVndMd1R0RDBCYWo5cmY4c3NMUThXM1RXV05zcTBGT2lRT0p2Z3l6REVMZUdNdFVIZDFhRnAzODJkbjF3?oc=5",
-        "titulo": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "titulo_es": "El crudo de Texas sube a 81.13 dólares tras ataques a petroleros en Oriente Medio",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-17T10:05:25-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El crudo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio, elevando los precios internacionales que paga Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 2,
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
-        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
-        "titulo_es": "Gasolina y diésel en Guatemala reciben rebajas de hasta Q17.27 por galón",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-19T13:31:48-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Guatemala elimina impuestos a gasolina y diésel, generando rebajas de hasta Q17.27 por galón, lo que baja significativamente los precios locales.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "resumen_es": "Los hutíes atacan un oleoducto saudí y amenazan puertos del Mar Rojo, elevando el riesgo de interrupciones en el flujo de petróleo que afecta los precios de los combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
       },
       {
         "id": 3,
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
         "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar - Prensa Libre",
-        "titulo_es": "Diésel a Q32.99 en Guatemala, pero conflicto en Oriente Medio podría afectar",
+        "titulo_es": "Diésel se vende a Q32.99, pero conflicto en Oriente Medio podría impactar precios",
         "medio": "Google News ES",
         "publicado_at": "2026-12-17T12:49:19-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "El diésel se vende a Q32.99, pero el conflicto en Oriente Medio eleva el riesgo de interrupciones en el suministro mundial, lo que podría encarecer los combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
+      },
+      {
+        "id": 9,
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVm9SWGRJYXB6Yzg4M09uVXNlME0xbzFIODRGNFo4eUctei1OMGpfUm5VMlFINTRJbWVMb2dsejU1N2xvd0RrcXRLU0F1LUliQVZwTzRQa0NtTGU0TVQyTjV6bW1OLWw0NTJ2TWxqWXhYZ0NsWFhUUDU5SVlvaXluLVVvUUx4TTE4aTZRcnMxQ25IT0N2UnhzZi1rMDFBbE1uc2lQUUd2T0lydEFaWXgwMnpRRmNjcV85MFY4UnR6WEl4TmlkT29VSDFzbTF2UzZU?oc=5",
+        "titulo": "El petróleo sube por ataques a petroleros y un ataque de EE.UU. en Irak - Investing.com España",
+        "titulo_es": "El petróleo sube por ataques a petroleros y un ataque de EE.UU. en Irak - Investing.com España",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-20T21:10:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "El petróleo sube por ataques a petroleros y un ataque de EE.UU. en Irak Investing.com España",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
+      },
+      {
+        "id": 10,
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalY2VW9vVVMxVWJUS3FreGxMNV94RGpkRW9hVHdRRVNka3NPSmh0OU1xTTNMb0hndmZRVHN2bnlLakRoQ0E3cEViTTM4cUQzUzU1dmVkNDBGR3dhNm9iWnpiQUhQaWpoSlBjaGU2Rmk3TVZVM2RaeW42ckdrSm5FSG9lOG5WUzdkQkhBcVpXS20xMXduS0RocGZHb0p2QnRrdnZKY2lyNTNhRkF6TUVXVXlpVEI?oc=5",
+        "titulo": "Ucrania ejecuta noveno ataque contra refinería petrolera en territorio ruso - www.superregional.com",
+        "titulo_es": "Ucrania ejecuta noveno ataque contra refinería petrolera en territorio ruso - www.superregional.com",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-19T16:00:26-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Ucrania ejecuta noveno ataque contra refinería petrolera en territorio ruso www.superregional.com",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
+      },
+      {
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
+        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
+        "titulo_es": "Gasolina y diésel en Guatemala bajan hasta Q17.27 por exoneración de impuestos",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-19T13:31:48-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "El diésel se vende a Q32.99, pero el conflicto en Oriente Medio podría elevar los precios al afectar la oferta mundial.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "resumen_es": "Guatemala elimina impuestos a gasolina y diésel, reduciendo el precio hasta Q17.27 por galón, lo que baja el costo para los usuarios y puede reducir la inflación de energía.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
+      },
+      {
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdWdQdzVZdE9UeWFuQllUM3U2U1JVc0Y1NFMzWVV0MUpUOHlKaFpBSDNTbFJYTE5HSHdFakZFMUtkdjBVNFBNVjhfblE4R2kxVC1Mb0NnNDVDb3ZaMFUwLWpGWG1HY3d1SlBnMVBISllaLUJDbXQxMy1vUC1aek94U2ZYMA?oc=5",
+        "titulo": "Ucrania reivindica ataque contra refinería de petróleo en sur de Rusia - Xinhua Español",
+        "titulo_es": "Ucrania reivindica ataque contra refinería de petróleo en sur de Rusia - Xinhua Español",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-19T13:24:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Ucrania reivindica ataque contra refinería de petróleo en sur de Rusia Xinhua Español",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
+      },
+      {
+        "id": 12,
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUxGNzFXdTk0ZndVc2p5YXBaV3ZJQ3dNZS1KTjlfa2U0UU1LWWtzWlVkQTlTRUJiYUJReXBFNjd0MDJoVkwyLVMyaWNKWnd6M0RFLXZHbnExSUg1SW9nUmxJWXIwd251Ulg1NUx4allVOHF5c1hEeW9waHVVN01yMmpJaVNnUQ?oc=5",
+        "titulo": "Precios del petróleo suben por encima de 80 dólares tras ataque de Irán a ocho petroleros - BeInCrypto",
+        "titulo_es": "Precios del petróleo suben por encima de 80 dólares tras ataque de Irán a ocho petroleros - BeInCrypto",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-18T07:54:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Precios del petróleo suben por encima de 80 dólares tras ataque de Irán a ocho petroleros BeInCrypto",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmF2NTZ5YndfSVBOTjBCdVRseEx6R3VycC1sYTlNblJSM1d6TG1zVjFHUjYxR19fUjdxTERBX05GY1B0TjR5MnJHb051WEZlay1hajVTSEJPSzB6dVU4bDJIOFQtOGRjQTNjV0JLaVNPZ2FLcTFyVWQzUnRTLXVzag?oc=5",
         "titulo": "ÚLTIMAS NOTICIAS DE PRECIO DE LA GASOLINA EN GUATEMALA - Prensa Libre",
-        "titulo_es": "Últimas noticias de precios de la gasolina en Guatemala",
+        "titulo_es": "Últimas noticias de precios de gasolina en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-12-22T08:06:08-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Se publican los últimos precios de la gasolina en Guatemala, información clave para monitorear el costo interno del combustible.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 8,
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN09DandaRmVHdF9sMmJyUFNIb04xMEc0akZBT2N2ZUloSXo1ZkdhYkNEQjgzQWhZenZZRVVFbmJSV21yODg2dVJ0MEE5VnhaQVZNQzJCV1ZKS0FmVGFtNVhtdi1kRzNHU1g1WDd4dHJmR3I5akpTQWpWSnRiR2ZCeVQ1dzF6RVlCdENJSmJZdWtVTF9fYU9mQTNFYlVoUjdhMjdEWkxXT0hjbVpIQ0hZX1d3?oc=5",
-        "titulo": "Attack on Ilsky oil refinery on December 18: at least two fuel tanks destroyed. SATELLITE PHOTOS - Цензор.НЕТ",
-        "titulo_es": "Ataque destruye tanques en la refinería Ilsky de Rusia",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-21T08:55:00-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Un ataque destruye tanques en la refinería Ilsky de Rusia, reduciendo su capacidad y generando presión al alza en los precios del crudo a nivel mundial, lo que afecta a Guatemala como importador.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalY2VW9vVVMxVWJUS3FreGxMNV94RGpkRW9hVHdRRVNka3NPSmh0OU1xTTNMb0hndmZRVHN2bnlLakRoQ0E3cEViTTM4cUQzUzU1dmVkNDBGR3dhNm9iWnpiQUhQaWpoSlBjaGU2Rmk3TVZVM2RaeW42ckdrSm5FSG9lOG5WUzdkQkhBcVpXS20xMXduS0RocGZHb0p2QnRrdnZKY2lyNTNhRkF6TUVXVXlpVEI?oc=5",
-        "titulo": "Ucrania ejecuta noveno ataque contra refinería petrolera en territorio ruso - www.superregional.com",
-        "titulo_es": "Ucrania lleva a cabo su noveno ataque contra una refinería rusa",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-19T16:00:26-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Ucrania lanza su noveno ataque contra una refinería rusa, dañando la producción de crudo y creando incertidumbre en el mercado global, lo que puede elevar los precios del combustible en Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdWdQdzVZdE9UeWFuQllUM3U2U1JVc0Y1NFMzWVV0MUpUOHlKaFpBSDNTbFJYTE5HSHdFakZFMUtkdjBVNFBNVjhfblE4R2kxVC1Mb0NnNDVDb3ZaMFUwLWpGWG1HY3d1SlBnMVBISllaLUJDbXQxMy1vUC1aek94U2ZYMA?oc=5",
-        "titulo": "Ucrania reivindica ataque contra refinería de petróleo en sur de Rusia - Xinhua Español",
-        "titulo_es": "Ucrania reivindica ataque a refinería petrolera en el sur de Rusia",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-19T13:24:00-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Ucrania reivindica un ataque a una refinería en el sur de Rusia, reduciendo la oferta de petróleo y potencialmente aumentando los precios internacionales que paga Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 13,
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTlljelA3bFlCR3J4OEZkVWZmaVRrUUFkMUV3RWFRWktLaS1qTUYwVFFodkIzcmVFMTQxZkJQSDVaWlJPSFQ0MkJqMHRvMGc4UGltUUdkazdlcjZqR3J3dFRFcFRZWGRBZUJ0MThTc2gzeW95MGhlUTFkTDAySXg3aS1FUmN4THpKRnV3aGhNN2RjR0N0UTd1SQ?oc=5",
-        "titulo": "Ukraine strikes major oil refinery in Russia's Ryazan Oblast, damaging 2 processing units, General Staff confirms - The Kyiv Independent",
-        "titulo_es": "Ucrania daña dos unidades de una refinería en Ryazan, Rusia",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-16T23:10:55-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Ucrania daña dos unidades de una gran refinería en Ryazan, Rusia, reduciendo la oferta de crudo y presionando al alza los precios globales, afectando indirectamente a Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "resumen_es": "Se publican los últimos precios de la gasolina en Guatemala, información clave para consumidores y para estimar la evolución del costo del combustible.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
       },
       {
         "id": 6,
@@ -5293,55 +5267,81 @@
         "titulo_es": "Drones destruyen estación de oleoducto en la región de Tambov, Rusia",
         "medio": "Google News EN",
         "publicado_at": "2026-12-14T02:00:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Drones destruyen una estación de oleoducto en Tambov, Rusia, generando incertidumbre en la producción rusa de crudo y una ligera presión al alza en los precios internacionales.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
-      },
-      {
-        "id": 14,
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTWpsN3h2a2xvZEhXLUFQanVRZlpLU0FiZVhWZjVrTURFNkw2V3NXWEx1bE1TYmd6NDJCSnVWazVZckR0TlR4cjdWQm5vMXF1elhqRW9SOUdYZEpEZnNrc0RWQUNZS1dOZG12NXphZnhrdXc0T0NwYkJrOUxfSW1XT3pKcThVYnU3empwcGhYbmVfMElvQ2pNTm52ZmlSTElybkRLYXpLOEJiMkJDNmg5UmlKTDAxMWtuc2VZ?oc=5",
-        "titulo": "Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port - The Kyiv Independent",
-        "titulo_es": "Ucrania ataca la refinería Ust‑Luga y provoca incendios en puerto báltico",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-11T02:00:00-06:00",
         "categoria": "infraestructura",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Ucrania ataca la refinería Ust‑Luga y provoca incendios en el puerto del Mar Báltico, generando incertidumbre en la exportación rusa de petróleo y posibles aumentos de precios para Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "resumen_es": "Drones destruyen una estación de oleoducto en Tambov, Rusia, generando incertidumbre en la oferta global de crudo y pudiendo influir en los precios en Guatemala.",
+        "fetched_at": "2026-12-25T11:53:50-06:00"
       },
       {
-        "id": 7,
-        "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
-        "titulo": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
-        "titulo_es": "El exceso de LNG se retrasa por interrupciones de exportación de Qatar",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-23T15:00:00-06:00",
-        "categoria": "geopolitica",
+        "id": 29,
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSUFhbXlFMEJPSWxueGZtcEFJRTNPOTV6bERyMExsWnlUeVhUbmFzb0Vubk5BajVBWXpLdXZHaTFVMDRXR2RPWmIyVnZONTR6ZlBkQ1lFMG40ang3ZTBlY2Ntd2FqSlQxRHdkN1duRm9zb0dxUEh4eUhOTExSMzlJdExDN01WekpEY0xWeXMwYVp2TkZmZlE2eVI3bVRmN3RnQlktQlYyOA?oc=5",
+        "titulo": "Precios de petróleo bajan 1,22 % al disminuir preocupación de inminente ataque a Irán - El Dia.com.do",
+        "titulo_es": null,
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-24T13:43:39-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "El conflicto en Oriente Medio retrasa la sobreoferta de LNG al limitar exportaciones qataríes, manteniendo los precios del gas altos e impactando indirectamente los costos energéticos de Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "relevancia": null,
+        "resumen_es": "Precios de petróleo bajan 1,22 % al disminuir preocupación de inminente ataque a Irán El Dia.com.do",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
       },
       {
-        "id": 15,
+        "id": 16,
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPLTVFTXpkTk95TllEVnJWOG0ya0xwc0MxN0ZEX2h2cUNva19jNXNXTjFUSWQ5Q0RWUzNVTkFRaG5lSEYyMGt2R1M1SzZMUjFfTHNqQnUyR2U3VWFSVm4tanBfTFIwM0wwRDVvTk1lLUF4c1dlOW1VOUZqd0lUVGNoamVldWJvQTRmd04xTzNlWjM2M3VqLW45bmFkV0NkS1UyaENZdGJhcC16SlpIYkVhMTY4TQ?oc=5",
         "titulo": "Trump aleja la posibilidad de un ataque militar contra Cuba: \"No tiene petróleo\" - RTVE.es",
-        "titulo_es": "Trump descarta ataque militar a Cuba por falta de petróleo",
+        "titulo_es": null,
         "medio": "Google News ES",
         "publicado_at": "2026-12-24T12:53:14-06:00",
-        "categoria": "diplomacia",
+        "categoria": null,
         "pais": null,
-        "relevancia": 1,
-        "resumen_es": "El expresidente Trump descarta un ataque militar a Cuba alegando falta de petróleo, una declaración sin impacto directo en el suministro de combustibles a Guatemala.",
-        "fetched_at": "2026-12-25T04:54:21-06:00"
+        "relevancia": null,
+        "resumen_es": "Trump aleja la posibilidad de un ataque militar contra Cuba: \"No tiene petróleo\" RTVE.es",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
+      },
+      {
+        "id": 17,
+        "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+        "titulo": "These Zombie Energy Projects Are Rising From the Dead",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-24T12:00:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "Over the course of the global clean energy transition, we’ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen. As of today, none of those panaceas have materialized. Some are still in the pipeline, inching ever closer to scientific and economic viability, while others have been lost to the sands of time. Many megaprojects are somewhere in between: projects that were once supposed to serve as o",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
+      },
+      {
+        "id": 30,
+        "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+        "titulo": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-24T10:00:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West. Rather than filling the resultant power vacuum with another Iraq-style occupation or any approximation of that, the West has instead opted for a reconstruction model fronted by powerful Arab states,",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
+      },
+      {
+        "id": 31,
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZDVFWUpxdmVRTXR4bVZVN1FVd1VLWEcyZUxSN084M2QyUmhWODAxMkM2RVNqQTFZUmotWTY2UVJzSzVvQnJRNUx1YzFJVlF4dTVKU2ozT2xUYlRyTkVCRXBYbm9CNW82dF96WTVITTl3UGJHVTBjNE95clE0bXMzOGoxbVA1eDlKbkJwcDdDaHVSLWJFeDlGMWMwb2JOYnhSMUNrUXp5U0ZLWHIzZ0luakFCelNxOURLZGg4UHhseUNGRWx3SnpnRms2SEF1WmVfR2lfU2VoWXI4bU5MYjNhWlY2LXNoN2o0aXc?oc=5",
+        "titulo": "El Brent cae por debajo de los 90 dólares por segundo día - El Periódico de la Energía",
+        "titulo_es": null,
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-24T07:14:57-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "El Brent cae por debajo de los 90 dólares por segundo día El Periódico de l",
+        "fetched_at": "2026-12-25T11:53:51-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 15,
-      "total_hoy": 38,
+      "titulos_es_hoy": 10,
+      "total_hoy": 34,
       "error": null
     }
   }
