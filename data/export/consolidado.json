@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-29T04:54:31-06:00",
+  "actualizado_at": "2026-12-29T11:54:04-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-28",
   "productos": {
@@ -13,7 +13,7 @@
         "fecha": "2026-12-28",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-29T04:53:41-06:00",
+        "fetched_at": "2026-12-29T11:53:04-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1123,7 +1123,7 @@
             "fecha": "2026-12-28",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1210,7 +1210,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1255,7 +1255,7 @@
         "fecha": "2026-12-28",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-29T04:53:41-06:00",
+        "fetched_at": "2026-12-29T11:53:04-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -2373,7 +2373,7 @@
             "fecha": "2026-12-28",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2460,7 +2460,7 @@
             "fecha": "2026-12-14",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2513,7 +2513,7 @@
         "fecha": "2026-12-28",
         "precio": 32.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-29T04:53:41-06:00",
+        "fetched_at": "2026-12-29T11:53:04-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3627,7 +3627,7 @@
             "fecha": "2026-12-28",
             "precio": 32.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3718,7 +3718,7 @@
             "fecha": "2026-12-21",
             "precio": 34.06,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-29T04:53:41-06:00",
+            "fetched_at": "2026-12-29T11:53:04-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3769,9 +3769,9 @@
       "orden": 4,
       "actual": {
         "fecha": "2026-12-29",
-        "precio": 80.75,
+        "precio": 79.38,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-29T04:54:01-06:00",
+        "fetched_at": "2026-12-29T11:53:35-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -4845,7 +4845,7 @@
         },
         {
           "fecha": "2026-12-29",
-          "precio": 80.75
+          "precio": 79.38
         }
       ],
       "mensual": [],
@@ -4866,7 +4866,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 84.7,
+          "promedio": 84.69,
           "dias": 265,
           "meses": null,
           "fuente": "diario"
@@ -4877,9 +4877,9 @@
           "nombre": "Spot",
           "actual": {
             "fecha": "2026-12-29",
-            "precio": 80.75,
+            "precio": 79.38,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-29T04:54:01-06:00",
+            "fetched_at": "2026-12-29T11:53:35-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -4970,7 +4970,7 @@
             },
             {
               "fecha": "2026-12-29",
-              "precio": 80.75
+              "precio": 79.38
             }
           ]
         }
@@ -5067,140 +5067,179 @@
     ]
   },
   "noticias": {
-    "total": 33,
+    "total": 24,
     "top": [
       {
-        "id": 4,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
-        "titulo": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
-        "titulo_es": "Precios del crudo suben tras nuevos ataques a petroleros en el estrecho de Hormuz",
+        "id": 6,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+        "titulo": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+        "titulo_es": "Brent cerca de $90, el crudo ruso bajo $50 por descuentos récord",
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-29T00:30:00-06:00",
+        "publicado_at": "2026-12-29T11:30:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Los precios del crudo aumentan después de nuevos ataques a petroleros en el estrecho de Hormuz, lo que eleva el costo de importación de combustibles para Guatemala.",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "resumen_es": "El Brent se mantiene cerca de $90 mientras el crudo ruso cae bajo $50, presionando a la baja los ingresos rusos y potencialmente afectando la estabilidad del mercado global.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 2,
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
-        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
-        "titulo_es": "Gasolinas y diésel bajan hasta Q17.27 por galón tras exonerar impuestos",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-19T02:00:00-06:00",
-        "categoria": "precios",
+        "id": 4,
+        "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+        "titulo": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+        "titulo_es": "Tensiones en Hormuz mantienen el Brent por encima de $90 hasta fin de año",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-29T10:15:00-06:00",
+        "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Las gasolinas y el diésel redujeron su precio hasta Q17.27 por galón tras la exoneración de impuestos, lo que disminuye el costo para los guatemaltecos y puede impulsar la demanda.",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
-      },
-      {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG5FbUw0eUxkaEEtZDgxaUhPeXhwXzI0aW11aDJ0am5JY19IVnF6Qlc5bzRaWDlseVQwNTI3UGliNmJwUmpGR1NTMDgwUHZiSUMzM1c4V1JKNUNhTGdYS0xnYk1UWW9EQVBBQ3dHaTBESmR6WVk0QzBmaGhJY09mellhYnU2NUxOejVjcmxJVndMd1R0RDBCYWo5cmY4c3NMUThXM1RXV05zcTBGT2lRT0p2Z3l6REVMZUdNdFVIZDFhRnAzODJkbjF3?oc=5",
-        "titulo": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "titulo_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-17T10:05:25-06:00",
-        "categoria": "otro",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio Prensa Libre",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "relevancia": 5,
+        "resumen_es": "Los ataques con drones en el estrecho de Hormuz limitan la oferta de crudo, manteniendo el Brent alto y presionando los precios de los combustibles importados por Guatemala.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
         "id": 3,
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
         "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar - Prensa Libre",
-        "titulo_es": "Diésel a Q32.99 en Guatemala, pero conflicto en Oriente Medio podría afectar precios",
+        "titulo_es": "Diésel en Guatemala a Q32.99, pero conflicto en Oriente Medio podría afectar",
         "medio": "Google News ES",
         "publicado_at": "2026-12-17T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
+        "relevancia": 5,
+        "resumen_es": "El diésel se vende a Q32.99, aunque el conflicto en Oriente Medio podría elevar los precios internacionales y presionar al mercado guatemalteco.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
+      },
+      {
+        "id": 8,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
+        "titulo": "ANALYSIS: The Year Ukraine’s ‘Long-Range Sanctions’ Changed the War - Kyiv Post",
+        "titulo_es": "Análisis: El año en que las sanciones de largo alcance de Ucrania cambiaron la guerra",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-29T06:14:08-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
         "relevancia": 4,
-        "resumen_es": "El diésel se cotiza a Q32.99 en Guatemala; sin embargo, el conflicto en Oriente Medio podría elevar los precios internacionales y repercutir en el mercado local.",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "resumen_es": "Las sanciones occidentales a Rusia limitan su capacidad de financiar la guerra, reduciendo la producción y exportación de petróleo, lo que influye en los precios globales.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 12,
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdlpEUzRqMFFvV1BfUGJWNGtwRjNwOFhBSjNKS2QyRjdlRlVoSWFxbVRUS3duckpkZ1BjSkVwSnFMUTd6ZGpialczaGxRVWNDY1hQa1ZYYTRkT29hUi1mZWZqbmtuUHg0TlgxUm42SmJNc3BhTU5qSjlGN1g3aHd2ZnRvZ3dIc0xWbC1iYVQtNHh3VjVmc2NDOUhJd0gxVE9DYUJUb2MtazNhQ0YxYVlkeDhrRjJOcDRPV09PdGtqMWpHVktYUVkzdDJfeURLTGVZVC1LdEFfcFhQd2xwaU9DM1gxVk80VHM5bG44UG9raFRTZk1GYlhtbTNn?oc=5",
-        "titulo": "Sin petróleo y productos básicos: así es la situación económica de Cuba el día del ataque militar de Estados Unidos - El Nuevo Día",
-        "titulo_es": "Sin petróleo y productos básicos: así es la situación económica de Cuba el día del ataque militar de Estados Unidos - El",
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
+        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
+        "titulo_es": "Gasolinas y diésel en Guatemala rebajan hasta Q17.27 por galón tras exoneración de impuestos",
         "medio": "Google News ES",
-        "publicado_at": "2026-12-29T00:06:58-06:00",
-        "categoria": "otro",
+        "publicado_at": "2026-12-19T02:00:00-06:00",
+        "categoria": "precios",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Sin petróleo y productos básicos: así es la situación económica de Cuba el día del ataque m",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "relevancia": 4,
+        "resumen_es": "La exoneración de impuestos reduce el precio de la gasolina y diésel hasta Q17.27 por galón, lo que baja los costos para los usuarios y puede disminuir la demanda.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 16,
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxObjRxLUlfdm9Idlh0T1B0RDV2cGVYMjdwQmk1dzd3VklZbGxybWdzNEhVek1RS1RJUnN0N3NvdXlTT0o4THo2UGc5OC1wWERYSGVwZHpmVXJETDhDamFtSHJTc1JmSmdhdDB3eDZIWjg5ZmxyckRFdjdzRUo0YmZFU2g0US1vUDNmNlUtZVIzZDN1dVRicU5odHZoaFNrVlpFVFdfRWxLcWRlM0RoSEFmOHJnc3JneXpWNU9wXzh1LWVrVmRH?oc=5",
-        "titulo": "El petróleo de Texas baja de 80 dólares tras decir Trump que controla Ormuz y no busca más ataques en Cuba - El Periódico de la Energía",
-        "titulo_es": "El petróleo de Texas baja de 80 dólares tras decir Trump que controla Ormuz y no busca más ataques en Cuba - El Periódic",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-28T12:45:41-06:00",
-        "categoria": "otro",
+        "id": 10,
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXM4d19JV2xlQmlZR1B2Wmk2MzQ2b0pRZWVjUU5Fc0FyVmlEM25WN1AzMFYxdFVDNVVTNnhKdmF1NDJQUW9FcFRXdWY1al94UWlJS1hOX285aWpTZ0JCXzM4LUNmdjRxaTVyakI0LWFMMnhuZk9UQmxKMHFhY0N0bV9sa2pzSncwMGJRRl9pZGp0VTA?oc=5",
+        "titulo": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos - Yahoo",
+        "titulo_es": "Drones atacan la refinería Ilsky en la región de Krasnodar, Rusia",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-18T02:00:00-06:00",
+        "categoria": "infraestructura",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "El petróleo de Texas baja de 80 dólares tras decir Trump que controla Ormuz y no busca más ataques en Cuba El Periódico de la",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "relevancia": 4,
+        "resumen_es": "El ataque a la refinería Ilsky interrumpe la producción de crudo ruso, reduciendo la oferta mundial y potencialmente elevando los precios del petróleo.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 19,
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1saEdHZVJpbDVHNkx4TGdfeHZrOW44eloza1pQZWgtWHBGbzU4REs0SWE0VzJyN3JVUjdPamdFdlZHbTZ5eGxWSExfS200UmhaQ1lNbm9XdnhTNlI50gFiQVVfeXFMTVREaFRsQ1h5cXNBYUQ0UjZUaUozOGhSSmVPZzNpZDhPb1B5akhqWWY5bHVTd1lkNFhjQVlteEdCZjVuM3prQkRFVEFMTGxFeThvUDZBMUhWbmlia2hKcjVqZ2c?oc=5",
-        "titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut - BBC",
-        "titulo_es": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut - BBC",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-27T10:04:58-06:00",
-        "categoria": "otro",
+        "id": 5,
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE82blgtbzBGZDJRclVVUUZyQmVDYjg5RTh2ckQ4Y0FpZ1JnRXlLWGt0SDFoVjI0c28zVElqUUpPR24xdWdYQXBmZkRHY1BjM0NHbTcwclFTanEydjVubXFmbnVyZ2PSAXBBVV95cUxQSWY2YTMzUlJXbkVJVWpWbTlIaHZjQWVTaDAzSExwUmxNQUdzc29uNll5M0NvYzBvTG40aXBuWDFjaHVvaUp2YnYwenBRSzFROTJyTnBXR0VBM0phT3UzcVJwS2Z0dHRDTUdPWlk1QmVz?oc=5",
+        "titulo": "Drones attack oil pipeline station in Russia's Tambov Oblast - Українська правда",
+        "titulo_es": "Drones atacan estación de oleoducto en la región de Tambov, Rusia",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-14T02:00:00-06:00",
+        "categoria": "infraestructura",
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut BBC",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "relevancia": 4,
+        "resumen_es": "El ataque a una estación de oleoducto ruso interrumpe temporalmente el flujo de crudo, lo que podría reducir la oferta global y elevar los precios internacionales.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 20,
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVdEX2QwXzl1UV9Yazh3S3RVd2N3cXJuc0pqTXA4UHNxdl93X0UxZnVHc0hkdm5lTzk5ZzhLUWdhd0VCVDhGWWRpQjdKdTU2ck9PV3JNYXFLOFFfSDVQMUlXTW5hWmRyNUU3MHlhTU1RNDQzZERSbHVyTzBEQXVReDdBd1NkRXFnV2VPbG1EeW1xbjVx?oc=5",
-        "titulo": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber - Yahoo",
-        "titulo_es": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber - Yahoo",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-27T07:01:00-06:00",
-        "categoria": "otro",
+        "id": 7,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+        "titulo": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+        "titulo_es": "Economía de EE. U. A. E. crecerá 9.4% en 2027 con aumento de producción de petróleo",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-29T09:30:00-06:00",
+        "categoria": "oferta",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "¿Un ataque de Estados Unidos a Cuba haría subir el precio del petróleo? Todo lo que debes saber Yahoo",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "resumen_es": "El salto en la producción petrolera de los Emiratos impulsa su economía, incrementando la oferta mundial de crudo y pudiendo moderar los precios internacionales.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmF2NTZ5YndfSVBOTjBCdVRseEx6R3VycC1sYTlNblJSM1d6TG1zVjFHUjYxR19fUjdxTERBX05GY1B0TjR5MnJHb051WEZlay1hajVTSEJPSzB6dVU4bDJIOFQtOGRjQTNjV0JLaVNPZ2FLcTFyVWQzUnRTLXVzag?oc=5",
         "titulo": "ÚLTIMAS NOTICIAS DE PRECIO DE LA GASOLINA EN GUATEMALA - Prensa Libre",
-        "titulo_es": "Últimas noticias de precios de gasolina en Guatemala",
+        "titulo_es": "Últimas noticias de precio de la gasolina en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-12-20T08:05:19-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Se publican los últimos precios de la gasolina en Guatemala, información clave para consumidores y para seguir la evolución del costo del combustible.",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "resumen_es": "Se publican los precios actuales de la gasolina en Guatemala, información clave para consumidores y para anticipar variaciones locales.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 7,
+        "id": 9,
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
         "titulo": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
-        "titulo_es": null,
+        "titulo_es": "Expertos cuestionan la afirmación de Trump de que Cuba amenazó refinerías estadounidenses",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-29T03:45:00-06:00",
-        "categoria": null,
+        "categoria": "diplomacia",
         "pais": null,
-        "relevancia": null,
-        "resumen_es": "Experts are questioning the Trump Administration’s rationale behind Monday’s strikes on Cuba, while Democrats vow to restrict the war powers of the American President when they take control of Congress next week. The White House said that Monday’s early precision strike on Havana was aimed at crippling Cuba’s military capabilities that were directly endangering the United States. “Vital energy infrastructure and shipping lanes were also at risk. Cuba’s proximity to the Gulf Coast placed major oi",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "relevancia": 2,
+        "resumen_es": "La controversia sobre la supuesta amenaza cubana no tiene impacto directo en el suministro de combustible, pero refleja tensiones geopolíticas en la región.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
         "id": 11,
+        "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+        "titulo": "How Long Could Cuba Hold Out Against a US Invasion?",
+        "titulo_es": "¿Cuánto tiempo podrá resistir Cuba ante una invasión de EE. U.?",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-29T11:00:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 1,
+        "resumen_es": "Se analiza la capacidad de resistencia de Cuba ante una posible invasión estadounidense, tema sin relación directa con los combustibles.",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
+      },
+      {
+        "id": 12,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
+        "titulo": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-29T10:30:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) showed. Crude oil receipts by all active domestic refineries inched down to 732,000 barrels per day (bpd) in November, down by 0.5% from October. Last month, imported crude volumes received by the Dangote refinery slumped by 47% to 63,100 bpd, raising the local crude",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQekRmYThzZ1NCNHBVWFJtaE5hUTE4dkhYMlJqUU5DZFJqRjVpTzRCRjR0c2VFNmZmUXdRNlRPeTZKU3ZaQzV5TE5kRGtpUkxCckQybmd3UWpRSVlZTk14OUxid3pVS2pEOVhOTFNKUXdwT28xX01Tc0FJQWpjOVppT1gzWHFpbFFQSlBZbQ?oc=5",
+        "titulo": "El ataque de EE.UU. contra Cuba golpea el precio del petróleo - Confirmado.net",
+        "titulo_es": null,
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-29T09:51:11-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "El ataque de EE.UU. contra Cuba golpea el precio del petróleo Confirmado.net",
+        "fetched_at": "2026-12-29T11:54:04-06:00"
+      },
+      {
+        "id": 14,
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
         "titulo": "Argentina Set to Resume Oil Imports Despite Record Production",
         "titulo_es": null,
@@ -5210,23 +5249,10 @@
         "pais": null,
         "relevancia": null,
         "resumen_es": "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, citing unnamed sources. The cargo was purchased by Mercuria, which acquired the Dock Sud refinery earlier this year. According to the Bloomberg source, the commodity major planned more heavy crude imports for the Argentinian refinery because domestic production of the heavy grade",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       },
       {
-        "id": 13,
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-        "titulo": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-28T22:28:28-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
-      },
-      {
-        "id": 22,
+        "id": 19,
         "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
         "titulo": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
         "titulo_es": null,
@@ -5236,38 +5262,12 @@
         "pais": null,
         "relevancia": null,
         "resumen_es": "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the interest of international oil majors. On December 24, Greece’s Helleniq Energy announced it had agreed to acquire ExxonMobil’s entire 70% interest in the Southwest Crete concession, bringing its participation to 100%. That move followed the relinquishment of the neighbouring West Cre",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
-      },
-      {
-        "id": 14,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
-        "titulo": "Why Iraq Won't Leave OPEC in 2027",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-28T17:00:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied. Baghdad is bluffing, however. It pumped 280,000 barrels per day over its limit in November, is already close to the most it can sustain by the International Energy Agency's count, and is trying to pass a 2027 budget that is at least $28 billion short. If Iraq walked out and Saudi Arabi",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
-      },
-      {
-        "id": 23,
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcDhXX1hCRE00andobmI0UnMxaS1ub2l0Z1NreDJKRFRwY0JkaFZKMHRyRUQzaW1sZnZjakl4b3RjSXVoRnBadXhMdUw2R3NsWG4tUmppZkx6QzJjV0lPZGtOdnpiRTQtM0hncXJJalNOZ3ZteGpZTGludGgxMUkwU202UC15dW8?oc=5",
-        "titulo": "Precios de los combustibles cierran 2026 casi sin cambios: cuánto cuesta el galón este 28 de diciembre - CRN Noticias",
-        "titulo_es": null,
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-28T16:35:44-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Precios de los combustibles cierran 2026 casi sin cambios: cuánto cuesta el galón este 28 de diciembre CRN Noticias",
-        "fetched_at": "2026-12-29T04:54:31-06:00"
+        "fetched_at": "2026-12-29T11:54:04-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 10,
-      "total_hoy": 33,
+      "titulos_es_hoy": 11,
+      "total_hoy": 24,
       "error": null
     }
   }
