@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-30T04:54:23-06:00",
+  "actualizado_at": "2026-12-30T11:54:13-06:00",
   "precios_actualizados": true,
-  "max_fecha_precios": "2026-12-28",
+  "max_fecha_precios": "2026-12-30",
   "productos": {
     "regular": {
       "nombre": "Regular",
@@ -10,10 +10,10 @@
       "unidad": "GTQ/galón",
       "orden": 1,
       "actual": {
-        "fecha": "2026-12-28",
+        "fecha": "2026-12-30",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-30T04:53:34-06:00",
+        "fetched_at": "2026-12-30T11:53:28-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -535,6 +535,10 @@
         },
         {
           "fecha": "2026-12-28",
+          "precio": 25.99
+        },
+        {
+          "fecha": "2026-12-30",
           "precio": 25.99
         }
       ],
@@ -1116,33 +1120,22 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:34-06:00",
+            "fetched_at": "2026-12-30T11:53:28-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 25.99,
             "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "n_coinciden": 1,
+            "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-26",
-                "medio": "chapintv.com",
-                "modalidad_inferida": true,
-                "peso": 0.796,
-                "precio": 25.98,
-                "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.chapintv.com/noticia/precios-de-los-combustibles-este-sabado-26-de-diciembre-en-guatemala/"
-              },
-              {
-                "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -1197,6 +1190,10 @@
             {
               "fecha": "2026-12-28",
               "precio": 25.99
+            },
+            {
+              "fecha": "2026-12-30",
+              "precio": 25.99
             }
           ]
         },
@@ -1206,11 +1203,11 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:34-06:00",
+            "fetched_at": "2026-12-30T11:53:07-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 27.09,
             "confianza": "baja",
             "n_coinciden": 1,
@@ -1218,7 +1215,7 @@
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -1248,10 +1245,10 @@
       "unidad": "GTQ/galón",
       "orden": 2,
       "actual": {
-        "fecha": "2026-12-28",
+        "fecha": "2026-12-30",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-30T04:53:34-06:00",
+        "fetched_at": "2026-12-30T11:53:28-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -1781,6 +1778,10 @@
         },
         {
           "fecha": "2026-12-28",
+          "precio": 28.49
+        },
+        {
+          "fecha": "2026-12-30",
           "precio": 28.49
         }
       ],
@@ -2362,33 +2363,22 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:34-06:00",
+            "fetched_at": "2026-12-30T11:53:28-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 28.49,
             "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "n_coinciden": 1,
+            "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-26",
-                "medio": "chapintv.com",
-                "modalidad_inferida": true,
-                "peso": 0.796,
-                "precio": 28.49,
-                "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.chapintv.com/noticia/precios-de-los-combustibles-este-sabado-26-de-diciembre-en-guatemala/"
-              },
-              {
-                "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -2443,21 +2433,25 @@
             {
               "fecha": "2026-12-28",
               "precio": 28.49
+            },
+            {
+              "fecha": "2026-12-30",
+              "precio": 28.49
             }
           ]
         },
         "servicio_completo": {
           "nombre": "Servicio completo",
           "actual": {
-            "fecha": "2026-12-28",
-            "precio": 29.53,
+            "fecha": "2026-12-30",
+            "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:51-06:00",
+            "fetched_at": "2026-12-30T11:53:28-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
-            "precio": 29.53,
+            "fecha": "2026-12-30",
+            "precio": 29.59,
             "confianza": "media",
             "n_coinciden": 2,
             "n_fuentes": 2,
@@ -2475,7 +2469,7 @@
               },
               {
                 "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -2506,6 +2500,10 @@
             {
               "fecha": "2026-12-28",
               "precio": 29.53
+            },
+            {
+              "fecha": "2026-12-30",
+              "precio": 29.59
             }
           ]
         }
@@ -2517,10 +2515,10 @@
       "unidad": "GTQ/galón",
       "orden": 3,
       "actual": {
-        "fecha": "2026-12-28",
+        "fecha": "2026-12-30",
         "precio": 32.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-30T04:53:34-06:00",
+        "fetched_at": "2026-12-30T11:53:28-06:00",
         "incluye_impuestos": false
       },
       "historial": [
@@ -3046,6 +3044,10 @@
         },
         {
           "fecha": "2026-12-28",
+          "precio": 32.99
+        },
+        {
+          "fecha": "2026-12-30",
           "precio": 32.99
         }
       ],
@@ -3627,33 +3629,22 @@
         "autoservicio": {
           "nombre": "Autoservicio",
           "actual": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 32.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:34-06:00",
+            "fetched_at": "2026-12-30T11:53:28-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
+            "fecha": "2026-12-30",
             "precio": 32.99,
             "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "n_coinciden": 1,
+            "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-26",
-                "medio": "chapintv.com",
-                "modalidad_inferida": true,
-                "peso": 0.796,
-                "precio": 33.0,
-                "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.chapintv.com/noticia/precios-de-los-combustibles-este-sabado-26-de-diciembre-en-guatemala/"
-              },
-              {
-                "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -3712,21 +3703,25 @@
             {
               "fecha": "2026-12-28",
               "precio": 32.99
+            },
+            {
+              "fecha": "2026-12-30",
+              "precio": 32.99
             }
           ]
         },
         "servicio_completo": {
           "nombre": "Servicio completo",
           "actual": {
-            "fecha": "2026-12-28",
-            "precio": 34.02,
+            "fecha": "2026-12-30",
+            "precio": 34.19,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-30T04:53:51-06:00",
+            "fetched_at": "2026-12-30T11:53:28-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-28",
-            "precio": 34.02,
+            "fecha": "2026-12-30",
+            "precio": 34.19,
             "confianza": "media",
             "n_coinciden": 2,
             "n_fuentes": 2,
@@ -3744,7 +3739,7 @@
               },
               {
                 "coincide": true,
-                "fecha": "2026-12-28",
+                "fecha": "2026-12-30",
                 "medio": "publinews.gt",
                 "modalidad_inferida": false,
                 "peso": 0.647,
@@ -3775,6 +3770,10 @@
             {
               "fecha": "2026-12-28",
               "precio": 34.02
+            },
+            {
+              "fecha": "2026-12-30",
+              "precio": 34.19
             }
           ]
         }
@@ -3787,9 +3786,9 @@
       "orden": 4,
       "actual": {
         "fecha": "2026-12-30",
-        "precio": 77.34,
+        "precio": 76.89,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-30T04:53:52-06:00",
+        "fetched_at": "2026-12-30T11:53:29-06:00",
         "incluye_impuestos": null
       },
       "historial": [
@@ -4863,7 +4862,7 @@
         },
         {
           "fecha": "2026-12-30",
-          "precio": 77.34
+          "precio": 76.89
         }
       ],
       "mensual": [],
@@ -4884,7 +4883,7 @@
         },
         {
           "anio": 2026,
-          "promedio": 84.67,
+          "promedio": 84.66,
           "dias": 266,
           "meses": null,
           "fuente": "diario"
@@ -4895,9 +4894,9 @@
           "nombre": "Spot",
           "actual": {
             "fecha": "2026-12-30",
-            "precio": 77.34,
+            "precio": 76.89,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-30T04:53:52-06:00",
+            "fetched_at": "2026-12-30T11:53:29-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
@@ -4992,7 +4991,7 @@
             },
             {
               "fecha": "2026-12-30",
-              "precio": 77.34
+              "precio": 76.89
             }
           ]
         }
@@ -5067,7 +5066,7 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 11,
+    "observaciones_7d": 17,
     "notas_leidas": 298,
     "medios": [
       "agn.gt",
@@ -5089,176 +5088,189 @@
     ]
   },
   "noticias": {
-    "total": 30,
+    "total": 27,
     "top": [
-      {
-        "id": 4,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
-        "titulo": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
-        "titulo_es": "Hutíes reclaman ataques a instalaciones energéticas saudíes",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T04:45:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Los hutíes afirman atacar instalaciones energéticas saudíes, lo que podría reducir la oferta mundial de crudo y elevar precios para Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
-      },
       {
         "id": 1,
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmF2NTZ5YndfSVBOTjBCdVRseEx6R3VycC1sYTlNblJSM1d6TG1zVjFHUjYxR19fUjdxTERBX05GY1B0TjR5MnJHb051WEZlay1hajVTSEJPSzB6dVU4bDJIOFQtOGRjQTNjV0JLaVNPZ2FLcTFyVWQzUnRTLXVzag?oc=5",
         "titulo": "ÚLTIMAS NOTICIAS DE PRECIO DE LA GASOLINA EN GUATEMALA - Prensa Libre",
-        "titulo_es": "Últimas noticias de precio de la gasolina en Guatemala",
+        "titulo_es": "Últimas noticias de precios de la gasolina en Guatemala",
         "medio": "Google News ES",
         "publicado_at": "2026-12-20T08:05:19-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Actualiza los precios de la gasolina en Guatemala, información clave para el costo del combustible local.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "resumen_es": "Se publican los últimos precios de la gasolina en Guatemala, información clave para consumidores y para estimar el costo del combustible importado.",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
         "id": 2,
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
         "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
-        "titulo_es": "Gasolinas y diésel en Guatemala rebajan hasta Q17.27 por exoneración de impuestos",
+        "titulo_es": "Gasolina y diésel en Guatemala reciben rebajas de hasta Q17.27 por galón",
         "medio": "Google News ES",
         "publicado_at": "2026-12-19T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Rebajas de hasta Q17.27 por galón por exoneración de impuestos, reduciendo el costo para los consumidores guatemaltecos.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "resumen_es": "El gobierno eximió impuestos a la gasolina y diésel, generando rebajas de hasta Q17.27 por galón, lo que reduce el costo del combustible importado y beneficia a los consumidores.",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
-        "id": 12,
+        "id": 5,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+        "titulo": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+        "titulo_es": "Los hutíes atacan instalaciones energéticas saudíes y amenazan puertos del Mar Rojo",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-30T04:45:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Los hutíes atacaron instalaciones energéticas saudíes y amenazaron los puertos del Mar Rojo, lo que podría interrumpir el tránsito de crudo y productos derivados hacia Guatemala, elevando precios.",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
+      },
+      {
+        "id": 6,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+        "titulo": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+        "titulo_es": "Los buques cisterna de GNL cambian de rumbo tras los ataques de Trump a Cuba",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-30T02:15:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Dos buques metaneros que navegaban hacia el estrecho de Florida cambiaron de rumbo a principios de esta semana y ahora se dirigen al canal de Yucatán, según datos de Kpler citados por MarineTraffic. El cambio de ruta se produjo tras el ataque de Estados Unidos a Cuba el lunes, en el que el presidente Trump alegó motivos de seguridad. Los analistas han cuestionado el motivo de los ataques, pero el cambio de rumbo de los dos",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
+      },
+      {
+        "id": 7,
+        "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+        "titulo": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+        "titulo_es": "¿Podrá Arabia Saudí conseguir una tregua con los hutíes en 2027?",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-29T18:00:00-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "Arabia Saudí necesita recuperar parte de la influencia que ha perdido frente a los hutíes antes de negociar una tregua, y se está preparando para que su guerra en Yemen se prolongue hasta bien entrado 2027. En noviembre, funcionarios saudíes informaron a funcionarios occidentales de que esperaban hasta seis meses más de combates. Ahora que los hutíes controlan la costa yemení del mar Rojo, amenazando tanto las exportaciones de petróleo saudíes como la supervivencia",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
+      },
+      {
+        "id": 8,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
+        "titulo": "ANALYSIS: The Year Ukraine’s ‘Long-Range Sanctions’ Changed the War - Kyiv Post",
+        "titulo_es": "ANÁLISIS: El año en que las «sanciones de largo alcance» de Ucrania cambiaron la guerra - Kyiv Post",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-29T06:14:08-06:00",
+        "categoria": "otro",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "ANÁLISIS: El año en que las «sanciones de largo alcance» de Ucrania cambiaron la guerra Kyiv Post",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
+      },
+      {
+        "id": 10,
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG5FbUw0eUxkaEEtZDgxaUhPeXhwXzI0aW11aDJ0am5JY19IVnF6Qlc5bzRaWDlseVQwNTI3UGliNmJwUmpGR1NTMDgwUHZiSUMzM1c4V1JKNUNhTGdYS0xnYk1UWW9EQVBBQ3dHaTBESmR6WVk0QzBmaGhJY09mellhYnU2NUxOejVjcmxJVndMd1R0RDBCYWo5cmY4c3NMUThXM1RXV05zcTBGT2lRT0p2Z3l6REVMZUdNdFVIZDFhRnAzODJkbjF3?oc=5",
         "titulo": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "titulo_es": "Petróleo de Texas sube a US$81.13 tras ataques a buques en Oriente Medio",
+        "titulo_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
         "medio": "Google News ES",
         "publicado_at": "2026-12-17T10:05:25-06:00",
-        "categoria": "precios",
+        "categoria": "otro",
         "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El crudo de Texas sube a US$81.13 tras ataques a buques en Oriente Medio, encareciendo la materia prima para los combustibles importados por Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": 4,
+        "resumen_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio Prensa Libre",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
         "id": 3,
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
         "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar - Prensa Libre",
-        "titulo_es": "Diésel a Q32.99 en Guatemala, riesgo de alza por conflicto en Oriente Medio",
+        "titulo_es": "Diésel a Q32.99 en Guatemala, pero conflicto en Oriente Medio podría afectar precios",
         "medio": "Google News ES",
         "publicado_at": "2026-12-17T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Diésel a Q32.99, pero el conflicto en Oriente Medio amenaza elevar precios al afectar el suministro mundial.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
-      },
-      {
-        "id": 13,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
-        "titulo": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
-        "titulo_es": "Precios del crudo caen pese a ataques hutíes por gran aumento de inventario EE.UU.",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T00:00:00-06:00",
-        "categoria": "precios",
-        "pais": null,
         "relevancia": 4,
-        "resumen_es": "Los precios del crudo bajan pese a ataques hutíes, debido a un gran aumento de inventario estadounidense, lo que podría aliviar temporalmente los precios en Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "resumen_es": "El diésel se vende a Q32.99, pero el conflicto en Oriente Medio podría elevar los precios internacionales, impactando el costo del diésel importado a Guatemala.",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
-        "id": 6,
-        "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
-        "titulo": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
-        "titulo_es": "¿Podrá Arabia Saudí lograr una tregua con los hutíes en 2027?",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-29T18:00:00-06:00",
-        "categoria": "diplomacia",
+        "id": 17,
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ0dJUjc5aHFpSzJhNE1aSHhyaHc4WVpMdDV0bDdtNGJWYU0wRUhRUFRPUGNoNHZ6ci0zamg4MWhGVFFMMEg0ZUhwOU16aVd3dGVoX3FxYVRWYUN0M3ItbVNLbGxrUjRkWWkxSmJiN3VnUHJ0MklOdWNrWWdsTTVxV1d3Ykh0NndMWTZ4a05ZZTJCNDZ4bVVSNWFGZWZIMjlxNTlnZVpCaC1EWW5NR2h4X04xbHRNdEJmdnZJVW80VC1sWUNnY3hJ?oc=5",
+        "titulo": "Petróleo de Texas retrocede 1.2% pese a nuevos ataques contra buques petroleros - LatinUS",
+        "titulo_es": "Petróleo de Texas retrocede 1.2% pese a nuevos ataques contra buques petroleros - LatinUS",
+        "medio": "Google News ES",
+        "publicado_at": "2026-12-29T19:48:52-06:00",
+        "categoria": "otro",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Análisis de la posible tregua entre Arabia Saudí y los hutíes, lo que podría estabilizar la oferta de petróleo y moderar precios para Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": 3,
+        "resumen_es": "Petróleo de Texas retrocede 1.2% pese a nuevos ataques contra buques petroleros LatinUS",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
-        "id": 8,
-        "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
-        "titulo": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
-        "titulo_es": "Guerras generan $680 mil millones en costos extra para importadores de energía",
+        "id": 4,
+        "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+        "titulo": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+        "titulo_es": "Rusia ataca la red eléctrica de Ucrania horas antes del alto el fuego de Año Nuevo",
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-29T15:00:00-06:00",
-        "categoria": "finanzas",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Guerras como la de Irán y la capacidad rusa reducida añaden $680 mil millones a costos de importadores, presionando al alza los precios del combustible en Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
-      },
-      {
-        "id": 9,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
-        "titulo": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-        "titulo_es": "Ataque saudí en puerto del Mar Rojo deja al menos 35 muertos",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-29T14:39:00-06:00",
+        "publicado_at": "2026-12-30T09:00:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Un ataque saudí en un puerto del Mar Rojo aumenta riesgos para el tránsito marítimo de crudo, elevando precios del combustible importado por Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": 2,
+        "resumen_es": "Rusia lanzó ataques contra la red eléctrica de Ucrania, incrementando la tensión geopolítica y pudiendo influir ligeramente en los precios globales del petróleo.",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
         "id": 11,
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLU5kSFJ6azJELTFPdzNkcmdzak9BeXVVdzNxOVFsRE8xVWh5b3U3VzhmVXY5M18ySnFUX1NYSlJCM3UtWUpDMjJ5b3lJY3BaRWtsRUI3bzY1MWlpdWN0ZXU3ZXrSAXBBVV95cUxQOUZJYkxRcWVyQ21XX1dfVXQ0MUJuYWRmZjY0SVQ1TVI4eFFnVDdOSXJBZ3d0V3JsSlpUeGpfekJjSS1vWG5PSWk4VVZTSDVzQXBqeU5TU3JRU2ZZcTRLVVRkbTBvSXFrZ0dJLXV6bnFY?oc=5",
-        "titulo": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos - Українська правда",
-        "titulo_es": "Drones atacan la refinería Ilsky en Rusia",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-18T02:00:00-06:00",
-        "categoria": "infraestructura",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Drones dañan la refinería Ilsky en Rusia, reduciendo la capacidad de producción de crudo y potencialmente elevando precios del combustible importado por Guatemala.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
-      },
-      {
-        "id": 5,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
-        "titulo": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
-        "titulo_es": "Buques de GNL cambian de ruta tras ataques de EE.UU. a Cuba",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+        "titulo": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+        "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T02:15:00-06:00",
-        "categoria": "infraestructura",
+        "publicado_at": "2026-12-30T11:30:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 3,
-        "resumen_es": "Buques de GNL desvían su ruta tras ataques EE.UU. a Cuba, indicando posibles interrupciones en el suministro regional que podrían impactar precios.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": null,
+        "resumen_es": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the country's third-largest field after Búzios and Tupi, reached 804,600 barrels a day on Monday, the state oil company said, exceeding its design capacity of 770,000. Output averaged 543,500 barrels a day in October, when two of its platforms had scheduled shutdowns. That was the main reason national prod",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
-        "id": 7,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-        "titulo": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-        "titulo_es": "Analistas cuestionan la amenaza de Cuba al petróleo y GNL de EE.UU.",
+        "id": 12,
+        "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+        "titulo": "US Petroleum Inventories See Major Growth As Year Ends",
+        "titulo_es": null,
         "medio": "OilPrice.com",
-        "publicado_at": "2026-12-29T16:00:00-06:00",
-        "categoria": "geopolitica",
+        "publicado_at": "2026-12-30T09:56:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Expertos dudan del riesgo que Cuba represente para exportaciones de petróleo y GNL de EE.UU., con escaso efecto inmediato en los precios guatemaltecos.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": null,
+        "resumen_es": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The increase brings commercial stockpiles to 428.3 million barrels, according to government data, which is 1% above the five-year average for this time of year. The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inventories had",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
-        "titulo": "ANALYSIS: The Year Ukraine’s ‘Long-Range Sanctions’ Changed the War - Kyiv Post",
-        "titulo_es": "Análisis: sanciones de largo alcance de Ucrania cambian la guerra",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-29T06:14:08-06:00",
-        "categoria": "geopolitica",
+        "id": 13,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+        "titulo": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-30T09:30:00-06:00",
+        "categoria": null,
         "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Análisis de sanciones de Ucrania que alteraron la guerra, con posibles repercusiones limitadas en los mercados de energía globales.",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "relevancia": null,
+        "resumen_es": "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview. Nigerian oil production hit its highest daily level this year at 1.91 million bpd on May 4, “showing the sector’s potential to hit its target of 2mbpd by 2027,” the regulator said in a statement. Oil and condensate production inched up by 1% in the",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
+      },
+      {
+        "id": 14,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+        "titulo": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-30T07:30:00-06:00",
+        "categoria": null,
+        "pais": null,
+        "relevancia": null,
+        "resumen_es": "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, fell by 0.35% on Wednesday morning Amsterdam time, falling below $68 (64 euros) per megawatt-hour (MWh) for the first time since Augus",
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       },
       {
         "id": 23,
@@ -5271,25 +5283,12 @@
         "pais": null,
         "relevancia": null,
         "resumen_es": "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said. One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today. The tankers, which were “smuggling oil via unauthorized, fabricated routes south of the Strait of Ho",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
-      },
-      {
-        "id": 24,
-        "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
-        "titulo": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
-        "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T01:15:00-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter. The move, according to the report, aims to reduce dollar draws from the central bank’s reserves, but it will spur more demand for the U.S. currency on the open market, challenging a recent recovery in the Indian rupee. India’s foreign exchange reserves are still at a comfortabl",
-        "fetched_at": "2026-12-30T04:54:22-06:00"
+        "fetched_at": "2026-12-30T11:54:13-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 13,
-      "total_hoy": 30,
+      "titulos_es_hoy": 10,
+      "total_hoy": 27,
       "error": null
     }
   }
