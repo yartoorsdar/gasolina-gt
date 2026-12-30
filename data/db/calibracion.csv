@@ -102,5 +102,5 @@ fecha,producto,modalidad,ref_precio,ref_fuente,ref_previo,n_votos,n_coincide,n_o
 2026-12-24,regular,autoservicio,,,43.29,1,0,1,0,0,0,0,25.89,0.0,1.0,,0.0,,,sin,0,,16:23,
 2026-12-25,superior,autoservicio,,,45.29,1,0,1,0,0,0,0,28.79,0.0,1.0,,0.0,,,sin,0,,19:57,
 2026-12-29,diésel,autoservicio,,,49.4,1,1,0,0,0,0,0,,,,,1.0,,,sin,0,,08:55,
-2026-12-29,regular,autoservicio,,,43.29,1,1,0,0,0,0,0,,,,,1.0,,,sin,0,,08:55,
-2026-12-29,superior,autoservicio,,,45.29,1,1,0,0,0,0,0,,,,,1.0,,,sin,0,,08:55,
+2026-12-29,regular,autoservicio,,,43.29,2,1,1,0,0,0,0,26.78,0.0,1.0,,0.5,,,sin,0,,08:55,
+2026-12-29,superior,autoservicio,,,45.29,2,1,1,0,0,0,0,28.79,0.0,1.0,,0.5,,,sin,0,,08:55,
