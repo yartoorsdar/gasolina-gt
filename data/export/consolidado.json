@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2026-12-31T11:53:56-06:00",
+  "actualizado_at": "2027-01-01T04:54:19-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-30",
   "productos": {
@@ -13,14 +13,10 @@
         "fecha": "2026-12-30",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-31T11:52:57-06:00",
+        "fetched_at": "2027-01-01T04:53:29-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-31",
-          "precio": 26.3
-        },
         {
           "fecha": "2026-01-01",
           "precio": 26.3
@@ -1119,7 +1115,7 @@
             "fecha": "2026-12-30",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1195,7 +1191,7 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -1220,10 +1216,6 @@
           },
           "historial": [
             {
-              "fecha": "2026-12-01",
-              "precio": 27.09
-            },
-            {
               "fecha": "2026-12-02",
               "precio": 27.09
             }
@@ -1240,14 +1232,10 @@
         "fecha": "2026-12-30",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-31T11:52:57-06:00",
+        "fetched_at": "2027-01-01T04:53:29-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-31",
-          "precio": 27.3
-        },
         {
           "fecha": "2026-01-01",
           "precio": 27.3
@@ -2354,7 +2342,7 @@
             "fecha": "2026-12-30",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2430,7 +2418,7 @@
             "fecha": "2026-12-30",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -2466,10 +2454,6 @@
           },
           "historial": [
             {
-              "fecha": "2026-12-01",
-              "precio": 29.76
-            },
-            {
               "fecha": "2026-12-02",
               "precio": 29.76
             },
@@ -2502,14 +2486,10 @@
         "fecha": "2026-12-30",
         "precio": 32.99,
         "fuente": "Consejo",
-        "fetched_at": "2026-12-31T11:52:57-06:00",
+        "fetched_at": "2027-01-01T04:53:29-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2025-12-31",
-          "precio": 24.92
-        },
         {
           "fecha": "2026-01-01",
           "precio": 24.92
@@ -3612,7 +3592,7 @@
             "fecha": "2026-12-30",
             "precio": 32.99,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3692,7 +3672,7 @@
             "fecha": "2026-12-30",
             "precio": 34.19,
             "fuente": "Consejo",
-            "fetched_at": "2026-12-31T11:52:57-06:00",
+            "fetched_at": "2027-01-01T04:53:29-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
@@ -3757,17 +3737,13 @@
       "unidad": "USD/barril",
       "orden": 4,
       "actual": {
-        "fecha": "2026-12-31",
-        "precio": 80.94,
+        "fecha": "2027-01-01",
+        "precio": 80.64,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2026-12-31T11:53:25-06:00",
+        "fetched_at": "2027-01-01T04:53:49-06:00",
         "incluye_impuestos": null
       },
       "historial": [
-        {
-          "fecha": "2025-12-31",
-          "precio": 57.89
-        },
         {
           "fecha": "2026-01-01",
           "precio": 57.43
@@ -4835,6 +4811,10 @@
         {
           "fecha": "2026-12-31",
           "precio": 80.94
+        },
+        {
+          "fecha": "2027-01-01",
+          "precio": 80.64
         }
       ],
       "mensual": [],
@@ -4859,24 +4839,27 @@
           "dias": 267,
           "meses": null,
           "fuente": "diario"
+        },
+        {
+          "anio": 2027,
+          "promedio": 80.64,
+          "dias": 1,
+          "meses": null,
+          "fuente": "diario"
         }
       ],
       "modalidades": {
         "spot": {
           "nombre": "Spot",
           "actual": {
-            "fecha": "2026-12-31",
-            "precio": 80.94,
+            "fecha": "2027-01-01",
+            "precio": 80.64,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2026-12-31T11:53:25-06:00",
+            "fetched_at": "2027-01-01T04:53:49-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
           "historial": [
-            {
-              "fecha": "2026-12-01",
-              "precio": 86.15
-            },
             {
               "fecha": "2026-12-02",
               "precio": 86.57
@@ -4964,6 +4947,10 @@
             {
               "fecha": "2026-12-31",
               "precio": 80.94
+            },
+            {
+              "fecha": "2027-01-01",
+              "precio": 80.64
             }
           ]
         }
@@ -5060,46 +5047,20 @@
     ]
   },
   "noticias": {
-    "total": 30,
+    "total": 29,
     "top": [
       {
         "id": 6,
         "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
         "titulo": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-        "titulo_es": "Precios del crudo suben 5.7% por posibles nuevos ataques de EE. UU. a Irán",
+        "titulo_es": "Precios del petróleo suben 5.7% por posibles nuevos ataques de EE.UU. a Irán",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-31T03:28:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "Los precios del crudo subieron 5.7% tras rumores de que EE. UU. podría lanzar nuevos ataques a Irán, lo que podría encarecer las importaciones de combustible de Guatemala.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 2,
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
-        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
-        "titulo_es": "Gasolina y diésel en Guatemala reciben rebajas de hasta Q17.27 por galón",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-19T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "El gobierno eximió impuestos a gasolina y diésel, generando rebajas de hasta Q17.27 por galón, reduciendo significativamente el costo para los guatemaltecos.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 5,
-        "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
-        "titulo": "Oil’s War Premium Returns With a Vengeance",
-        "titulo_es": "Regresa la prima de guerra al petróleo tras ataques en el estrecho de Hormuz",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-31T05:12:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Los traders añaden una prima de guerra al crudo tras ataques en el estrecho de Hormuz y tensiones en Oriente Medio, elevando los precios internacionales que Guatemala importa.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "Los precios del petróleo subieron 5.7% tras rumores de nuevos ataques de EE.UU. a Irán, lo que incrementará el costo de importación de gasolina y diésel para Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 1,
@@ -5110,48 +5071,87 @@
         "publicado_at": "2026-12-20T08:05:19-06:00",
         "categoria": "precios",
         "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Se publican los últimos precios de la gasolina en Guatemala, información clave para monitorear la evolución del costo del combustible.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "relevancia": 5,
+        "resumen_es": "Se reportan los últimos precios de la gasolina en Guatemala, indicando la tendencia del costo interno del combustible.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG5FbUw0eUxkaEEtZDgxaUhPeXhwXzI0aW11aDJ0am5JY19IVnF6Qlc5bzRaWDlseVQwNTI3UGliNmJwUmpGR1NTMDgwUHZiSUMzM1c4V1JKNUNhTGdYS0xnYk1UWW9EQVBBQ3dHaTBESmR6WVk0QzBmaGhJY09mellhYnU2NUxOejVjcmxJVndMd1R0RDBCYWo5cmY4c3NMUThXM1RXV05zcTBGT2lRT0p2Z3l6REVMZUdNdFVIZDFhRnAzODJkbjF3?oc=5",
-        "titulo": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "titulo_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
+        "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
+        "titulo_es": "Gasolinas y diésel bajan hasta Q17.27 por galón tras exonerar impuestos",
         "medio": "Google News ES",
-        "publicado_at": "2026-12-17T10:05:25-06:00",
-        "categoria": "otro",
+        "publicado_at": "2026-12-19T02:00:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Gasolinas y diésel bajan hasta Q17.27 por galón tras la exoneración de impuestos, reduciendo el costo para los consumidores guatemaltecos.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 5,
+        "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
+        "titulo": "Oil’s War Premium Returns With a Vengeance",
+        "titulo_es": "Vuelve la prima de guerra al crudo por tensiones en Hormuz y ataques hutíes",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-31T05:12:00-06:00",
+        "categoria": "precios",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio Prensa Libre",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "Los traders añaden una prima de guerra al crudo por tensiones en el estrecho de Hormuz y ataques hutíes, elevando los precios internacionales que impactan el costo de importación de combustibles en Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 3,
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
         "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar - Prensa Libre",
-        "titulo_es": "Diésel a Q32.99 en Guatemala, pero conflicto en Oriente Medio podría afectar",
+        "titulo_es": "Diésel a Q32.99 en Guatemala, pero conflicto en Oriente Medio podría impactar",
         "medio": "Google News ES",
         "publicado_at": "2026-12-17T02:00:00-06:00",
-        "categoria": "geopolitica",
+        "categoria": "precios",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "El diésel se vende a Q32.99, pero el conflicto en Oriente Medio podría elevar los precios internacionales y repercutir en Guatemala.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "El diésel se cotiza a Q32.99; el conflicto en Oriente Medio podría elevar los precios internacionales y presionar al alza los costos en Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 11,
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1FZV1AzNllKdUNTaTBKUEpPRjM1X1hqS2dOWnBWZGZmS0cxbVA0Y0FhWkxxXzl3b1VmN0RnWUFPUTlPUGNGUi1QOFU4emNVd08zSi1BWV9FMnBiRTFPdTNScmVXa0Z4ZThBY3diTjNNc3EyUE56d1lJTlFYZ2hRalV1eldCU3B3NVNpa2lxSFBndTJhUzY5SlFxVV82bExMVUZJVzloZTlWbUZPV1ZqSnBoWS1OUmlLaVNLVTZRcw?oc=5",
+        "titulo": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
+        "titulo_es": "El petróleo se mantiene bajo $100 pese a dos guerras gracias a plan contra Hormuz",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-31T14:30:09-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "A pesar de dos conflictos, el petróleo se mantuvo bajo $100 gracias a un plan de $240 bn para reducir la dependencia del estrecho de Hormuz, ayudando a contener los precios que paga Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 4,
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzgtSGp4Y204ZUE3Yk8ycDBvdUh3YTl4aVMxVVFNamFqalQtRWdubkhNR2h3RVdxRHlfSTV6Qnhvc3oyYm9BWFVpRWI3b19LcDBIT1BfZUpuUmdKMmhkRVFMNFBsZmhfTGlpZ1NlMmhmaTZfM0RTVFA3aW11T3o4SzBuZExCczNNenRMWVVHOUlLalFTQ3E4clFtNHZTWG5NOG96MWRYU3lJU3ZUTW9KdTRlaGg?oc=5",
+        "titulo": "Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport",
+        "titulo_es": "Irán advierte estar listo para la guerra mientras EE.UU. considera nuevos ataques",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-31T11:51:00-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "Irán declara estar listo para la guerra mientras EE.UU. considera nuevos ataques, lo que podría interrumpir el suministro de crudo y afectar los precios internacionales que paga Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 7,
         "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
         "titulo": "China’s Diesel Exports Set for 40% Jump in January",
-        "titulo_es": "Exportaciones de diésel de China podrían crecer 40% en enero",
+        "titulo_es": "China planea aumentar exportaciones de diésel un 40% en enero",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-30T14:00:00-06:00",
         "categoria": "oferta",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "China planea incrementar sus exportaciones de diésel en un 40% en enero, lo que podría aliviar la oferta mundial y moderar los precios que paga Guatemala.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "China planea aumentar sus exportaciones de diésel un 40% en enero, lo que podría aliviar la oferta mundial y moderar los precios que paga Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 8,
@@ -5163,73 +5163,73 @@
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Los ataques estadounidenses a Cuba ponen en riesgo las exportaciones de petróleo y gas de EE. UU., generando incertidumbre en los mercados que afecta indirectamente los precios de importación de Guatemala.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "Los ataques a Cuba ponen en riesgo las exportaciones de petróleo y gas de EE.UU., lo que podría reducir la disponibilidad global y presionar al alza los precios de los combustibles importados por Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
-        "id": 9,
+        "id": 10,
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLU5kSFJ6azJELTFPdzNkcmdzak9BeXVVdzNxOVFsRE8xVWh5b3U3VzhmVXY5M18ySnFUX1NYSlJCM3UtWUpDMjJ5b3lJY3BaRWtsRUI3bzY1MWlpdWN0ZXU3ZXrSAXBBVV95cUxQOUZJYkxRcWVyQ21XX1dfVXQ0MUJuYWRmZjY0SVQ1TVI4eFFnVDdOSXJBZ3d0V3JsSlpUeGpfekJjSS1vWG5PSWk4VVZTSDVzQXBqeU5TU3JRU2ZZcTRLVVRkbTBvSXFrZ0dJLXV6bnFY?oc=5",
         "titulo": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos - Українська правда",
-        "titulo_es": "Drones atacan la refinería Ilsky en Rusia, dañando infraestructura petrolera",
+        "titulo_es": "Drones atacan la refinería Ilsky en Rusia, reduciendo producción de crudo",
         "medio": "Google News EN",
         "publicado_at": "2026-12-18T02:00:00-06:00",
         "categoria": "infraestructura",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "Drones bombardearon la refinería Ilsky en Rusia, reduciendo su capacidad de producción y pudiendo limitar la oferta global de crudo, impactando los precios de importación guatemaltecos.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 4,
-        "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
-        "titulo": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
-        "titulo_es": "Rusia ataca la red eléctrica de Ucrania horas antes del alto el fuego",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T09:00:00-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 2,
-        "resumen_es": "Rusia lanzó ataques contra la red eléctrica de Ucrania, incrementando la tensión geopolítica en Europa y pudiendo influir en los precios del crudo.",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 25,
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMlowZlRRNWJLbDN2UUptQkFpYzBCZWxIZjJGenRvYjFPNHRsazRWeU5FRVhFQ2h3aTNoNDNCV1Fta1k2VV91c1dxemM2aVVsNmNwTEFCbWZGQ2NxeDJ2MldSZFFtZC1sTmpTT1lpR1VpRTJjV0VoNTRSb3UxLU53WFV3?oc=5",
-        "titulo": "Precios del petróleo hoy 31 de diciembre de 2026 - EL CEO",
-        "titulo_es": null,
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-31T08:32:25-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Precios del petróleo hoy 31 de diciembre de 2026 EL CEO",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 26,
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9QaF9tTi10aDF5QUFqWFJFTWE4SjB1YUpjemFfNFlxRC0wQ2gzMWF5bmVOSG81Z29peExCRFoxNENrczFRaWtPRDg3YzFuX3FjeWc?oc=5",
-        "titulo": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar - Iran International",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-31T06:20:30-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Pezeshkian says oil sales halted, rial falls past 3 million to dollar Iran International",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "Un ataque con drones dañó la refinería Ilsky en Rusia, reduciendo la producción de crudo y pudiendo elevar los precios internacionales que Guatemala importa.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 12,
         "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
         "titulo": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-        "titulo_es": null,
+        "titulo_es": "Nuevas sanciones europeas a Rusia revelan temores de seguridad energética",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-31T04:36:51-06:00",
+        "categoria": "diplomacia",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "Las nuevas sanciones europeas a Rusia reflejan temores de seguridad energética, lo que podría limitar el suministro ruso y afectar los precios globales, aunque el impacto directo en Guatemala es moderado.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CdXZfbktwSXdhaThobXJwV2FvdjIzLThvdTVIZjN1eVhxcmhtZ29KT1A3UVE3UmNxaUJxazg1V1AySkRPTGtaR0hKZXJKTC1EMGhWNE1CcWRlQTV0RngxaUlTd21BOThOdDEtb3llWVBuZ21O?oc=5",
+        "titulo": "Middle East War Fuels Korea's Inflation to Three-Year High - Businesskorea",
+        "titulo_es": "Guerra en Oriente Medio impulsa inflación en Corea, elevando precios del petróleo",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-30T21:38:56-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "La guerra en Oriente Medio impulsa la inflación en Corea, evidenciando cómo los conflictos elevan los precios del petróleo, con repercusión indirecta en los costos de importación de Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 9,
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
+        "titulo": "ANALYSIS: The Year Ukraine’s ‘Long-Range Sanctions’ Changed the War - Kyiv Post",
+        "titulo_es": "Análisis: sanciones de Ucrania cambian la guerra y sus efectos energéticos",
+        "medio": "Google News EN",
+        "publicado_at": "2026-12-29T06:14:08-06:00",
+        "categoria": "diplomacia",
+        "pais": null,
+        "relevancia": 2,
+        "resumen_es": "El análisis muestra cómo las sanciones de Ucrania alteraron la guerra, con posibles efectos indirectos en los mercados energéticos, pero impacto limitado para Guatemala.",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
+      },
+      {
+        "id": 26,
+        "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+        "titulo": "Libya’s Oil Revival Faces a Crisis of Confidence",
+        "titulo_es": null,
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-31T18:00:00-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "Two key elements form the core view of the leadership of the ‘Five Eyes’ security collective (U.S., Great Britain, Canada, Australia and New Zealand) and the European Union (EU) of 27 member states regarding Russia. First, that the weak collective security response to Russia’s invasion of the independent European sovereign country Georgia in 2008 and to its subsequent first invasion of the independent European sovereign country Ukraine (and forced annexation of Crimea) in 2014 was effectively in",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "resumen_es": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025, the first one in 17 years), was a qualified success. Dozens of eligible companies sat out the auction and only 5 of the 20 blocks on offer found takers in the Sirte Basin. Yet the state-owned National Oil Corporation (NOC) has since signed production-sharing agreements covering",
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       },
       {
         "id": 27,
@@ -5242,25 +5242,12 @@
         "pais": null,
         "relevancia": null,
         "resumen_es": "The number of active drilling rigs for oil and gas in the United States remained the same during the latest reporting period, according to data that Baker Hughes published Wednesday in its final report of the year. The total rig count in the US held at 614, though it is up 68 from this same time last year. The year’s gain of about 12% breaks a three-year losing streak. The count fell 7% in 2025, 5% in 2024, and 20% in 2023, according to Reuters. The number of active oil rigs stayed at 477 durin",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
-      },
-      {
-        "id": 13,
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CdXZfbktwSXdhaThobXJwV2FvdjIzLThvdTVIZjN1eVhxcmhtZ29KT1A3UVE3UmNxaUJxazg1V1AySkRPTGtaR0hKZXJKTC1EMGhWNE1CcWRlQTV0RngxaUlTd21BOThOdDEtb3llWVBuZ21O?oc=5",
-        "titulo": "Middle East War Fuels Korea's Inflation to Three-Year High - Businesskorea",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-30T21:38:56-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "Middle East War Fuels Korea's Inflation to Three-Year High Businesskorea",
-        "fetched_at": "2026-12-31T11:53:56-06:00"
+        "fetched_at": "2027-01-01T04:54:19-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 10,
-      "total_hoy": 30,
+      "titulos_es_hoy": 13,
+      "total_hoy": 29,
       "error": null
     }
   }
