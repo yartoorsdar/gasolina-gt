@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "actualizado_at": "2027-01-01T11:53:49-06:00",
+  "actualizado_at": "2027-01-02T04:54:27-06:00",
   "precios_actualizados": true,
   "max_fecha_precios": "2026-12-30",
   "productos": {
@@ -13,14 +13,10 @@
         "fecha": "2026-12-30",
         "precio": 25.99,
         "fuente": "Consejo",
-        "fetched_at": "2027-01-01T11:53:03-06:00",
+        "fetched_at": "2027-01-02T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2026-01-01",
-          "precio": 26.3
-        },
         {
           "fecha": "2026-01-02",
           "precio": 26.3
@@ -1115,34 +1111,30 @@
             "fecha": "2026-12-30",
             "precio": 25.99,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
-            "precio": 25.99,
-            "confianza": "media",
+            "fecha": "2027-01-01",
+            "precio": 25.97,
+            "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.647,
-                "precio": 25.99,
+                "peso": 0.53,
+                "precio": 25.97,
                 "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 25.99
-            },
             {
               "fecha": "2026-12-05",
               "precio": 25.99
@@ -1191,35 +1183,30 @@
             "fecha": "2026-12-02",
             "precio": 27.09,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
-            "precio": 27.09,
+            "fecha": "2027-01-01",
+            "precio": 27.03,
             "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.647,
-                "precio": 27.09,
+                "peso": 0.53,
+                "precio": 27.03,
                 "superado": false,
                 "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
-          "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 27.09
-            }
-          ]
+          "historial": []
         }
       }
     },
@@ -1232,14 +1219,10 @@
         "fecha": "2026-12-30",
         "precio": 28.49,
         "fuente": "Consejo",
-        "fetched_at": "2027-01-01T11:53:03-06:00",
+        "fetched_at": "2027-01-02T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2026-01-01",
-          "precio": 27.3
-        },
         {
           "fecha": "2026-01-02",
           "precio": 27.3
@@ -2342,34 +2325,30 @@
             "fecha": "2026-12-30",
             "precio": 28.49,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
-            "precio": 28.49,
-            "confianza": "media",
+            "fecha": "2027-01-01",
+            "precio": 28.48,
+            "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.647,
-                "precio": 28.49,
+                "peso": 0.53,
+                "precio": 28.48,
                 "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 28.49
-            },
             {
               "fecha": "2026-12-05",
               "precio": 28.49
@@ -2418,45 +2397,30 @@
             "fecha": "2026-12-30",
             "precio": 29.59,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
-            "precio": 29.59,
-            "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "fecha": "2027-01-01",
+            "precio": 29.53,
+            "confianza": "baja",
+            "n_coinciden": 1,
+            "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-28",
-                "medio": "globalpetrolprices.com",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.721,
+                "peso": 0.53,
                 "precio": 29.53,
                 "superado": false,
                 "tipo": "monitoreado",
-                "url": "https://globalpetrolprices.com/Guatemala/"
-              },
-              {
-                "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
-                "modalidad_inferida": false,
-                "peso": 0.647,
-                "precio": 29.59,
-                "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 29.76
-            },
             {
               "fecha": "2026-12-11",
               "precio": 29.59
@@ -2486,14 +2450,10 @@
         "fecha": "2026-12-30",
         "precio": 32.99,
         "fuente": "Consejo",
-        "fetched_at": "2027-01-01T11:53:03-06:00",
+        "fetched_at": "2027-01-02T04:53:36-06:00",
         "incluye_impuestos": false
       },
       "historial": [
-        {
-          "fecha": "2026-01-01",
-          "precio": 24.92
-        },
         {
           "fecha": "2026-01-02",
           "precio": 24.92
@@ -3592,34 +3552,30 @@
             "fecha": "2026-12-30",
             "precio": 32.99,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
+            "fecha": "2027-01-01",
             "precio": 32.99,
-            "confianza": "media",
+            "confianza": "baja",
             "n_coinciden": 1,
             "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.647,
+                "peso": 0.53,
                 "precio": 32.99,
                 "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "tipo": "referencia",
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
           "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 35.99
-            },
             {
               "fecha": "2026-12-05",
               "precio": 35.39
@@ -3672,37 +3628,26 @@
             "fecha": "2026-12-30",
             "precio": 34.19,
             "fuente": "Consejo",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": false
           },
           "consenso": {
-            "fecha": "2026-12-30",
-            "precio": 34.19,
-            "confianza": "media",
-            "n_coinciden": 2,
-            "n_fuentes": 2,
+            "fecha": "2027-01-01",
+            "precio": 34.02,
+            "confianza": "baja",
+            "n_coinciden": 1,
+            "n_fuentes": 1,
             "fuentes": [
               {
                 "coincide": true,
-                "fecha": "2026-12-28",
-                "medio": "globalpetrolprices.com",
+                "fecha": "2027-01-01",
+                "medio": "prensalibre.com",
                 "modalidad_inferida": false,
-                "peso": 0.721,
+                "peso": 0.53,
                 "precio": 34.02,
                 "superado": false,
                 "tipo": "monitoreado",
-                "url": "https://globalpetrolprices.com/Guatemala/"
-              },
-              {
-                "coincide": true,
-                "fecha": "2026-12-30",
-                "medio": "publinews.gt",
-                "modalidad_inferida": false,
-                "peso": 0.647,
-                "precio": 34.19,
-                "superado": false,
-                "tipo": "monitoreado",
-                "url": "https://www.publinews.gt/noticias/2026/09/28/asi-amanecieron-los-precios-de-la-gasolina-este-lunes-en-guatemala/"
+                "url": "https://www.prensalibre.com/economia/precio-de-las-gasolinas-y-el-diesel-en-guatemala-asi-comienza-el-2027-y-cuanto-cuesta-llenar-el-tanque/"
               }
             ]
           },
@@ -3740,14 +3685,10 @@
         "fecha": "2027-01-01",
         "precio": 80.64,
         "fuente": "OilPriceAPI",
-        "fetched_at": "2027-01-01T11:53:03-06:00",
+        "fetched_at": "2027-01-02T04:53:36-06:00",
         "incluye_impuestos": null
       },
       "historial": [
-        {
-          "fecha": "2026-01-01",
-          "precio": 57.43
-        },
         {
           "fecha": "2026-01-02",
           "precio": 57.33
@@ -4855,15 +4796,11 @@
             "fecha": "2027-01-01",
             "precio": 80.64,
             "fuente": "OilPriceAPI",
-            "fetched_at": "2027-01-01T11:53:03-06:00",
+            "fetched_at": "2027-01-02T04:53:36-06:00",
             "incluye_impuestos": null
           },
           "consenso": null,
           "historial": [
-            {
-              "fecha": "2026-12-02",
-              "precio": 86.57
-            },
             {
               "fecha": "2026-12-03",
               "precio": 85.12
@@ -5025,8 +4962,8 @@
         "peso": 1.0
       }
     },
-    "observaciones_7d": 17,
-    "notas_leidas": 299,
+    "observaciones_7d": 23,
+    "notas_leidas": 300,
     "medios": [
       "agn.gt",
       "chapintv.com",
@@ -5047,207 +4984,207 @@
     ]
   },
   "noticias": {
-    "total": 24,
+    "total": 32,
     "top": [
       {
-        "id": 5,
+        "id": 4,
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRUlpN2VDd0doOXl4dG81VjI3RjN4emZ1bWI0NDZqTFlsUFRXQzdhNjF3NUFKVDF0Q1duUzZJYS0yaVdHSXVHZWt6cUxtY0dYMHJiNmx0dE91UGo0YlZHcnNDYUZGUUd1QVFYUjFsTzQtOTM5Zm9TREFVQ3ZBME4tT3Zkb3NaR1BHNVgzbDdMTGxHSExZZnFOWHBQX3IydHJqdFFEeTlOdTB2OVJ2d1RtWVdnUTdPYjN3VkRz?oc=5",
+        "titulo": "Oil Prices Set to Rise After Renewed U.S.-Israeli Strikes on Iran - ClashReport",
+        "titulo_es": "Los precios del petróleo suben tras nuevos ataques EE. UU‑Israel a Irán",
+        "medio": "Google News EN",
+        "publicado_at": "2027-01-02T03:43:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Los precios del crudo aumentan tras nuevos ataques EE. UU‑Israel a Irán, elevando el costo de importación de combustible para Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 12,
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBndHllOGphT2daNTZlcTg5VnlDcUlSVVVQalNpVVh6MHJNc1FTalpjcEpYVlNPQUZFbnlDamYyZ0ZrRGpVb1BmODd6alhvN0tYRUQwSU52Um5zWjlm0gFiQVVfeXFMUEhsSjVGMFRoc2ptNWtEMmtyNWN5NFZNNFp3dmhlQ3Z6Tm5odlN0MjM2R1BzMTZiajZtSTFRaXpUTEMyWmRpTWZULTRKSWN1eGpCWmh0ejI5WG9GQXdMMHdNd3c?oc=5",
+        "titulo": "Por qué Trump vuelve a ordenar un ataque contra Irán y por qué ahora, días después del ataque contra Cuba - BBC",
+        "titulo_es": "EE. UU. planea nuevo ataque a Irán tras ofensiva contra Cuba",
+        "medio": "Google News ES",
+        "publicado_at": "2027-01-02T03:10:44-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "EE. UU. considera nuevos ataques a Irán tras el reciente ataque a Cuba, incrementando la tensión geopolítica y presionando al alza los precios del petróleo para Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 13,
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VVkVqUHVLYXVsZmtESllDLU80MlRuOGxHelR2RkdxRlVIZDNTZTZBem84dFc2d0xKMlRPZWw3NlhIWkdGTGNjNHh3RU1iNUJpakFHNUYzZDJXNzhsT1JDWGFsWkllSUxwNDFSWlhfWFk4aWZxUUFVM0l1R1ZRS0k?oc=5",
+        "titulo": "Iran Has Upended How Oil Is Shipped With Attacks on Tankers - The New York Times",
+        "titulo_es": "Irán perturba el transporte de petróleo con ataques a buques",
+        "medio": "Google News EN",
+        "publicado_at": "2027-01-01T23:00:05-06:00",
+        "categoria": "infraestructura",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Irán intensifica ataques a buques petroleros, alterando rutas de transporte y elevando riesgos y costos del crudo importado por Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 1,
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORjczNF8xeU1zV2pBWGhINTNhYkhGQm5tWWZnNmJpemNORXRCejZPbEJHcGJ0ZTA1UmFQeFk0dThud296MlZXbndmLUtuR0ZoNDhjYTdUOUFxejJzd1dCUzhYT1BjR0lnVVdkbmN1RG5KbEl3X0szZ2tYZUU1Y25nbkNsaFh4QmhTTWdGbXNQa2JvWl9FVmY5aUFTV3lBZnFBYy1BSjQtc2dMMmtkbkgyNk92UzZCQlQxaENKWDNzRVh4bU5JTVlVLXo3S1MzVVF0X0c3cFB6SQ?oc=5",
+        "titulo": "Precio de las gasolinas y el diésel en Guatemala: así comienza el 2027 y cuánto cuesta llenar el tanque - Prensa Libre",
+        "titulo_es": "Precio de gasolina y diésel en Guatemala al iniciar 2027 y costo por llenar el tanque",
+        "medio": "Google News ES",
+        "publicado_at": "2027-01-01T17:00:00-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Los precios de gasolina y diésel en Guatemala inician 2027, indicando el costo por llenar el tanque; impacta directamente el gasto de los consumidores guatemaltecos.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 14,
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORVZ3MFkyQ1BITm03SC1SV2NncjJidUtyOHdSc3ZPVmdpNW1IdFFjZml5LUl6WGJqY0FBX2xyNlY3MzdrTzNlZ2NqRC1YMzZHYXppaE5qa3l6akxkNW1ZS2dERjNjYk84ZE0xd2thazlvelh6c1NETG4weE5jaVVyY2twOHFRS2x0R0E4aA?oc=5",
+        "titulo": "Petróleo Texas se dispara 5.9 % ante posibles ataques EU a Irán - AlMomento.net",
+        "titulo_es": "El petróleo de Texas sube 5,9 % por posibles ataques de la UE a Irán",
+        "medio": "Google News ES",
+        "publicado_at": "2027-01-01T12:00:30-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "El crudo de Texas sube 5,9 % ante la amenaza de ataques de la UE a Irán, lo que puede traducirse en mayores precios de combustible para Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 2,
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFpWNFl2WV9oSFByYV96ZXlBZ0JubEt1OGlxYlFsS2N4TmZkbjdUQXNkOWN4Mm0xRnlhNHFpODBKdm83N2JBXzFGT1dYUndnUC1OajAyTXJJTHZCU2ZmRnlYckFTdXVwZVRicFJwQmZIbUltdmtyWmh5OVAtY0stQQ?oc=5",
+        "titulo": "ÚLTIMAS NOTICIAS DE PRECIO DE LA GASOLINA EN GUATEMALA - Prensa Libre",
+        "titulo_es": "Últimas noticias de precios de gasolina en Guatemala",
+        "medio": "Google News ES",
+        "publicado_at": "2027-01-01T11:54:05-06:00",
+        "categoria": "precios",
+        "pais": null,
+        "relevancia": 5,
+        "resumen_es": "Actualizaciones recientes de precios de gasolina en Guatemala, relevante para consumidores y presupuesto nacional.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 7,
         "url": "https://oilprice.com/Energy/Oil-Prices/Oils-War-Premium-Returns-With-a-Vengeance.html",
         "titulo": "Oil’s War Premium Returns With a Vengeance",
-        "titulo_es": "Vuelve la prima de guerra al petróleo, impulsando precios internacionales",
+        "titulo_es": "Vuelve la prima de guerra al petróleo tras ataques a Cuba y tensiones en Hormuz",
         "medio": "OilPrice.com",
         "publicado_at": "2026-12-31T05:12:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "Los traders añaden una prima de guerra al crudo tras ataques a Cuba y tensiones en el estrecho de Hormuz, elevando los precios internacionales que paga Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Los traders añaden una prima de guerra al crudo tras ataques a Cuba y tensiones en el estrecho de Hormuz, encareciendo la importación de combustible a Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 2,
+        "id": 3,
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdTNCNHFXN3cwWVpveUF5UktMMnBBRklhWS1qY1FhbUVQWnMyaDZTakdRS05KdzJ2QVE0ZWZ6V3E0Z3N0QU41NDQ4ZjY3VXFDYkpubFZnRDR2SzZpZmp4OEpZY1R1ckFPdkhla3pCOW9aRUgyalhYa01IS3V5ZEtjTzNaYjZxaEp0RWMteG5fQjVMUDhNMmpYUE9OWENCLWl1eDBGZ2hRZzItVzJQbGk5bjNlUEUwR1YtdWJjNlhYc3ItZE0yZXd3R282VlR6TmVLbDh2N3Blam5FWTBRZXc?oc=5",
         "titulo": "Gasolinas y diésel en Guatemala acumulan rebajas de hasta Q17.27 por galón tras la exoneración de impuestos - Prensa Libre",
-        "titulo_es": "Gasolinas y diésel bajan hasta Q17.27 por exoneración de impuestos",
+        "titulo_es": "Rebajas de hasta Q17.27 en gasolina y diésel tras exoneración de impuestos",
         "medio": "Google News ES",
         "publicado_at": "2026-12-19T02:00:00-06:00",
         "categoria": "precios",
         "pais": null,
         "relevancia": 5,
-        "resumen_es": "El gobierno exoneró impuestos a la gasolina y diésel, bajando los precios hasta Q17.27 por galón, lo que reduce costos para los guatemaltecos y puede elevar la demanda.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Gasolina y diésel reciben rebajas de hasta Q17.27 por galón tras exoneración de impuestos, reduciendo costos para importadores y consumidores.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 10,
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNeG5FbUw0eUxkaEEtZDgxaUhPeXhwXzI0aW11aDJ0am5JY19IVnF6Qlc5bzRaWDlseVQwNTI3UGliNmJwUmpGR1NTMDgwUHZiSUMzM1c4V1JKNUNhTGdYS0xnYk1UWW9EQVBBQ3dHaTBESmR6WVk0QzBmaGhJY09mellhYnU2NUxOejVjcmxJVndMd1R0RDBCYWo5cmY4c3NMUThXM1RXV05zcTBGT2lRT0p2Z3l6REVMZUdNdFVIZDFhRnAzODJkbjF3?oc=5",
-        "titulo": "Petróleo de Texas sube a US$81.13 por barril tras ataques a petroleros en Oriente Medio - Prensa Libre",
-        "titulo_es": "Petróleo de Texas sube a US$81.13 tras ataques a buques en Oriente Medio",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-17T10:05:25-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El crudo de Texas subió a US$81.13 por barril tras ataques a buques petroleros en Oriente Medio, incrementando los costos de importación de combustibles para Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 3,
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZlk1Q2t0Qjk0OFBJNDJjS3ctY2F4VWZoUG9Cc1NkdVl4WC1adl9pakRPSWp4ZlRCTUxja202Z3FIdldIMVFrbGFKSXo3bEF3UGFraHVIdVpVbFgyYjJiQUlNdjJOQko2RVpvMEFCVEVubms1VmVPUFVXSXNjMGQ0ejRIbldmeEVmclU0Sy1MWkVGWlBld0xRTi1WUUlxZDdjNERad3FpbldiMC1ZU0cyYk9tUWEyR2puY0hxT0JlbkhpV1cwTGJCcGxwemZfUEMxVnhtdGJuTl9xcEtQQnRseGlFUlBkS1ZyaUE?oc=5",
-        "titulo": "Precios de los combustibles en Guatemala: diésel se vende a Q32.99, pero conflicto en Oriente Medio podría afectar - Prensa Libre",
-        "titulo_es": "Diésel a Q32.99 en Guatemala, riesgo de alza por conflicto en Oriente Medio",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-17T02:00:00-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 5,
-        "resumen_es": "El diésel se cotiza en Q32.99, pero el conflicto en Oriente Medio amenaza elevar los precios internacionales, impactando el costo en Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 4,
+        "id": 6,
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZzgtSGp4Y204ZUE3Yk8ycDBvdUh3YTl4aVMxVVFNamFqalQtRWdubkhNR2h3RVdxRHlfSTV6Qnhvc3oyYm9BWFVpRWI3b19LcDBIT1BfZUpuUmdKMmhkRVFMNFBsZmhfTGlpZ1NlMmhmaTZfM0RTVFA3aW11T3o4SzBuZExCczNNenRMWVVHOUlLalFTQ3E4clFtNHZTWG5NOG96MWRYU3lJU3ZUTW9KdTRlaGg?oc=5",
         "titulo": "Iran Warns It Is ‘Ready for War’ as Trump Weighs New Major Strikes - ClashReport",
-        "titulo_es": "Irán advierte estar listo para la guerra ante posibles ataques de EE. UU.",
+        "titulo_es": "Irán advierte estar listo para la guerra ante posibles ataques de EE. UU.",
         "medio": "Google News EN",
         "publicado_at": "2026-12-31T11:51:00-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Irán declara estar listo para la guerra mientras EE. UU. considera nuevos ataques, aumentando la incertidumbre en el suministro de petróleo del Golfo y presionando precios.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Irán declara estar listo para la guerra mientras EE. UU. considera nuevos ataques, generando incertidumbre en los mercados petroleros y posibles alzas de precios en Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 7,
+        "id": 9,
+        "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+        "titulo": "China’s Diesel Exports Set for 40% Jump in January",
+        "titulo_es": "Exportaciones de diésel de China aumentarán 40 % en enero",
+        "medio": "OilPrice.com",
+        "publicado_at": "2026-12-30T14:00:00-06:00",
+        "categoria": "oferta",
+        "pais": null,
+        "relevancia": 4,
+        "resumen_es": "China planea incrementar sus exportaciones de diésel un 40 % en enero, lo que podría aliviar la oferta mundial y moderar precios para Guatemala, gran importador.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 10,
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMkNPS0lkd3cxTXgwaDNZdXd1MzQ3aXdXd3FSdTVKNVcyY2dtWWNGVXc1VXBXazFUTDFQbVpETHFWSjVjUTBBZTFmbG5iNFhWVG1Uc09yUm5FUEN1VGRFeW5oSlFFM2xqQ3RNaDRPam9Sc25BUUwxYjZFcXpoaWFnNFdfcmJRU2c?oc=5",
         "titulo": "Las exportaciones de petróleo y gas de EE. UU. se ven en riesgo tras los ataques a Cuba - The New York Times",
-        "titulo_es": "Ataques a Cuba amenazan exportaciones de petróleo y gas de EE. UU.",
+        "titulo_es": "Exportaciones de petróleo y gas de EE. UU. amenazadas tras ataques a Cuba",
         "medio": "Google News ES",
         "publicado_at": "2026-12-29T12:00:55-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Los recientes ataques a Cuba ponen en riesgo las exportaciones estadounidenses de petróleo y gas, reduciendo la oferta global y potencialmente elevando precios para Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Los ataques a Cuba ponen en riesgo las exportaciones de petróleo y gas de EE. UU., generando incertidumbre en el suministro global y posibles alzas de precios en Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 1,
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQmF2NTZ5YndfSVBOTjBCdVRseEx6R3VycC1sYTlNblJSM1d6TG1zVjFHUjYxR19fUjdxTERBX05GY1B0TjR5MnJHb051WEZlay1hajVTSEJPSzB6dVU4bDJIOFQtOGRjQTNjV0JLaVNPZ2FLcTFyVWQzUnRTLXVzag?oc=5",
-        "titulo": "ÚLTIMAS NOTICIAS DE PRECIO DE LA GASOLINA EN GUATEMALA - Prensa Libre",
-        "titulo_es": "Últimas noticias del precio de la gasolina en Guatemala",
-        "medio": "Google News ES",
-        "publicado_at": "2026-12-20T08:05:19-06:00",
-        "categoria": "precios",
-        "pais": null,
-        "relevancia": 4,
-        "resumen_es": "Se reportan los últimos precios de la gasolina en Guatemala, información clave para consumidores y para anticipar variaciones del mercado interno.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 9,
+        "id": 11,
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RLU5kSFJ6azJELTFPdzNkcmdzak9BeXVVdzNxOVFsRE8xVWh5b3U3VzhmVXY5M18ySnFUX1NYSlJCM3UtWUpDMjJ5b3lJY3BaRWtsRUI3bzY1MWlpdWN0ZXU3ZXrSAXBBVV95cUxQOUZJYkxRcWVyQ21XX1dfVXQ0MUJuYWRmZjY0SVQ1TVI4eFFnVDdOSXJBZ3d0V3JsSlpUeGpfekJjSS1vWG5PSWk4VVZTSDVzQXBqeU5TU3JRU2ZZcTRLVVRkbTBvSXFrZ0dJLXV6bnFY?oc=5",
         "titulo": "Drones attack Ilsky oil refinery in Russia's Krasnodar Krai – videos - Українська правда",
-        "titulo_es": "Drones atacan refinería Ilsky en Rusia, dañando su capacidad",
+        "titulo_es": "Drones atacan la refinería Ilsky en Rusia",
         "medio": "Google News EN",
         "publicado_at": "2026-12-18T02:00:00-06:00",
         "categoria": "infraestructura",
         "pais": null,
         "relevancia": 4,
-        "resumen_es": "Un ataque con drones dañó la refinería Ilsky en Rusia, reduciendo la capacidad de producción de crudo y pudiendo elevar los precios internacionales que paga Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Un ataque con drones daña la refinería Ilsky en Rusia, reduciendo la capacidad de producción de crudo y pudiendo impactar los precios del combustible importado por Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 11,
+        "id": 5,
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html",
+        "titulo": "Deadly Airstrikes Sweep Iraq as U.S. Embassy Comes Under Attack",
+        "titulo_es": "Intensas ofensivas aéreas en Irak aumentan la inestabilidad regional",
+        "medio": "OilPrice.com",
+        "publicado_at": "2027-01-02T03:42:39-06:00",
+        "categoria": "geopolitica",
+        "pais": null,
+        "relevancia": 3,
+        "resumen_es": "Intensas ofensivas aéreas en Irak entre EE. UU., Israel e Irán aumentan la inestabilidad regional, pudiendo afectar el suministro de petróleo y los precios en Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
+      },
+      {
+        "id": 15,
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR1FZV1AzNllKdUNTaTBKUEpPRjM1X1hqS2dOWnBWZGZmS0cxbVA0Y0FhWkxxXzl3b1VmN0RnWUFPUTlPUGNGUi1QOFU4emNVd08zSi1BWV9FMnBiRTFPdTNScmVXa0Z4ZThBY3diTjNNc3EyUE56d1lJTlFYZ2hRalV1eldCU3B3NVNpa2lxSFBndTJhUzY5SlFxVV82bExMVUZJVzloZTlWbUZPV1ZqSnBoWS1OUmlLaVNLVTZRcw?oc=5",
         "titulo": "How oil stayed below $100 despite two wars - The $240bn plan to reduce reliance on Hormuz - ProtoThema English",
-        "titulo_es": "Plan de $240 bn reduce dependencia de Hormuz y mantiene el petróleo bajo $100",
+        "titulo_es": "El petróleo se mantiene bajo $100 pese a dos guerras gracias a plan contra Hormuz",
         "medio": "Google News EN",
         "publicado_at": "2026-12-31T14:30:09-06:00",
         "categoria": "geopolitica",
         "pais": null,
         "relevancia": 3,
-        "resumen_es": "A pesar de dos conflictos, el petróleo se mantuvo bajo $100 gracias a un plan de $240 mil millones para reducir la dependencia del estrecho de Hormuz, lo que podría estabilizar precios para Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "A pesar de dos conflictos, el petróleo se mantuvo bajo $100 gracias a un plan de $240 bn para reducir dependencia del estrecho de Hormuz, estabilizando precios para Guatemala.",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       },
       {
-        "id": 12,
-        "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
-        "titulo": "Europe’s New Russia Sanctions Reveal a Deeper Security Fear",
-        "titulo_es": "Nuevas sanciones europeas a Rusia aumentan temores de seguridad",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-31T04:36:51-06:00",
-        "categoria": "diplomacia",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "La UE y aliados imponen nuevas sanciones a Rusia, aumentando la presión sobre sus exportaciones de energía y potencialmente encareciendo los combustibles importados por Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 6,
-        "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
-        "titulo": "China’s Diesel Exports Set for 40% Jump in January",
-        "titulo_es": "China incrementará exportaciones de diésel 40% en enero",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T14:00:00-06:00",
-        "categoria": "oferta",
-        "pais": null,
-        "relevancia": 3,
-        "resumen_es": "China planea aumentar sus exportaciones de diésel un 40% en enero, lo que podría incrementar la oferta mundial y aliviar presiones de precios para importadores guatemaltecos.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 13,
-        "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
-        "titulo": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
-        "titulo_es": "Planta ártica de LNG rusa reduce envíos antes de prohibición de la UE",
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-30T12:00:00-06:00",
-        "categoria": "oferta",
-        "pais": null,
-        "relevancia": 2,
-        "resumen_es": "La planta ártica de LNG de Rusia redujo sus envíos antes de la prohibición de la UE, limitando la oferta de gas licuado y con escaso impacto directo en los combustibles de Guatemala.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 8,
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE81MlBkZGRLbDJscWdWR0t1elJoNUR3VllYVGNKTUd5VHdHN2lUUU53NFdiU213NjJuRHpBbEM3bkdUVVpaTmhxVHNqaHI3V05H?oc=5",
-        "titulo": "ANALYSIS: The Year Ukraine’s ‘Long-Range Sanctions’ Changed the War - Kyiv Post",
-        "titulo_es": "Análisis: sanciones de largo alcance a Ucrania cambiaron la guerra",
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-29T06:14:08-06:00",
-        "categoria": "geopolitica",
-        "pais": null,
-        "relevancia": 2,
-        "resumen_es": "El análisis muestra cómo las sanciones de largo alcance contra Ucrania modificaron la dinámica de la guerra, con posibles efectos indirectos en los mercados energéticos.",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 20,
-        "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-        "titulo": "Libya’s Oil Revival Faces a Crisis of Confidence",
+        "id": 22,
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPelV3MEZwdy1zTTJCNURrbzIxRDF0SWhhZkNMOXY5ak9fM3VTcTRodTRYelVXUEtzenVoT251ZDBjMDdrMmo0Szc2emt6dXBXVDlIRXF6QVJoLW14M3NKX3lJMjhnSWpad2FRbnc3b0pORUl1Z3dxeG5Na1N2SERGNHlMaw?oc=5",
+        "titulo": "Precio del petróleo hoy: Brent a 90,33 dólares, ataques de Irán antes de la reapertura - FinanceFeeds",
         "titulo_es": null,
-        "medio": "OilPrice.com",
-        "publicado_at": "2026-12-31T18:00:00-06:00",
+        "medio": "Google News ES",
+        "publicado_at": "2027-01-02T03:10:15-06:00",
         "categoria": null,
         "pais": null,
         "relevancia": null,
-        "resumen_es": "With Africa’s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent’s most promising frontiers for oil and gas exploration. The February licensing round (launched in early 2025, the first one in 17 years), was a qualified success. Dozens of eligible companies sat out the auction and only 5 of the 20 blocks on offer found takers in the Sirte Basin. Yet the state-owned National Oil Corporation (NOC) has since signed production-sharing agreements covering",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
-      },
-      {
-        "id": 21,
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITmNZUE9ueFMtMGpncjNJXzN1SWNZM3NpOEo5V3lPQmFYdVl1LVFQVldCenVDNEZpTDJDeGRoVF9QQmRDdGk2TllaZHk0aV8yN2ZSTEFtNHZUN2lxX2Iwa3lOYm9KWWd6MUVWNjE5SUNxUQ?oc=5",
-        "titulo": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel - CNN",
-        "titulo_es": null,
-        "medio": "Google News EN",
-        "publicado_at": "2026-12-31T04:06:59-06:00",
-        "categoria": null,
-        "pais": null,
-        "relevancia": null,
-        "resumen_es": "The ‘fragile Jenga tower’ keeping oil prices below $100 a barrel CNN",
-        "fetched_at": "2027-01-01T11:53:49-06:00"
+        "resumen_es": "Precio del petróleo hoy: Brent a 90,33 dólares, ataques de Irán antes de la reapertura FinanceFeeds",
+        "fetched_at": "2027-01-02T04:54:26-06:00"
       }
     ],
     "llm": {
-      "titulos_es_hoy": 13,
-      "total_hoy": 24,
+      "titulos_es_hoy": 15,
+      "total_hoy": 32,
       "error": null
     }
   }
